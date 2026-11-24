@@ -303,7 +303,7 @@
         <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+95"/>
         <location filename="../src/entity/RAttributeEntity.cpp" line="+101"/>
         <source>Tag</source>
-        <translation>标签</translation>
+        <translation>标记</translation>
     </message>
     <message>
         <location line="+1"/>

@@ -332,7 +332,7 @@ applicare le modifiche.</translation>
     <message>
         <location filename="../scripts/Block/AddBlock/AddBlockInit.js" line="+2"/>
         <source>&amp;Add Empty Block</source>
-        <translation>&amp;Aggiungi blocco</translation>
+        <translation>&amp;Aggiungi blocco vuoto</translation>
     </message>
     <message>
         <location line="+5"/>

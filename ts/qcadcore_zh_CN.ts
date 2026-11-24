@@ -536,7 +536,7 @@
     <message>
         <location line="+1"/>
         <source>Text Height</source>
-        <translation>文本高度</translation>
+        <translation>文字高度</translation>
     </message>
     <message>
         <location line="+1"/>

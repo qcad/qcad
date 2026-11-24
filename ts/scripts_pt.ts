@@ -332,7 +332,7 @@ para que as mudanças de preferências entrem em vigor.</translation>
     <message>
         <location filename="../scripts/Block/AddBlock/AddBlockInit.js" line="+2"/>
         <source>&amp;Add Empty Block</source>
-        <translation>&amp;Adicione um bloco vazio</translation>
+        <translation>&amp;Adicionar bloco vazio</translation>
     </message>
     <message>
         <location line="+5"/>

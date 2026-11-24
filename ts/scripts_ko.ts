@@ -1319,7 +1319,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+51"/>
         <source>Leading or trailing spaces.</source>
-        <translation>선행 또는 후행 공백.</translation>
+        <translation>앞뒤에 공백이 있습니다.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8349,7 +8349,7 @@ is already in the list.</source>
     <message>
         <location line="+158"/>
         <source>Leading or trailing spaces.</source>
-        <translation>선행 또는 후행 공백.</translation>
+        <translation>앞뒤에 공백이 있습니다.</translation>
     </message>
     <message>
         <location line="+7"/>

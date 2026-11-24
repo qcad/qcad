@@ -7043,7 +7043,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+3"/>
         <source>Entity</source>
-        <translation>Enhet</translation>
+        <translation>Entitet</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -14725,7 +14725,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+0"/>
         <source>Entity</source>
-        <translation>Enhet</translation>
+        <translation>Entitet</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -14780,12 +14780,12 @@ finns redan i listan.</translation>
     <message>
         <location line="+2"/>
         <source>Attribute Definitions</source>
-        <translation>Definitioner av attribut</translation>
+        <translation>Attributdefinitioner</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Attribute Definition</source>
-        <translation>Definition av attribut</translation>
+        <translation>Attributdefinition</translation>
     </message>
     <message>
         <location line="+2"/>

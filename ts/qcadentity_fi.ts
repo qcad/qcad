@@ -695,7 +695,7 @@
     <message>
         <location line="+1"/>
         <source>Height Factor</source>
-        <translation>Pituuskerroin</translation>
+        <translation>Korkeuskerroin</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -887,7 +887,7 @@
     <message>
         <location filename="../src/entity/RSplineEntity.cpp" line="-12"/>
         <source>Closed Periodic</source>
-        <translation>Suljettu jakso</translation>
+        <translation>Suljettu jaksollinen</translation>
     </message>
     <message>
         <location line="+1"/>
