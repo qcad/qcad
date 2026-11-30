@@ -24,7 +24,7 @@
 #include "RColor.h"
 
 RColorCombo::RColorCombo(QWidget *parent) :
-    QComboBox(parent), onlyFixed(false), showAlphaChannel(false) {
+    QComboBox(parent), onlyFixed(false), showAlphaChannel(false), showSystemColors(false), showStandardColors(true) {
     setIconSize(QSize(16, 10));
     init();
     connect(this, SIGNAL(currentIndexChanged(int)),
@@ -38,9 +38,37 @@ void RColorCombo::init() {
     QListIterator<QPair<QString, RColor> > it(RColor::getList(onlyFixed));
     QColor prev;
 
+    RColor defaultColor;
+    if (!defaultColorName.isEmpty()) {
+        defaultColor = RColor(defaultColorName);
+    }
+    if (defaultColor.isValid()) {
+        // default color, e.g. built-in color of a widget style:
+        v.setValue(defaultColor);
+        addItem(RColor::getIcon(defaultColor, iconSize()), tr("Default"), v);
+    }
+
+    if (showSystemColors) {
+        // system colors (palette of the platform theme), labeled with the
+        // names of the QPalette color roles:
+        QList<QPair<QString, RColor> > systemList = RColor::getSystemList();
+        for (int k=0; k<systemList.length(); k++) {
+            if (!systemList[k].second.isValid()) {
+                continue;
+            }
+            v.setValue(systemList[k].second);
+            addItem(RColor::getIcon(systemList[k].second, iconSize()), systemList[k].first, v);
+            setItemData(count()-1, true, SystemRole);
+        }
+    }
+
+    if (showStandardColors && count()>0) {
+        insertSeparator(count());
+    }
+
     int i = 0;
     bool lastIsSeparator = false;
-    while (it.hasNext()) {
+    while (showStandardColors && it.hasNext()) {
         QPair<QString, RColor> p = it.next();
 
         if (p.second.isValid()) {
@@ -81,7 +109,17 @@ void RColorCombo::init() {
         i++;
     }
 
-    if (!onlyFixed) {
+    if (!showStandardColors) {
+        // only default and system colors (and a custom color, see setColor):
+        if (defaultColor.isValid()) {
+            setColor(defaultColor);
+        }
+        else if (count()>0) {
+            currentColor = itemData(0).value<RColor>();
+            setCurrentIndex(0);
+        }
+    }
+    else if (!onlyFixed) {
         setColor(RColor(RColor::ByLayer));
     } else {
         setColor(RColor(Qt::black));
@@ -103,6 +141,18 @@ bool RColorCombo::getShowAlphaChannel() {
 
 void RColorCombo::setShowAlphaChannel(bool showAlphaChannel) {
     this->showAlphaChannel = showAlphaChannel;
+    init();
+}
+
+bool RColorCombo::getShowSystemColors() {
+    return showSystemColors;
+}
+
+/**
+ * Shows the system colors (RColor::getSystemList) at the top of the list.
+ */
+void RColorCombo::setShowSystemColors(bool showSystemColors) {
+    this->showSystemColors = showSystemColors;
     init();
 }
 
@@ -141,8 +191,63 @@ RColor RColorCombo::getColor() {
     return currentColor;
 }
 
+bool RColorCombo::getShowStandardColors() const {
+    return showStandardColors;
+}
+
+/**
+ * Shows or hides the standard colors (RColor::getList) and "Others...".
+ */
+void RColorCombo::setShowStandardColors(bool on) {
+    showStandardColors = on;
+    init();
+}
+
+QString RColorCombo::getDefaultColorName() const {
+    return defaultColorName;
+}
+
+/**
+ * Adds an item "Default" with the given color (e.g. "#ffffff") at the top
+ * of the list.
+ */
+void RColorCombo::setDefaultColorName(const QString& name) {
+    defaultColorName = name;
+    init();
+}
+
+/**
+ * \return Name of the chosen system color (QPalette color role name, e.g.
+ * "Window") or an empty string if the chosen color is not a system color.
+ * A chosen system color is a reference to that color, not its current value.
+ */
+QString RColorCombo::getSystemColor() const {
+    int i = currentIndex();
+    if (i<0 || !itemData(i, SystemRole).toBool()) {
+        return QString();
+    }
+    return itemText(i);
+}
+
+/**
+ * Chooses the system color with the given name (QPalette color role name).
+ */
+void RColorCombo::setSystemColor(const QString& name) {
+    for (int i = 0; i < count(); ++i) {
+        if (itemData(i, SystemRole).toBool() && itemText(i)==name) {
+            currentColor = itemData(i).value<RColor> ();
+            setCurrentIndex(i);
+            return;
+        }
+    }
+}
+
 void RColorCombo::setColor(const RColor& col) {
     for (int i = 0; i < count(); ++i) {
+        // system colors are references, only chosen by name (setSystemColor):
+        if (itemData(i, SystemRole).toBool()) {
+            continue;
+        }
         if (itemData(i).isValid()) {
             RColor c = itemData(i).value<RColor> ();
             if (c==col) {

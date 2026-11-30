@@ -335,7 +335,15 @@ WidgetFactory.saveState = function(widget, group, document, map) {
             }
         }
         else if (isOfType(c, RColorCombo)) {
-            value = c.getColor();
+            // system color (QPalette color role), stored as reference,
+            // e.g. "QPalette::Window", not as its current value:
+            var systemColor = c.property("systemColor");
+            if (isString(systemColor) && systemColor.length>0) {
+                value = "QPalette::" + systemColor;
+            }
+            else {
+                value = c.getColor();
+            }
         }
         else if (isOfType(c, RLineweightCombo)) {
             value = c.getLineweight();
@@ -887,6 +895,11 @@ WidgetFactory.restoreState = function(widget, group, signalReceiver, reset, docu
             if (!isNull(value)) {
                 // color name given:
                 if (isString(value)) {
+                    if (value.indexOf("QPalette::")===0) {
+                        // reference to system color:
+                        c.setProperty("systemColor", value.substring(10));
+                        continue;
+                    }
                     c.setColor(new RColor(value));
                 }
 
