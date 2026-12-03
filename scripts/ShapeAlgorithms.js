@@ -328,7 +328,8 @@ ShapeAlgorithms.getIntersectingShapes = function(doc, entityId, shape, extend) {
     }
     else {
         if (isXLineShape(shape) || isRayShape(shape)) {
-            otherEntityIds = doc.queryAllEntities();
+            // only visible entities (not on layers that are off or frozen):
+            otherEntityIds = doc.queryAllVisibleEntities();
         }
         else {
             otherEntityIds = doc.queryIntersectedEntitiesXY(shape.getBoundingBox().growXY(1.0e-2));
