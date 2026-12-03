@@ -20,6 +20,7 @@
 #include <QGridLayout>
 #include <QComboBox>
 #include <QLabel>
+#include <QIntValidator>
 #include <QDebug>
 
 #include "RFontChooserWidget.h"
@@ -48,8 +49,14 @@ RFontChooserWidget::RFontChooserWidget(QWidget *parent) :
 
     cbSize = new QComboBox();
     cbSize->setObjectName("FontSize");
+    // allow sizes that are not in the list to be typed in:
+    cbSize->setEditable(true);
+    cbSize->setInsertPolicy(QComboBox::NoInsert);
+    cbSize->setValidator(new QIntValidator(1, 999, cbSize));
     connect(cbSize, SIGNAL(activated(int)), this,
             SLOT(sizeChanged(int)));
+    connect(cbSize, SIGNAL(editTextChanged(const QString&)), this,
+            SLOT(sizeTextChanged(const QString&)));
     layout->addWidget(cbSize, 0, 2);
 
     lbSampleText = new QLabel("The quick brown fox jumps over the lazy dog");
@@ -68,6 +75,8 @@ void RFontChooserWidget::updateSizeCombo() {
         return;
     }
 
+    // don't treat repopulating the list as user input:
+    bool blocked = cbSize->blockSignals(true);
     cbSize->clear();
     QFontDatabase fontDb;
 //    qDebug() << "font: " << font.family();
@@ -82,14 +91,15 @@ void RFontChooserWidget::updateSizeCombo() {
         cbSize->addItem(QString("%1").arg(s), s);
     }
     cbSize->setCurrentIndex(cbSize->findData(s));
-    cbSize->setEditable(true);
+    cbSize->blockSignals(blocked);
 }
 
 void RFontChooserWidget::chosenFontChanged(const QFont& font) {
     QFont f = font;
-    int currentIndex = cbSize->currentIndex();
-    if (currentIndex!=-1) {
-        f.setPointSize(cbSize->itemData(currentIndex).toInt());
+    // keep the current size (might be a typed size that is not in the list):
+    int size = chosenFont.pointSize();
+    if (size > 0) {
+        f.setPointSize(size);
     }
     setChosenFont(f);
     emit valueChanged(chosenFont);
@@ -128,6 +138,20 @@ void RFontChooserWidget::sizeChanged(int index) {
     }
 
     int size = cbSize->itemData(index).toInt();
+    setSize(size);
+    emit valueChanged(chosenFont);
+}
+
+/**
+ * Called when the user types a font size. Allows sizes which are not
+ * part of the list of standard sizes of the font.
+ */
+void RFontChooserWidget::sizeTextChanged(const QString& text) {
+    bool ok;
+    int size = text.trimmed().toInt(&ok);
+    if (!ok || size <= 0 || size == chosenFont.pointSize()) {
+        return;
+    }
     setSize(size);
     emit valueChanged(chosenFont);
 }
