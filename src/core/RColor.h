@@ -87,6 +87,19 @@ public:
     static QList<QPair<QString, RColor> > getList(bool onlyFixed = false);
     static QStringList getNameList(bool onlyFixed = false);
     static QList<RColor> getColorList(bool onlyFixed = false);
+
+    /**
+     * System colors (palette of the platform theme), labeled with the
+     * names of the QPalette color roles ("Window", "WindowText", ...).
+     * Registered by a plugin with access to the platform theme, empty
+     * otherwise.
+     */
+    static QList<QPair<QString, RColor> > getSystemList() {
+        return systemList;
+    }
+    static void setSystemList(const QList<QPair<QString, RColor> >& l) {
+        systemList = l;
+    }
     static QIcon getIcon(const RColor& color, const QSize& size = RDEFAULT_QSIZE_ICON);
 
     unsigned long long getHash() const;
@@ -126,6 +139,7 @@ private:
 private:
     static bool isInitialized;
     static QList<QPair<QString, RColor> > list;
+    static QList<QPair<QString, RColor> > systemList;
     static QMap<QPair<RColor, QPair<int, int> >, QIcon> iconMap;
     //static QVector<RColor> cadColors;
     Mode mode;
