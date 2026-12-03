@@ -145,6 +145,44 @@ NewFile.activateMdiChild = function(fileName) {
 };
 
 /**
+ * \return Size the given MDI child has when it is maximized in its MDI
+ * area (size of the viewport of the MDI area) or undefined.
+ */
+NewFile.getMaximizedMdiChildSize = function(mdiChild) {
+    // the parent of an MDI child is the viewport of the MDI area:
+    var vp = mdiChild.parentWidget();
+    if (isNull(vp) || vp.width<=0 || vp.height<=0) {
+        return undefined;
+    }
+    return new QSize(vp.width, vp.height);
+};
+
+/**
+ * Called when the window state of an MDI child has changed.
+ *
+ * Only one MDI child can be maximized at a time: when another MDI child
+ * is activated and maximized (new drawing, drawing opened, tab switched),
+ * QMdiArea restores the previously maximized one to its normal geometry.
+ * That MDI child is still visible (behind the new one) and the native
+ * window of an RHI based graphics view inside it is rendered with the
+ * restored size on top of everything else for a few frames (small or
+ * displaced view flashing up). Keeping the geometry of such MDI children
+ * at the geometry of a maximized MDI child makes the restore a no-op.
+ */
+NewFile.windowStateChanged = function(mdiChild) {
+    if (isNull(mdiChild) || isDeleted(mdiChild) || mdiChild.maximized || mdiChild.minimized) {
+        return;
+    }
+    var size = NewFile.getMaximizedMdiChildSize(mdiChild);
+    if (isNull(size)) {
+        return;
+    }
+    if (mdiChild.x!==0 || mdiChild.y!==0 || mdiChild.width!==size.width() || mdiChild.height!==size.height()) {
+        mdiChild.setGeometry(0, 0, size.width(), size.height());
+    }
+};
+
+/**
  * Creates a new MDI child based on the given UI file and adds it to the
  * MDI area.
  *
@@ -291,12 +329,16 @@ NewFile.createMdiChild = function(fileName, nameFilter, uiFile, graphicsSceneCla
     mdiArea.addSubWindow(mdiChild);
     mdiChild.updatesEnabled = false;
 
+    // the MDI child is not shown yet (QMdiArea::addSubWindow does not show
+    // the sub window): create and initialize the viewports (graphics views,
+    // scenes, rulers, scroll bars) first and show the MDI child once it is
+    // complete. Showing it before the viewports exist makes the placeholders
+    // of the viewport template and every intermediate layout step visible
+    // (flicker when creating or opening a drawing).
+
     // load ui file and set the MDI content widget:
     //qDebug("initMdiChild");
     ViewportWidget.initMdiChild(mdiChild, uiFileName);
-    
-    // fix Qt bug in which Qt icon is shown at the top left if tab bar is off:
-    mdiChild.showMaximized();
 
     var viewports = ViewportWidget.getViewports(mdiChild, di);
     mdiChild.viewports = viewports;
@@ -307,6 +349,32 @@ NewFile.createMdiChild = function(fileName, nameFilter, uiFile, graphicsSceneCla
 
     ViewportWidget.initEventHandler(viewports);
 
+    // showing the MDI child activates it (QMdiArea::subWindowActivated):
+    // the scenes were just generated when they were attached to their views,
+    // don't regenerate them again (RMainWindowQt::updateScenes):
+    di.disableUpdates();
+
+    // give the MDI child the geometry it will have when maximized before it
+    // is shown: the widgets inside are shown (and the native windows of RHI
+    // based graphics views created) before QMdiSubWindow maximizes itself,
+    // i.e. with the default size of the MDI child, and are then visibly
+    // resized to the final size:
+    var maxSize = NewFile.getMaximizedMdiChildSize(mdiChild);
+    if (!isNull(maxSize)) {
+        mdiChild.setGeometry(0, 0, maxSize.width(), maxSize.height());
+    }
+
+    // keep the MDI child at that geometry when it is no longer maximized
+    // (another MDI child was activated, see windowStateChanged):
+    mdiChild.windowStateChanged.connect(function(oldState, newState) {
+        NewFile.windowStateChanged(mdiChild);
+    });
+
+    // showMaximized also fixes a Qt bug in which the Qt icon is shown at the
+    // top left if tab bar is off:
+    mdiChild.showMaximized();
+    di.enableUpdates();
+
     RGuiAction.triggerGroupDefaults();
 
     mdiChild.closeRequested.connect(NewFile.closeRequested);
@@ -314,17 +382,12 @@ NewFile.createMdiChild = function(fileName, nameFilter, uiFile, graphicsSceneCla
     appWin.resumedTab.connect(NewFile.updateTitle);
 
     // make sure the MDI widget is maximized before performing an auto zoom:
-
-    // Qt 5 / Unity bug workaround:
-    // breaks Ubuntu Unity menu on start:
-    if (RS.getSystemId()!=="linux" || !RSettings.isQt(5) || appWin.property("__starting__")!==true) {
-        appWin.disable();
-    }
+    // process the pending layout / resize events, but no user input (the
+    // new drawing is not ready yet). The main window is not disabled for
+    // this: disabling and enabling it repaints the whole user interface
+    // twice (grayed out and normal), which is visible as flicker.
     for (var i=0; i<5; i++) {
-        QCoreApplication.processEvents();
-    }
-    if (!appWin.enabled) {
-        appWin.enable();
+        QCoreApplication.processEvents(QEventLoop.ExcludeUserInputEvents);
     }
 
     //qDebug("subWindowActivated");
