@@ -48,7 +48,28 @@ RPropertyEditor::RPropertyEditor()
     instance = this;
 
 #if QT_VERSION >= 0x060000
-    connect(this, &RPropertyEditor::finished, this, &RPropertyEditor::updateFromDocumentNow);
+    // the signal is emitted from a worker thread (see sleep) and delivered
+    // through the event queue: the document might have been closed and
+    // deleted in the meantime (e.g. when quitting, the pending event is
+    // delivered when the script handler processes events on shutdown).
+    // never dereference the document here unless it is still the current
+    // document of the main window:
+    connect(this, &RPropertyEditor::finished, this, [this](RDocument* document, bool onlyChanges, RS::EntityType filter, bool manual, bool showOnRequest) {
+        if (QCoreApplication::closingDown()) {
+            return;
+        }
+        RMainWindow* mainWindow = RMainWindow::getMainWindow();
+        if (mainWindow==NULL) {
+            // shutting down or no GUI: cannot verify document:
+            return;
+        }
+        if (document==NULL || mainWindow->getDocument()!=document) {
+            // document was closed or is no longer the current document:
+            // a document switch triggers its own update.
+            return;
+        }
+        updateFromDocumentNow(document, onlyChanges, filter, manual, showOnRequest);
+    });
 #endif
 }
 
