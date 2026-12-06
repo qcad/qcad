@@ -320,6 +320,8 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
         hatchData.addBoundary(shape);
     }
     var currentShape = shape;
+    var firstShape = shape;
+    var shapeCount = 1;
     var loopStartPoint = shape.getStartPoint();
 
     // find connected entities:
@@ -371,6 +373,7 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
                     hatchData.addBoundary(shape);
                 }
                 currentShape = shape;
+                shapeCount++;
                 done2 = false;
                 //qDebug("Hatch: next loop shape: ", shape, epConnects ? " (reversed)" : "");
                 break;
@@ -386,6 +389,20 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
         hatchData.cancelLoop();
         //qDebug("start does not connect to end by: ", HatchFromSelection.connectionPoint.getDistanceTo(loopStartPoint));
         return false;
+    }
+
+    if (shapeCount===1) {
+        // loop of one single open shape: the end point is within the
+        // tolerance of its own start point.
+        // a line or a shape shorter than the tolerance (stray, tiny
+        // leftover) does not enclose an area: safe to ignore.
+        // such degenerate loops cannot be stored in DXF / DWG files.
+        if (isLineShape(firstShape) ||
+            (isFunction(firstShape.getLength) && firstShape.getLength()<=HatchFromSelection.tolerance)) {
+
+            hatchData.cancelLoop();
+            return true;
+        }
     }
 
     return true;
