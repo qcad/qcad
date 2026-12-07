@@ -23,6 +23,7 @@
 #import <objc/runtime.h>
 #import <objc/message.h>
 
+#include <QMenu>
 #include <QRegularExpression>
 
 QString RMacMenuAccessibility::getSpokenTitle(const QString& title) {
@@ -159,4 +160,17 @@ void RMacMenuAccessibility::install() {
     NSNotificationCenter* nc = [NSNotificationCenter defaultCenter];
     [nc addObserver:observer selector:@selector(menuItemChanged:) name:NSMenuDidAddItemNotification object:nil];
     [nc addObserver:observer selector:@selector(menuItemChanged:) name:NSMenuDidChangeItemNotification object:nil];
+}
+
+void RMacMenuAccessibility::setHelpMenu(QMenu* menu) {
+    if (menu == NULL) {
+        return;
+    }
+    NSMenu* nsMenu = menu->toNSMenu();
+    if (nsMenu == nil || NSApp == nil) {
+        return;
+    }
+    if (NSApp.helpMenu != nsMenu) {
+        NSApp.helpMenu = nsMenu;
+    }
 }

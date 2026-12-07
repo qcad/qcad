@@ -17,10 +17,12 @@
  * along with QCAD.
  */
 #include <QAccessible>
+#include <QActionEvent>
 #include <QElapsedTimer>
 #include <QComboBox>
 #include <QLineEdit>
 #include <QMenu>
+#include <QMenuBar>
 #include <QMdiArea>
 #include <QMdiSubWindow>
 #include <QSettings>
@@ -428,6 +430,21 @@ bool RMainWindowQt::eventFilter(QObject* obj, QEvent* e) {
             notifyDockWidgetClosed(toolBar);
         }
     }
+#ifdef Q_OS_MACOS
+    if (e->type()==QEvent::ActionAdded) {
+        // the help menu was added to the menu bar: tell macOS which menu
+        // it is, the translated title ("Hilfe") is not recognized and the
+        // menu would have no search field:
+        QMenuBar* mb = qobject_cast<QMenuBar*>(obj);
+        if (mb!=NULL && mb->parentWidget()==this) {
+            QAction* a = static_cast<QActionEvent*>(e)->action();
+            QMenu* menu = a==NULL ? NULL : a->menu();
+            if (menu!=NULL && menu->objectName()=="HelpMenu") {
+                RMacMenuAccessibility::setHelpMenu(menu);
+            }
+        }
+    }
+#endif
     return QMainWindow::eventFilter(obj, e);
 }
 
