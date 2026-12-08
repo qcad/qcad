@@ -6585,8 +6585,8 @@ zaten listede.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Döngü %1/%2 noktasında kapalı değil.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Döngü %1 noktasında kapalı değil.</translation>
     </message>
     <message>
         <location line="+96"/>

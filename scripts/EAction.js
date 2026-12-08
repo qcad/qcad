@@ -19,6 +19,7 @@
 
 include("scripts/library.js");
 include("scripts/WidgetFactory.js");
+include("scripts/ViewLink.js");
 include("scripts/Widgets/OptionsToolBar/OptionsToolBar.js");
 
 /**

@@ -6585,8 +6585,8 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>점 %1/%2에서 루프가 닫히지 않았습니다.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>점 %1에서 루프가 닫히지 않았습니다.</translation>
     </message>
     <message>
         <location line="+96"/>

@@ -6595,8 +6595,8 @@ este deja în listă.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Bucla nu este închisă în punctul %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Bucla nu este închisă în punctul %1.</translation>
     </message>
     <message>
         <location line="+96"/>

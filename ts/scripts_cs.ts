@@ -6593,8 +6593,8 @@ již v seznamu je.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Smyčka není uzavřena v bodě %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Smyčka není uzavřena v bodě %1.</translation>
     </message>
     <message>
         <location line="+96"/>

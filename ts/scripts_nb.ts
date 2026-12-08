@@ -6590,8 +6590,8 @@ er allerede i listen.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Sløyfe ikke lukket ved punkt %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Sløyfe ikke lukket ved punkt %1.</translation>
     </message>
     <message>
         <location line="+96"/>

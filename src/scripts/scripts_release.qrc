@@ -1707,6 +1707,7 @@
     <file alias="scripts/Widgets/AutoZoomView/AutoZoomView.js">../../scripts/Widgets/AutoZoomView/AutoZoomView.js</file>
     <file alias="scripts/Widgets/BlockList/BlockEdit0-inverse.svg">../../scripts/Widgets/BlockList/BlockEdit0-inverse.svg</file>
     <file alias="scripts/Widgets/BlockList/BlockEdit0.svg">../../scripts/Widgets/BlockList/BlockEdit0.svg</file>
+    <file alias="scripts/ViewLink.js">../../scripts/ViewLink.js</file>
     <file alias="scripts/Widgets/BlockList/BlockEdit1-inverse.svg">../../scripts/Widgets/BlockList/BlockEdit1-inverse.svg</file>
     <file alias="scripts/Widgets/BlockList/BlockEdit1.svg">../../scripts/Widgets/BlockList/BlockEdit1.svg</file>
     <file alias="scripts/Widgets/BlockList/BlockFromXRef0-inverse.svg">../../scripts/Widgets/BlockList/BlockFromXRef0-inverse.svg</file>

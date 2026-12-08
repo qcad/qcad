@@ -6595,8 +6595,8 @@ jau yra sąraše.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Kilpa neužsidaro taške %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Kilpa neužsidaro taške %1.</translation>
     </message>
     <message>
         <location line="+96"/>

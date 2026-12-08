@@ -6590,8 +6590,8 @@ est déjà dans la liste.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Contour pas fermé au point %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Contour pas fermé au point %1.</translation>
     </message>
     <message>
         <location line="+96"/>

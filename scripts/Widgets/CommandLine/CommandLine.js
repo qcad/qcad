@@ -183,10 +183,31 @@ CommandLine.init = function(basePath) {
 
     CommandLine.initColors();
 
+    // links to locations in the drawing (see ViewLink):
+    // hovering a link highlights the position, entities or area in the
+    // graphics views, clicking it also centers the view on it and keeps it
+    // highlighted when the mouse cursor leaves the link.
+    // token of the drawing with highlighting that is removed when the
+    // mouse cursor leaves the hovered link:
+    var hoverToken = undefined;
+    teHistory.highlighted.connect(function(url) {
+        if (!isNull(hoverToken)) {
+            // link left:
+            ViewLink.linkLeft(hoverToken);
+        }
+        hoverToken = ViewLink.linkHovered(url);
+    });
+
     // open fragment links of format "#<entity ID>,<entity ID>" by selecting
     // the entities with the given IDs:
     teHistory.openLinks = false;
     teHistory.anchorClicked.connect(function(url) {
+        if (ViewLink.linkClicked(url)) {
+            // keep highlighting when the mouse cursor leaves the link:
+            hoverToken = undefined;
+            return;
+        }
+
         var di = appWin.getDocumentInterface();
         if (isNull(di)) {
             return;
@@ -499,7 +520,7 @@ CommandLine.init = function(basePath) {
 
         appendAndScroll("<span style='color:" + CommandLine.red + ";'>" + message + "</span>");
         if (RSettings.getBoolValue("CommandLine/WarningsAsDialog", false) || messageBox) {
-            QMessageBox.warning(appWin, qsTr("Warning"), message);
+            QMessageBox.warning(appWin, qsTr("Warning"), ViewLink.stripLinks(message));
             // workaround for Qt keyboard focus bug:
             appWin.activateWindow();
         }
@@ -513,7 +534,7 @@ CommandLine.init = function(basePath) {
 
         appendAndScroll("<span style='color:" + CommandLine.infoBlue + ";'>" + message + "</span>");
         if (RSettings.getBoolValue("CommandLine/InfoAsDialog", false)) {
-            QMessageBox.information(appWin, qsTr("Info"), message);
+            QMessageBox.information(appWin, qsTr("Info"), ViewLink.stripLinks(message));
             // workaround for Qt keyboard focus bug:
             appWin.activateWindow();
         }

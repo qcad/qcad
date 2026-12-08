@@ -6590,8 +6590,8 @@ is al in de lijst.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Loop niet gesloten op punt %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Loop niet gesloten op punt %1.</translation>
     </message>
     <message>
         <location line="+96"/>

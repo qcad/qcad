@@ -6596,8 +6596,8 @@ večpostoji na popisu.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Petlja nije zatvorena u točki %1/%2.</translation>
+        <source>Loop not closed at point %1.</source>
+        <translation>Petlja nije zatvorena u točki %1.</translation>
     </message>
     <message>
         <location line="+96"/>
