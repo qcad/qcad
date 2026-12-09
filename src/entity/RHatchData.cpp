@@ -1321,7 +1321,11 @@ RPainterPath RHatchData::getBoundaryPath(double pixelSizeHint) const {
                     }
                 }
 
-                if (ellipseCopy.isFullEllipse()) {
+                if (ellipseCopy.isFullEllipse() || k==0) {
+                    // first element of a loop: start a new sub path.
+                    // QPainterPath::connectPath would replace the move to
+                    // the start of this loop with a line from the end of
+                    // the previous loop:
                     boundaryPath.addPath(ePath);
                 }
                 else {
