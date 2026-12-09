@@ -169,7 +169,6 @@ void RPluginLoader::loadPlugins(bool init) {
             }
         }
 
-#ifndef Q_OS_MAC
         if (baseName=="qcadmodern") {
             // Modern theme / style is the default theme:
             // don't load it if the user chose a different theme
@@ -178,7 +177,6 @@ void RPluginLoader::loadPlugins(bool init) {
                 continue;
             }
         }
-#endif
 
         if (RSettings::getBoolValue("PluginLoader/" + baseName, true)!=true) {
             // plugin disabled in configuration file:
