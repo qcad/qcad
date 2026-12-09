@@ -290,7 +290,7 @@
         <translation>Rasējuma preferences</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Piemērot preferences</translation>
     </message>
@@ -2242,7 +2242,7 @@ Vai vēlaties to atjaunot?</translation>
         <translation>Komandu, opciju un ziņojumu vēsture</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Nederīga vērtība:</translation>
     </message>
@@ -2620,7 +2620,7 @@ Vai vēlaties to atjaunot?</translation>
         <translation>Pārvietot vienību uz vēlamo atrašanās vietu</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Pārvietot atskaites punktu</translation>
     </message>
@@ -2635,7 +2635,7 @@ Vai vēlaties to atjaunot?</translation>
         <translation>Pārvietot objektu</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Bloka &quot;%1&quot; rediģēšana &lt;br&gt;Izvēlieties &lt;i&gt;Bloku &gt; Atgriezties galvenajā rasējumā&lt;/i&gt;, kad tas ir izdarīts</translation>
     </message>
@@ -4292,7 +4292,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Atpakaļ</translation>
     </message>
@@ -5274,7 +5274,7 @@ jau ir sarakstā.</translation>
         <translation>&amp;Fails</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Formāts:</translation>
@@ -6048,12 +6048,12 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Attēlošanai rindā ievietotie kadri:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kadru skaits, ko RHI grafikas skats var ievietot rindā attēlošanai (macOS). 2 kadri: skats seko pelei ar mazāku aizkavi. 3 kadri: mazāk izlaistu kadru, ja grafikas karte ir lēna salīdzinājumā ar rasējuma sarežģītību.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6473,12 +6473,12 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (mazāka aizkave)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (vienmērīgāk pie lielas slodzes)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ jau ir sarakstā.</translation>
         <translation>Nav izvēlēta robeža.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Cilpa nav noslēgta punktā %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Katrai robežas vienībai jābūt līnijai, lokam, aplim, elipses lokam, elipsei, daudzlīnijai vai splainam. Atrasts:</translation>
     </message>
@@ -9626,7 +9626,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Atver rasējumu:</translation>
     </message>
@@ -9676,7 +9676,7 @@ jau ir sarakstā.</translation>
         <translation>Formāts:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Bez nosaukuma %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ jau ir sarakstā.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Atvērt</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Mape failu atvēršanai</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Importa filtri nav atrasti. Pārtraucam...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Atvērt rasējumu</translation>
     </message>
@@ -10685,7 +10695,7 @@ jau ir sarakstā.</translation>
         <translation>Attēloto īpašību vērtību decimāldaļas / precizitāte:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11390,7 +11400,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Failu dialogs</translation>
     </message>
@@ -11398,6 +11408,38 @@ jau ir sarakstā.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Izmantot sistēmas faila dialoglodziņu</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Mape</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Mape failu atvēršanai:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Izvēlēties mapi</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Ja nav atzīmēts, automātiski tiek saglabāta mape, kas pēdējo reizi izmantota faila atvēršanai</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Vienmēr izmantot šo mapi</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11415,7 +11457,7 @@ jau ir sarakstā.</translation>
         <translation>DXF/DWG virkņu dekodēšana UTF-8 formātā (eksperimentāli)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Saglabāšana</translation>
     </message>
@@ -11440,18 +11482,20 @@ jau ir sarakstā.</translation>
         <translation>(tukšs lietotājvārdam)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Fails</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Atvērt/saglabāt</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Saglabāt</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Eksporta filtri nav atrasti. Pārtraucam...</translation>
     </message>
@@ -12045,7 +12089,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Vismaz divi punkti ir identiski.</translation>
@@ -13057,7 +13101,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Noklusējuma vērtība:</translation>
     </message>
@@ -13103,6 +13147,16 @@ jau ir sarakstā.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Pārsvītrot</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Virssvītra</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>Indekss</translation>
     </message>
@@ -13122,12 +13176,12 @@ jau ir sarakstā.</translation>
         <translation>Īpašie rakstzīmes...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Citi...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Grāds</translation>
     </message>
@@ -13279,7 +13333,7 @@ jau ir sarakstā.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Ievietot simbolu...</translation>
     </message>
@@ -13416,9 +13470,24 @@ jau ir sarakstā.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Lietotāja saskarnes tēma:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Rāda pogas, ievades laukus, sarakstus un citas vadīklas operētājsistēmas stilā, nevis noklusējuma tēmas stilā</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Izmantot operētājsistēmas vadīklas</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Krāsas</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13502,121 @@ jau ir sarakstā.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tēma</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Loga fons</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Rīkjoslas un statusa josla</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Saraksti un ievades lauki</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Katra otrā rinda</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Teksts</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Sekundārais teksts un ikonas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Statusa joslas teksts</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Norādes, mērvienības un īsceļi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Atspējots teksts</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Atdalītājlīnijas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Apmales</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Akcenta krāsa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Akcenta krāsa (zem kursora)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Akcenta krāsa (nospiežot)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Atlase</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Atlases apmale</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Izcēlums zem kursora</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Izcēlums nospiežot</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Rīka padoma fons</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Rīka padoma teksts</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Gaišais režīms:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Tumšais režīms:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Izvēlēties pielāgotu krāsu</translation>
     </message>
 </context>
 <context>
@@ -13863,26 +14047,6 @@ jau ir sarakstā.</translation>
         <source>Light</source>
         <translation>Gaišs</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Šie iestatījumi ietekmē QCAD lietotāja saskarnes izšķirtspēju un mērogu. Ja rodas problēmas ar QCAD lietotāja saskarni, piemēram, ļoti lielas vai ļoti mazas ikonas vai teksta uzlīmes, šīs preferences var pielāgot.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automātiskais ekrāna mēroga koeficients</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Ļaujiet palielināt DPI mērogošanu</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Mēroga koeficients:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13896,6 +14060,11 @@ jau ir sarakstā.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Lietotāja saskarne</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Izskatu nosaka pašreizējā tēma.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14357,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Atjaunot noklusējuma iestatījumus</translation>
     </message>

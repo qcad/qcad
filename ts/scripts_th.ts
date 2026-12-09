@@ -290,7 +290,7 @@
         <translation>การตั้งค่าแบบวาด</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>นำการตั้งค่าไปใช้</translation>
     </message>
@@ -2238,7 +2238,7 @@ Do you wish to recover it?</source>
         <translation>ประวัติของคำสั่ง ตัวเลือก และข้อความ</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>ค่าไม่ถูกต้อง:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Do you wish to recover it?</source>
         <translation>ย้ายวัตถุไปยังตำแหน่งที่ต้องการ</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>ย้ายจุดอ้างอิง</translation>
     </message>
@@ -2631,7 +2631,7 @@ Do you wish to recover it?</source>
         <translation>ย้ายวัตถุ</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>กำลังแก้ไขบล็อก &quot;%1&quot;&lt;br&gt;เลือก &lt;i&gt;บล็อก &gt; กลับไปยังแบบวาดหลัก&lt;/i&gt; เมื่อเสร็จสิ้น</translation>
     </message>
@@ -4284,7 +4284,7 @@ is already in the list.</source>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>ย้อนกลับ</translation>
     </message>
@@ -5264,7 +5264,7 @@ is already in the list.</source>
         <translation>&amp;ไฟล์</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>รูปแบบ:</translation>
@@ -6038,12 +6038,12 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>จำนวนเฟรมที่เข้าคิวรอแสดงผล:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>จำนวนเฟรมที่มุมมองกราฟิก RHI สามารถเข้าคิวรอแสดงผลได้ (macOS) 2 เฟรม: ลดความหน่วงเมื่อมุมมองเคลื่อนตามเมาส์ 3 เฟรม: เฟรมตกหล่นน้อยลงหากการ์ดแสดงผลช้าเมื่อเทียบกับความซับซ้อนของแบบวาด</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6463,12 +6463,12 @@ is already in the list.</source>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (ความหน่วงต่ำกว่า)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (ลื่นไหลกว่าเมื่อมีภาระงานหนัก)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6584,12 +6584,12 @@ is already in the list.</source>
         <translation>ไม่ได้เลือกขอบเขต</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>ลูปไม่ปิดที่จุด %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>วัตถุขอบเขตแต่ละรายการต้องเป็นเส้น ส่วนโค้ง วงกลม ส่วนโค้งวงรี วงรี โพลีไลน์ หรือสไปลน์ พบ:</translation>
     </message>
@@ -9616,7 +9616,7 @@ is already in the list.</source>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>กำลังเปิดแบบวาด:</translation>
     </message>
@@ -9666,7 +9666,7 @@ is already in the list.</source>
         <translation>รูปแบบ:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>ไม่มีชื่อ %1</translation>
     </message>
@@ -9768,11 +9768,21 @@ is already in the list.</source>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>เปิด</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>โฟลเดอร์สำหรับเปิดไฟล์</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>ไม่พบตัวกรองการนำเข้า กำลังยกเลิก...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>เปิดแบบวาด</translation>
     </message>
@@ -10671,7 +10681,7 @@ is already in the list.</source>
         <translation>แสดงการแทนที่สไตล์มิติขั้นสูง</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11376,7 +11386,7 @@ is already in the list.</source>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>กล่องโต้ตอบไฟล์</translation>
     </message>
@@ -11384,6 +11394,38 @@ is already in the list.</source>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>ใช้กล่องโต้ตอบไฟล์ระบบ</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>โฟลเดอร์</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>โฟลเดอร์สำหรับเปิดไฟล์:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>เลือกโฟลเดอร์</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>หากไม่ได้เลือกตัวเลือกนี้ โฟลเดอร์ที่ใช้เปิดไฟล์ครั้งล่าสุดจะถูกจัดเก็บโดยอัตโนมัติ</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>ใช้โฟลเดอร์นี้เสมอ</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11401,7 +11443,7 @@ is already in the list.</source>
         <translation>ถอดรหัสสตริงใน DXF/DWG เป็น UTF-8 (ทดลอง)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>การบันทึก</translation>
     </message>
@@ -11426,18 +11468,20 @@ is already in the list.</source>
         <translation>(ว่างสำหรับชื่อผู้ใช้)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>ไฟล์</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>เปิด/บันทึก</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>บันทึก</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>ไม่พบตัวกรองการส่งออก กำลังยกเลิก...</translation>
     </message>
@@ -12025,7 +12069,7 @@ is already in the list.</source>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>มีจุดอย่างน้อยสองจุดที่ซ้ำกัน</translation>
@@ -13037,7 +13081,7 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>ค่าเริ่มต้น:</translation>
     </message>
@@ -13083,6 +13127,16 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>ขีด&amp;ทับ</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>ขีดเส้น&amp;บน</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;ตัวห้อย</translation>
     </message>
@@ -13102,12 +13156,12 @@ is already in the list.</source>
         <translation>&amp;อักขระพิเศษ...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>อื่นๆ...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>องศา</translation>
     </message>
@@ -13259,7 +13313,7 @@ is already in the list.</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>แทรกสัญลักษณ์...</translation>
     </message>
@@ -13396,9 +13450,24 @@ is already in the list.</source>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>ธีมส่วนติดต่อผู้ใช้:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>แสดงปุ่ม ช่องป้อนข้อมูล รายการ และตัวควบคุมอื่นๆ ในรูปแบบของระบบปฏิบัติการแทนรูปแบบของธีมเริ่มต้น</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>ใช้ตัวควบคุมดั้งเดิมของระบบปฏิบัติการ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>สี</translation>
     </message>
 </context>
 <context>
@@ -13413,6 +13482,121 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Theme</source>
         <translation>ธีม</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>พื้นหลังหน้าต่าง</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>แถบเครื่องมือและแถบสถานะ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>รายการและช่องป้อนข้อมูล</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>แถวสลับ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>ข้อความ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>ข้อความรองและไอคอน</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>ข้อความแถบสถานะ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>คำใบ้ หน่วย และทางลัด</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>ข้อความที่ปิดใช้งาน</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>เส้นคั่น</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>เส้นขอบ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>สีเน้น</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>สีเน้น (เมื่อชี้)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>สีเน้น (เมื่อกด)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>การเลือก</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>เส้นขอบการเลือก</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>ไฮไลต์เมื่อชี้</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>ไฮไลต์เมื่อกด</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>พื้นหลังคำแนะนำเครื่องมือ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>ข้อความคำแนะนำเครื่องมือ</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>โหมดสว่าง:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>โหมดมืด:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>เลือกสีที่กำหนดเอง</translation>
     </message>
 </context>
 <context>
@@ -13843,26 +14027,6 @@ is already in the list.</source>
         <source>Light</source>
         <translation>สว่าง</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>การตั้งค่าเหล่านี้มีผลต่อความละเอียดและมาตราส่วนของส่วนติดต่อผู้ใช้ของ QCAD สามารถปรับการตั้งค่าเหล่านี้ได้หากมีปัญหากับส่วนติดต่อผู้ใช้ของ QCAD เช่น ไอคอนหรือป้ายข้อความที่มีขนาดใหญ่มากหรือเล็กมาก</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>ตัวคูณมาตราส่วนหน้าจออัตโนมัติ</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>เปิดใช้การปรับมาตราส่วนสำหรับ DPI สูง</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>ตัวคูณมาตราส่วน:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13876,6 +14040,11 @@ is already in the list.</source>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>ส่วนติดต่อผู้ใช้</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>ลักษณะที่ปรากฏถูกกำหนดโดยธีมปัจจุบัน</translation>
     </message>
 </context>
 <context>
@@ -14168,7 +14337,7 @@ is already in the list.</source>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>คืนค่าเริ่มต้น</translation>
     </message>

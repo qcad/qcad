@@ -290,7 +290,7 @@
         <translation>Предпочтения чертежа</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Применить предпочтения</translation>
     </message>
@@ -2242,7 +2242,7 @@ Do you wish to recover it?</source>
         <translation>История команд, параметров и сообщений</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Неверное значение:</translation>
     </message>
@@ -2620,7 +2620,7 @@ Do you wish to recover it?</source>
         <translation>Переместить объект в нужное место</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Переместить точку привязки</translation>
     </message>
@@ -2635,7 +2635,7 @@ Do you wish to recover it?</source>
         <translation>Переместить объект</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>При редактировании блока «%1»&lt;br&gt;выберите &lt;i&gt;Блок &gt; Вернуться к основному чертежу&lt;/i&gt;, когда закончите</translation>
     </message>
@@ -4292,7 +4292,7 @@ is already in the list.</source>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
@@ -5274,7 +5274,7 @@ is already in the list.</source>
         <translation>&amp;Файл</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Формат:</translation>
@@ -6033,12 +6033,12 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Кадров в очереди на отображение:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Количество кадров, которые графический вид RHI может поставить в очередь на отображение (macOS). 2 кадра: вид следует за мышью с меньшей задержкой. 3 кадра: меньше пропущенных кадров, если видеокарта слишком медленная для данного чертежа.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -6473,12 +6473,12 @@ is already in the list.</source>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (меньше задержка)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (плавнее при высокой нагрузке)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ is already in the list.</source>
         <translation>Нет выбранной границы.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Цикл не закрыт в точке %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Каждый объект с границей должен быть линией, дугой, окружностью, эллиптической дугой, эллипсом, ломаной или сплайном. Найдено:</translation>
     </message>
@@ -9626,7 +9626,7 @@ is already in the list.</source>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Открытие чертежа:</translation>
     </message>
@@ -9676,7 +9676,7 @@ is already in the list.</source>
         <translation>Формат:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Без имени %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ is already in the list.</source>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Открытие</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Папка для открытия файлов</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Фильтры для импорта не найдены. Прервано...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Открыть чертёж</translation>
     </message>
@@ -10635,7 +10645,7 @@ is already in the list.</source>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2114"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
         <source>*VARIES*</source>
         <translation>*РАЗНЫЕ*</translation>
     </message>
@@ -11390,7 +11400,7 @@ is already in the list.</source>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Файловый диалог</translation>
     </message>
@@ -11398,6 +11408,38 @@ is already in the list.</source>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Использовать системный файловый диалог</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Папка</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Папка для открытия файлов:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Выбрать папку</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Если флажок снят, папка, использованная последней для открытия файла, запоминается автоматически</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Всегда использовать эту папку</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11415,7 +11457,7 @@ is already in the list.</source>
         <translation>Расшифровывать строки в DXF/DWG как UTF-8 (экспериментально)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Сохранение</translation>
     </message>
@@ -11440,18 +11482,20 @@ is already in the list.</source>
         <translation>(пусто для пользователя)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Файл</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Открыть/Сохранить</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Сохранение</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Фильтры для экспорта не найдены. Прервано...</translation>
     </message>
@@ -12045,7 +12089,7 @@ is already in the list.</source>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>По крайней мере две точки идентичны.</translation>
@@ -13057,7 +13101,7 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Значение по умолчанию:</translation>
     </message>
@@ -13103,6 +13147,16 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Зачёркнутый</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Надчёркнутый</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Нижний индекс</translation>
     </message>
@@ -13122,12 +13176,12 @@ is already in the list.</source>
         <translation>&amp;Специальные символы...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Другие...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Градусы</translation>
     </message>
@@ -13269,7 +13323,7 @@ is already in the list.</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Вставить символ...</translation>
     </message>
@@ -13344,7 +13398,7 @@ is already in the list.</source>
         <translation>Сверху и по центру</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-623"/>
         <source>Simple text</source>
         <translation>Простой текст</translation>
     </message>
@@ -13354,7 +13408,7 @@ is already in the list.</source>
         <translation>(одна строка, без форматирования)</translation>
     </message>
     <message>
-        <location line="+628"/>
+        <location line="+645"/>
         <source>Middle Right</source>
         <translation>Посередине и справа</translation>
     </message>
@@ -13416,9 +13470,24 @@ is already in the list.</source>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Тема интерфейса пользователя:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Отображает кнопки, поля ввода, списки и другие элементы управления в стиле операционной системы, а не в стиле темы по умолчанию</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Использовать стандартные элементы управления операционной системы</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Цвета</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13502,121 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Тема</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Фон окна</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Панели инструментов и панель состояния</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Списки и поля ввода</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Чередующиеся строки</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Текст</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Второстепенный текст и значки</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Текст панели состояния</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Подсказки, единицы измерения и горячие клавиши</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Текст отключённых элементов</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Разделительные линии</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Границы</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Акцентный цвет</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Акцентный цвет (при наведении)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Акцентный цвет (при нажатии)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Выделение</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Граница выделения</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Подсветка при наведении</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Подсветка при нажатии</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Фон всплывающих подсказок</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Текст всплывающих подсказок</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Светлый режим:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Тёмный режим:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Выбрать пользовательский цвет</translation>
     </message>
 </context>
 <context>
@@ -13863,26 +14047,6 @@ is already in the list.</source>
         <source>Light</source>
         <translation>Светлый</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Эти параметры влияют на разрешение и масштаб интерфейса пользователя QCAD. Их можно изменить, если при работе возникают неудобства (например, если значки или текстовые метки слишком крупные или слишком мелкие).</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Автоматический коэффициент масштабирования экрана</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Включить масштабирование высокого разрешения</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Коэффициент масштабирования:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13896,6 +14060,11 @@ is already in the list.</source>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Интерфейс пользователя</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Внешний вид определяется текущей темой.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14357,7 @@ is already in the list.</source>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Восстановить умолчания</translation>
     </message>

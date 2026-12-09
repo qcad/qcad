@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>По слой</translation>
     </message>
@@ -325,7 +325,7 @@
         <translation>Външна препратка</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>Открито е кръгово (рекурсивно) препращане към блок:</translation>
     </message>

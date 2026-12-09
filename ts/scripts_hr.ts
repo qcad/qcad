@@ -290,7 +290,7 @@
         <translation>Postavke crteža</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Primijeni postavke</translation>
     </message>
@@ -2243,7 +2243,7 @@ Do you wish to recover it?</source>
         <translation>Povijest naredbi, opcija i poruka</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Neispravna vrijednost:</translation>
     </message>
@@ -2621,7 +2621,7 @@ Do you wish to recover it?</source>
         <translation>Premjesti entitet na željenu lokaciju</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Premjesti referentnu točku</translation>
     </message>
@@ -2636,7 +2636,7 @@ Do you wish to recover it?</source>
         <translation>Premjesti entitet</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Uređivanje bloka &quot;%1&quot;&lt;br&gt;Odaberite &lt;i&gt;Blok &gt; Povratak na glavni crtež&lt;/i&gt; kada završite</translation>
     </message>
@@ -4293,7 +4293,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Natrag</translation>
     </message>
@@ -5275,7 +5275,7 @@ večpostoji na popisu.</translation>
         <translation>&amp;Datoteka</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -6049,12 +6049,12 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sličice u redu čekanja za prikaz:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj sličica koje RHI grafički prikaz može staviti u red čekanja za prikaz (macOS). 2 sličice: prikaz prati miš s manjim kašnjenjem. 3 sličice: manje ispuštenih sličica ako je grafička kartica spora u odnosu na crtež.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6474,12 +6474,12 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (manje kašnjenje)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (glađe pod velikim opterećenjem)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6595,12 +6595,12 @@ večpostoji na popisu.</translation>
         <translation>Nije odabrana granica.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Petlja nije zatvorena u točki %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Svaki granični entitet mora biti linija, luk, krug, lučni segment elipse, elipsa, polilinija ili splajn. Pronađeno:</translation>
     </message>
@@ -9627,7 +9627,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Otvaranje crteža:</translation>
     </message>
@@ -9677,7 +9677,7 @@ večpostoji na popisu.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Bez naziva %1</translation>
     </message>
@@ -9783,11 +9783,21 @@ večpostoji na popisu.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Otvori</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Mapa za otvaranje datoteka</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Nisu pronađeni filtri uvoza. Prekid...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Otvori crtež</translation>
     </message>
@@ -10636,7 +10646,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11391,18 +11401,20 @@ večpostoji na popisu.</translation>
 <context>
     <name>SaveAs</name>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Datoteka</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Otvori/spremi</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Spremi</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Nisu pronađeni filtri izvoza. Prekid...</translation>
     </message>
@@ -11417,7 +11429,7 @@ večpostoji na popisu.</translation>
         <translation>Spremi &amp;kao...</translation>
     </message>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dijalog datoteke</translation>
     </message>
@@ -11425,6 +11437,38 @@ večpostoji na popisu.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Koristi sistemski dijalog datoteke</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Mapa</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Mapa za otvaranje datoteka:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Odaberi mapu</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Ako nije označeno, mapa zadnje korištena za otvaranje datoteke sprema se automatski</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Uvijek koristi ovu mapu</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11442,7 +11486,7 @@ večpostoji na popisu.</translation>
         <translation>Dekodiraj nizove u DXF/DWG kao UTF-8 (eksperimentalno)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Spremanje</translation>
     </message>
@@ -12046,7 +12090,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Najmanje dvije točke su identične.</translation>
@@ -13058,7 +13102,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Zadana vrijednost:</translation>
     </message>
@@ -13104,6 +13148,16 @@ večpostoji na popisu.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>P&amp;recrtano</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Nadcrtano</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Indeks</translation>
     </message>
@@ -13123,12 +13177,12 @@ večpostoji na popisu.</translation>
         <translation>&amp;Posebni znakovi...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Ostali...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Stupanj</translation>
     </message>
@@ -13280,7 +13334,7 @@ večpostoji na popisu.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Umetni simbol...</translation>
     </message>
@@ -13417,9 +13471,24 @@ večpostoji na popisu.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Tema korisničkog sučelja:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Prikazuje gumbe, polja za unos, popise i druge kontrole u stilu operacijskog sustava umjesto u stilu zadane teme</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Koristi izvorne kontrole operacijskog sustava</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Boje</translation>
     </message>
 </context>
 <context>
@@ -13434,6 +13503,121 @@ večpostoji na popisu.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Pozadina prozora</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Alatne trake i statusna traka</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Popisi i polja za unos</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Naizmjenični redci</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Sekundarni tekst i ikone</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Tekst statusne trake</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Pomoćni tekst, jedinice i prečaci</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Onemogućeni tekst</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Razdjelne linije</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Obrubi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Naglasna boja</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Naglasna boja (pri prelasku pokazivačem)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Naglasna boja (pri pritisku)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Odabir</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Obrub odabira</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Isticanje pri prelasku pokazivačem</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Isticanje pri pritisku</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Pozadina opisa alata</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Tekst opisa alata</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Svijetli način:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Tamni način:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Odaberi prilagođenu boju</translation>
     </message>
 </context>
 <context>
@@ -13864,26 +14048,6 @@ večpostoji na popisu.</translation>
         <source>Light</source>
         <translation>Svijetlo</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Ove postavke utječu na razlučivost i mjerilo QCAD korisničkog sučelja. Te se postavke mogu prilagoditi ako postoje problemi s korisničkim sučeljem QCAD-a, kao što su vrlo velike ili vrlo male ikone ili tekstualne oznake.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatski faktor mjerila zaslona</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Omogući skaliranje visokog DPI-ja</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Faktor skaliranja:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13897,6 +14061,11 @@ večpostoji na popisu.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Korisničko sučelje</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Izgled je određen trenutačnom temom.</translation>
     </message>
 </context>
 <context>
@@ -14189,7 +14358,7 @@ večpostoji na popisu.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Vrati zadano</translation>
     </message>

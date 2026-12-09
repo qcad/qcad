@@ -290,7 +290,7 @@
         <translation>Предпочитания за чертежа</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Прилагане на предпочитания</translation>
     </message>
@@ -2240,7 +2240,7 @@ Do you wish to recover it?</source>
         <translation>История на командите, опциите и съобщенията</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Невалидна стойност:</translation>
     </message>
@@ -2618,7 +2618,7 @@ Do you wish to recover it?</source>
         <translation>Преместване на обекта на желаното място</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Преместване на референтната точка</translation>
     </message>
@@ -2633,7 +2633,7 @@ Do you wish to recover it?</source>
         <translation>Преместване на обект</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Редактиране на блок &quot;%1&quot;&lt;br&gt;Изберете &lt;i&gt;Блок &gt; Връщане към главното чертане&lt;/i&gt;, когато приключите</translation>
     </message>
@@ -4288,7 +4288,7 @@ is already in the list.</source>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Обратно</translation>
     </message>
@@ -5269,7 +5269,7 @@ is already in the list.</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Формат:</translation>
@@ -6043,12 +6043,12 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Кадри в опашката за показване:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Брой кадри, които графичният изглед RHI може да постави в опашка за показване (macOS). 2 кадъра: изгледът следва мишката с по-малко закъснение. 3 кадъра: по-малко пропуснати кадри, ако графичната карта е бавна спрямо чертежа.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6468,12 +6468,12 @@ is already in the list.</source>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (по-малко закъснение)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (по-плавно при голямо натоварване)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6589,12 +6589,12 @@ is already in the list.</source>
         <translation>Не е избрана граница.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Цикълът не е затворен в точка %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Всяка гранична единица трябва да бъде линия, дъга, кръг, елипса, елипса, полилиния или сплайн. Намерено:</translation>
     </message>
@@ -9621,7 +9621,7 @@ is already in the list.</source>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Отваряне на чертеж:</translation>
     </message>
@@ -9671,7 +9671,7 @@ is already in the list.</source>
         <translation>Формат:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Без заглавие %1</translation>
     </message>
@@ -9775,11 +9775,21 @@ is already in the list.</source>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Отваряне</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Папка за отваряне на файлове</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Не са намерени филтри за импортиране. Прекъсване...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Отваряне на чертеж</translation>
     </message>
@@ -10678,7 +10688,7 @@ is already in the list.</source>
         <translation>Десетични знаци/прецизност за показаните стойности на свойствата:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11383,7 +11393,7 @@ is already in the list.</source>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Диалог за файлове</translation>
     </message>
@@ -11391,6 +11401,38 @@ is already in the list.</source>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Използване на диалогов прозорец за системни файлове</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Папка</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Папка за отваряне на файлове:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Избор на папка</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Ако не е отметнато, папката, използвана последно за отваряне на файл, се запомня автоматично</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Винаги да се използва тази папка</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11408,7 +11450,7 @@ is already in the list.</source>
         <translation>Декодиране на низове в DXF/DWG като UTF-8 (експериментално)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Запазване</translation>
     </message>
@@ -11433,18 +11475,20 @@ is already in the list.</source>
         <translation>(празно за потребителско име)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Файл</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Отваряне/запазване</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Запазване</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Не са намерени филтри за износ. Прекъсвам...</translation>
     </message>
@@ -12035,7 +12079,7 @@ is already in the list.</source>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Най-малко две точки са идентични.</translation>
@@ -13047,7 +13091,7 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Стойност по подразбиране:</translation>
     </message>
@@ -13093,6 +13137,16 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Зачертаване</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Надчертаване</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Долен индекс</translation>
     </message>
@@ -13112,12 +13166,12 @@ is already in the list.</source>
         <translation>Специални символи...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Други...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Градус</translation>
     </message>
@@ -13269,7 +13323,7 @@ is already in the list.</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Вмъкване на символ...</translation>
     </message>
@@ -13406,9 +13460,24 @@ is already in the list.</source>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Тема на потребителския интерфейс:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Показва бутоните, полетата за въвеждане, списъците и другите контроли в стила на операционната система вместо в стила на темата по подразбиране</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Използване на собствените контроли на операционната система</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Цветове</translation>
     </message>
 </context>
 <context>
@@ -13423,6 +13492,121 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Тема</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Фон на прозореца</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Ленти с инструменти и лента на състоянието</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Списъци и полета за въвеждане</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Редуващи се редове</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Текст</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Второстепенен текст и икони</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Текст на лентата на състоянието</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Указания, единици и клавишни комбинации</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Текст на неактивни елементи</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Разделителни линии</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Рамки</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Акцент</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Акцент (при посочване)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Акцент (при натискане)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Избор</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Рамка на избора</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Открояване при посочване</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Открояване при натискане</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Фон на подсказките</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Текст на подсказките</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Светъл режим:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Тъмен режим:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Избор на потребителски цвят</translation>
     </message>
 </context>
 <context>
@@ -13853,26 +14037,6 @@ is already in the list.</source>
         <source>Light</source>
         <translation>Светъл</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Тези настройки влияят на разделителната способност и мащаба на потребителския интерфейс на QCAD. Тези настройки могат да бъдат коригирани, ако има проблеми с потребителския интерфейс на QCAD, като например много големи или много малки икони или текстови етикети.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Автоматичен фактор на мащаба на екрана</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Активиране на високо мащабиране на DPI</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Коефициент на мащабиране:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13886,6 +14050,11 @@ is already in the list.</source>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Потребителски интерфейс</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Външният вид се определя от текущата тема.</translation>
     </message>
 </context>
 <context>
@@ -14178,7 +14347,7 @@ is already in the list.</source>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Възстановяване на настройките по подразбиране</translation>
     </message>

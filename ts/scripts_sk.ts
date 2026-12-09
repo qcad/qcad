@@ -290,7 +290,7 @@
         <translation>Nastavenia Výkresu</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Použiť nastavenia</translation>
     </message>
@@ -2242,7 +2242,7 @@ Prajete si ho obnoviť?</translation>
         <translation>História príkazov, volieb a správ</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Neplatná hodnota:</translation>
     </message>
@@ -2620,7 +2620,7 @@ Prajete si ho obnoviť?</translation>
         <translation>Presunúť prvok na požadované miesto</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Presunúť referenčný bod</translation>
     </message>
@@ -2635,7 +2635,7 @@ Prajete si ho obnoviť?</translation>
         <translation>Presunúť prvok</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Úprava bloku &quot;%1&quot;&lt;br&gt;Po dokončení vyberte &lt;i&gt;Blok &gt; Vrátiť sa späť do hlavného výkresu&lt;/i&gt;</translation>
     </message>
@@ -4292,7 +4292,7 @@ už existuje v zozname.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Späť</translation>
     </message>
@@ -5274,7 +5274,7 @@ už existuje v zozname.</translation>
         <translation>&amp;Súbor</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Formát:</translation>
@@ -6033,12 +6033,12 @@ už existuje v zozname.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Snímky vo fronte na zobrazenie:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Počet snímok, ktoré môže grafický pohľad RHI zaradiť do frontu na zobrazenie (macOS). 2 snímky: pohľad sleduje myš s menším oneskorením. 3 snímky: menej vynechaných snímok, ak je grafická karta vzhľadom na výkres pomalá.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -6473,12 +6473,12 @@ už existuje v zozname.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (nižšia latencia)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (plynulejšie pri vysokej záťaži)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ už existuje v zozname.</translation>
         <translation>Nie je vybratý žiadny obrys.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Obrys nie je uzavretý v bode %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Každý prvok obrysu musí byť úsečka, oblúk, kružnica, elipsový oblúk, elipsa, krivka alebo spline. Nájdené:</translation>
     </message>
@@ -9626,7 +9626,7 @@ už existuje v zozname.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Otváranie výkresu:</translation>
     </message>
@@ -9676,7 +9676,7 @@ už existuje v zozname.</translation>
         <translation>Formát:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Bez názvu %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ už existuje v zozname.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Otvoriť</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Priečinok na otváranie súborov</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Importované filtre sa nenašli. Končím ...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Otvoriť výkres</translation>
     </message>
@@ -10685,7 +10695,7 @@ už existuje v zozname.</translation>
         <translation>Zobrazenie rozšíreného štýlu dimenzie</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2114"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
         <source>*VARIES*</source>
         <translation>*Rôzne*</translation>
     </message>
@@ -11390,7 +11400,7 @@ už existuje v zozname.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dialógové okno súboru</translation>
     </message>
@@ -11398,6 +11408,38 @@ už existuje v zozname.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Použiť systémové súborové okno</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Priečinok</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Priečinok na otváranie súborov:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Vybrať priečinok</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Ak nie je začiarknuté, automaticky sa uloží priečinok naposledy použitý na otvorenie súboru</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Vždy použiť tento priečinok</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11415,7 +11457,7 @@ už existuje v zozname.</translation>
         <translation>Dekódovanie reťazcov v DXF/DWG ako UTF-8 (experimentálne)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Uložiť</translation>
     </message>
@@ -11440,18 +11482,20 @@ už existuje v zozname.</translation>
         <translation>(prázdne pre používateľské meno)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Súbor</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Otvoriť/Uložiť</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Uložiť</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Žiadne exportné filtre sa nenašli. Ukončujem...</translation>
     </message>
@@ -12045,7 +12089,7 @@ už existuje v zozname.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Minimálne dva body sú rovnaké.</translation>
@@ -13057,7 +13101,7 @@ už existuje v zozname.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Prednastavené:</translation>
     </message>
@@ -13103,6 +13147,16 @@ už existuje v zozname.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>Pr&amp;ečiarknuť</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Nadčiarknuť</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Dolný index</translation>
     </message>
@@ -13122,12 +13176,12 @@ už existuje v zozname.</translation>
         <translation>&amp;Špeciálne Znaky...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Ďalšie...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Stupne</translation>
     </message>
@@ -13269,7 +13323,7 @@ už existuje v zozname.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Vložiť Znak...</translation>
     </message>
@@ -13344,7 +13398,7 @@ už existuje v zozname.</translation>
         <translation>V strede Hore</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-623"/>
         <source>Simple text</source>
         <translation>Jednoduchý text</translation>
     </message>
@@ -13354,7 +13408,7 @@ už existuje v zozname.</translation>
         <translation>(jeden riadok, bez formátovania)</translation>
     </message>
     <message>
-        <location line="+628"/>
+        <location line="+645"/>
         <source>Middle Right</source>
         <translation>Vpravo V strede</translation>
     </message>
@@ -13416,9 +13470,24 @@ už existuje v zozname.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Téma používateľského rozhrania:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Zobrazí tlačidlá, vstupné polia, zoznamy a ďalšie ovládacie prvky v štýle operačného systému namiesto štýlu predvolenej témy</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Použiť natívne ovládacie prvky operačného systému</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Farby</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13502,121 @@ už existuje v zozname.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Motív</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Pozadie okna</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Panely nástrojov a stavový riadok</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Zoznamy a vstupné polia</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Striedavé riadky</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Sekundárny text a ikony</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Text stavového riadka</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Pomocné texty, jednotky a klávesové skratky</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Text neaktívnych prvkov</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Oddeľovacie čiary</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Orámovania</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Farba akcentu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Farba akcentu (ukázanie myšou)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Farba akcentu (stlačenie)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Výber</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Orámovanie výberu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Zvýraznenie pri ukázaní myšou</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Zvýraznenie pri stlačení</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Pozadie bublinového pomocníka</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Text bublinového pomocníka</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Svetlý režim:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Tmavý režim:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Vybrať vlastnú farbu</translation>
     </message>
 </context>
 <context>
@@ -13863,26 +14047,6 @@ už existuje v zozname.</translation>
         <source>Light</source>
         <translation>Svetlý</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Tieto nastavenia ovplyvňujú rozlíšenie a mierku používateľského rozhrania QCAD. Tieto nastavenia môžete upraviť, ak sa vyskytnú problémy s používateľským rozhraním QCAD, napríklad veľmi veľké alebo veľmi malé ikony alebo textové štítky.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatický faktor mierky obrazovky</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Povolenie vysokého škálovania DPI</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Faktor mierky:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13896,6 +14060,11 @@ už existuje v zozname.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Používateľské rozhranie</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Vzhľad je určený aktuálnou témou.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14357,7 @@ už existuje v zozname.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Obnoviť predvolené</translation>
     </message>

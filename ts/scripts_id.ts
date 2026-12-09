@@ -290,7 +290,7 @@
         <translation>Preferensi Gambar</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Menerapkan preferensi</translation>
     </message>
@@ -2238,7 +2238,7 @@ Apakah Anda ingin memulihkannya?</translation>
         <translation>Riwayat perintah, opsi dan pesan</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Nilai tidak valid:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Apakah Anda ingin memulihkannya?</translation>
         <translation>Memindahkan entitas ke lokasi yang diinginkan</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Pindahkan Titik Referensi</translation>
     </message>
@@ -2631,7 +2631,7 @@ Apakah Anda ingin memulihkannya?</translation>
         <translation>Pindahkan Entitas</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Mengedit blok &quot;%1&quot; &lt;br&gt;Pilih &lt;i&gt;Blok &gt; Kembali ke Gambar Utama&lt;/i&gt; setelah selesai</translation>
     </message>
@@ -4284,7 +4284,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Kembali</translation>
     </message>
@@ -5264,7 +5264,7 @@ sudah ada dalam daftar.</translation>
         <translation>&amp;File</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -6038,12 +6038,12 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Frame dalam antrean tampilan:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jumlah frame yang dapat diantrekan oleh tampilan grafik RHI untuk ditampilkan (macOS). 2 frame: tampilan mengikuti mouse dengan jeda lebih singkat. 3 frame: lebih sedikit frame yang terlewat jika kartu grafis terlalu lambat untuk gambar.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6463,12 +6463,12 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (latensi lebih rendah)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (lebih halus saat beban berat)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6584,12 +6584,12 @@ sudah ada dalam daftar.</translation>
         <translation>Tidak ada batas yang dipilih.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Loop tidak tertutup pada titik %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Setiap entitas batas harus berupa garis, busur, lingkaran, busur elips, elips, polyline, atau spline. Ditemukan:</translation>
     </message>
@@ -9616,7 +9616,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Membuka gambar:</translation>
     </message>
@@ -9666,7 +9666,7 @@ sudah ada dalam daftar.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Tanpa judul %1</translation>
     </message>
@@ -9768,11 +9768,21 @@ sudah ada dalam daftar.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Buka</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Folder untuk Membuka File</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Tidak ada filter impor yang ditemukan. Membatalkan...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Buka Gambar</translation>
     </message>
@@ -10671,7 +10681,7 @@ sudah ada dalam daftar.</translation>
         <translation>Desimal/presisi untuk nilai properti yang ditampilkan:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11376,7 +11386,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dialog File</translation>
     </message>
@@ -11384,6 +11394,38 @@ sudah ada dalam daftar.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Gunakan dialog file sistem</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Folder</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Folder untuk membuka file:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Pilih Folder</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Jika tidak dicentang, folder yang terakhir digunakan untuk membuka file disimpan secara otomatis</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Selalu gunakan folder ini</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11401,7 +11443,7 @@ sudah ada dalam daftar.</translation>
         <translation>Menguraikan kode string dalam DXF/DWG sebagai UTF-8 (eksperimental)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Menyimpan</translation>
     </message>
@@ -11426,18 +11468,20 @@ sudah ada dalam daftar.</translation>
         <translation>(kosong untuk nama pengguna)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>File</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Buka/Simpan</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Simpan</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Tidak ada filter ekspor yang ditemukan. Membatalkan...</translation>
     </message>
@@ -12025,7 +12069,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Setidaknya dua titik identik.</translation>
@@ -13037,7 +13081,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Nilai default:</translation>
     </message>
@@ -13083,6 +13127,16 @@ sudah ada dalam daftar.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Coret</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>Garis &amp;atas</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>Subskrip</translation>
     </message>
@@ -13102,12 +13156,12 @@ sudah ada dalam daftar.</translation>
         <translation>Karakter Khusus...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Lainnya...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Derajat</translation>
     </message>
@@ -13259,7 +13313,7 @@ sudah ada dalam daftar.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Sisipkan Simbol...</translation>
     </message>
@@ -13396,9 +13450,24 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Tema antarmuka pengguna:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Menampilkan tombol, kolom input, daftar, dan kontrol lainnya dengan gaya sistem operasi, bukan gaya tema default</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Gunakan kontrol asli sistem operasi</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Warna</translation>
     </message>
 </context>
 <context>
@@ -13413,6 +13482,121 @@ sudah ada dalam daftar.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Latar belakang jendela</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Bilah alat dan bilah status</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Daftar dan kolom input</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Baris berselang-seling</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Teks</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Teks sekunder dan ikon</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Teks bilah status</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Petunjuk, satuan, dan pintasan</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Teks nonaktif</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Garis pemisah</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Garis tepi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Aksen</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Aksen (kursor di atas)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Aksen (ditekan)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Seleksi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Garis tepi seleksi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Sorotan saat kursor di atas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Sorotan saat ditekan</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Latar belakang tooltip</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Teks tooltip</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Mode Terang:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Mode Gelap:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Pilih warna kustom</translation>
     </message>
 </context>
 <context>
@@ -13843,26 +14027,6 @@ sudah ada dalam daftar.</translation>
         <source>Light</source>
         <translation>Terang</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Pengaturan ini memengaruhi resolusi dan skala antarmuka pengguna QCAD. Preferensi ini dapat disesuaikan jika ada masalah dengan antarmuka pengguna QCAD, seperti ikon atau label teks yang sangat besar atau sangat kecil.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Faktor skala layar otomatis</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Mengaktifkan penskalaan DPI tinggi</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Faktor skala:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13876,6 +14040,11 @@ sudah ada dalam daftar.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Antarmuka Pengguna</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Penampilan ditentukan oleh tema saat ini.</translation>
     </message>
 </context>
 <context>
@@ -14168,7 +14337,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Memulihkan default</translation>
     </message>

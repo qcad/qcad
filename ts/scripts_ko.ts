@@ -290,7 +290,7 @@
         <translation>도면 기본 설정</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>기본 설정 적용</translation>
     </message>
@@ -2238,7 +2238,7 @@ Do you wish to recover it?</source>
         <translation>명령, 옵션 및 메시지 기록</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>잘못된 값:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Do you wish to recover it?</source>
         <translation>엔티티를 원하는 위치로 이동</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>기준점 이동</translation>
     </message>
@@ -2631,7 +2631,7 @@ Do you wish to recover it?</source>
         <translation>엔티티 이동</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>블록 &quot;%1&quot; 편집 중&lt;br&gt;완료되면 &lt;i&gt;블록 &gt; 메인 도면으로 돌아가기&lt;/i&gt;를 선택하십시오</translation>
     </message>
@@ -4284,7 +4284,7 @@ is already in the list.</source>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>뒤로</translation>
     </message>
@@ -5264,7 +5264,7 @@ is already in the list.</source>
         <translation>파일</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>형식:</translation>
@@ -6038,12 +6038,12 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>표시 대기 프레임 수:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>RHI 그래픽 보기가 표시를 위해 대기시킬 수 있는 프레임 수입니다(macOS). 2 프레임: 보기가 마우스를 더 적은 지연으로 따라갑니다. 3 프레임: 도면에 비해 그래픽 카드가 느린 경우 누락되는 프레임이 줄어듭니다.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6463,12 +6463,12 @@ is already in the list.</source>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2(지연 시간 감소)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3(부하가 클 때 더 부드러움)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6584,12 +6584,12 @@ is already in the list.</source>
         <translation>경계를 선택하지 않았습니다.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>점 %1에서 루프가 닫히지 않았습니다.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>각 경계 엔티티는 선, 호, 원, 타원 호, 타원, 폴리라인 또는 스플라인이어야 합니다. 발견됨:</translation>
     </message>
@@ -9616,7 +9616,7 @@ is already in the list.</source>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>도면 여는 중:</translation>
     </message>
@@ -9666,7 +9666,7 @@ is already in the list.</source>
         <translation>형식:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>제목 없음 %1</translation>
     </message>
@@ -9768,11 +9768,21 @@ is already in the list.</source>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>열기</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>파일을 열 폴더</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>가져오기 필터를 찾을 수 없습니다. 중단 중...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>도면 열기</translation>
     </message>
@@ -10671,7 +10681,7 @@ is already in the list.</source>
         <translation>표시되는 특성 값의 소수 자릿수/정밀도:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>: </translation>
     </message>
@@ -11376,7 +11386,7 @@ is already in the list.</source>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>파일 대화 상자</translation>
     </message>
@@ -11384,6 +11394,38 @@ is already in the list.</source>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>시스템 파일 대화 상자 사용</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>폴더</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>파일을 열 폴더:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>폴더 선택</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>선택하지 않으면 파일을 여는 데 마지막으로 사용한 폴더가 자동으로 저장됩니다</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>항상 이 폴더 사용</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11401,7 +11443,7 @@ is already in the list.</source>
         <translation>DXF/DWG의 문자열을 UTF-8로 디코딩(실험 중)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>저장</translation>
     </message>
@@ -11426,18 +11468,20 @@ is already in the list.</source>
         <translation>(비워 두면 사용자 이름 사용)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>파일</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>열기/저장</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>저장</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>내보내기 필터를 찾을 수 없습니다. 중단 중...</translation>
     </message>
@@ -12025,7 +12069,7 @@ is already in the list.</source>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>최소 두 개의 점이 동일합니다.</translation>
@@ -13037,7 +13081,7 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>기본값:</translation>
     </message>
@@ -13083,6 +13127,16 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>취소선(&amp;S)</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>윗줄(&amp;O)</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>아래 첨자</translation>
     </message>
@@ -13102,12 +13156,12 @@ is already in the list.</source>
         <translation>특수 문자...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>기타...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>도</translation>
     </message>
@@ -13259,7 +13313,7 @@ is already in the list.</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>기호 삽입...</translation>
     </message>
@@ -13396,9 +13450,24 @@ is already in the list.</source>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>사용자 인터페이스 테마:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>버튼, 입력 필드, 목록 및 기타 컨트롤을 기본 테마의 스타일 대신 운영 체제의 스타일로 표시합니다</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>운영 체제의 네이티브 컨트롤 사용</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>색상</translation>
     </message>
 </context>
 <context>
@@ -13413,6 +13482,121 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Theme</source>
         <translation>테마</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>창 배경</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>도구 모음 및 상태 표시줄</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>목록 및 입력 필드</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>교대 행</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>텍스트</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>보조 텍스트 및 아이콘</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>상태 표시줄 텍스트</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>힌트, 단위 및 단축키</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>비활성화된 텍스트</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>구분선</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>테두리</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>강조색</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>강조색(마우스 오버)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>강조색(누름)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>선택 항목</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>선택 항목 테두리</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>마우스 오버 강조 표시</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>누름 강조 표시</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>도구 설명 배경</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>도구 설명 텍스트</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>라이트 모드:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>다크 모드:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>사용자 지정 색상 선택</translation>
     </message>
 </context>
 <context>
@@ -13843,26 +14027,6 @@ is already in the list.</source>
         <source>Light</source>
         <translation>라이트</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>이러한 설정은 QCAD 사용자 인터페이스의 해상도 및 배율에 영향을 줍니다. 아이콘이나 텍스트 레이블이 너무 크거나 작은 등 QCAD의 사용자 인터페이스에 문제가 있는 경우 이러한 기본 설정을 조정할 수 있습니다.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>자동 화면 배율</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>높은 DPI 배율 조정 사용</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>배율:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13876,6 +14040,11 @@ is already in the list.</source>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>사용자 인터페이스</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>모양은 현재 테마에 의해 결정됩니다.</translation>
     </message>
 </context>
 <context>
@@ -14168,7 +14337,7 @@ is already in the list.</source>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>기본값 복원</translation>
     </message>

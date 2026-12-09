@@ -290,7 +290,7 @@
         <translation>Ritningsinställningar</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Verkställ ändringar</translation>
     </message>
@@ -2238,7 +2238,7 @@ Vill du återställa den?</translation>
         <translation>Historik över kommandon, alternativ och meddelanden</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Ogiltigt värde:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Vill du återställa den?</translation>
         <translation>Flytta enheten till önskad plats</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Flytta referenspunkt</translation>
     </message>
@@ -2631,7 +2631,7 @@ Vill du återställa den?</translation>
         <translation>Flytta enhet</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Redigera block &quot;%1&quot;&lt;br&gt;Välj &lt;i&gt;Block &gt; Återgå till huvudritning&lt;/i&gt; när du är klar</translation>
     </message>
@@ -4286,7 +4286,7 @@ finns redan i listan.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Tillbaka</translation>
     </message>
@@ -5267,7 +5267,7 @@ finns redan i listan.</translation>
         <translation>Fil</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -6021,12 +6021,12 @@ finns redan i listan.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildrutor i kö för visning:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Antal bildrutor som RHI-grafikvyn kan köa för visning (macOS). 2 bildrutor: vyn följer musen med mindre fördröjning. 3 bildrutor: färre tappade bildrutor om grafikkortet är långsamt i förhållande till ritningen.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6466,12 +6466,12 @@ finns redan i listan.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (lägre fördröjning)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (jämnare vid hög belastning)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6587,12 +6587,12 @@ finns redan i listan.</translation>
         <translation>Ingen gräns har valts.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Slingan är inte stängd vid punkt %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Varje gränsenhet måste vara en linje, en båge, en cirkel, en ellipsbåge, en ellips, en polylinje eller en spline. Hittades:</translation>
     </message>
@@ -9619,7 +9619,7 @@ finns redan i listan.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Öppnar ritning:</translation>
     </message>
@@ -9669,7 +9669,7 @@ finns redan i listan.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Utan titel %1</translation>
     </message>
@@ -9773,11 +9773,21 @@ finns redan i listan.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Öppna</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Mapp för att öppna filer</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Inga importfilter har hittats. Avbryter...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Öppna ritning</translation>
     </message>
@@ -10626,7 +10636,7 @@ finns redan i listan.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11381,18 +11391,20 @@ finns redan i listan.</translation>
 <context>
     <name>SaveAs</name>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Fil</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Öppna/Spara</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Spara</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Inga exportfilter har hittats. Avbryter...</translation>
     </message>
@@ -11407,7 +11419,7 @@ finns redan i listan.</translation>
         <translation>Spara som...</translation>
     </message>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dialog för filer</translation>
     </message>
@@ -11415,6 +11427,38 @@ finns redan i listan.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Använd systemets fildialogruta</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Mapp</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Mapp för att öppna filer:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Välj mapp</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Om rutan inte är markerad sparas automatiskt den mapp som senast användes för att öppna en fil</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Använd alltid den här mappen</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11432,7 +11476,7 @@ finns redan i listan.</translation>
         <translation>Avkodning av strängar i DXF/DWG som UTF-8 (experimentellt)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Spara</translation>
     </message>
@@ -12033,7 +12077,7 @@ finns redan i listan.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Minst två punkter är identiska.</translation>
@@ -13045,7 +13089,7 @@ finns redan i listan.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Standardvärde:</translation>
     </message>
@@ -13091,6 +13135,16 @@ finns redan i listan.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Genomstrykning</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>Ö&amp;verstrykning</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Nedsänkt</translation>
     </message>
@@ -13110,12 +13164,12 @@ finns redan i listan.</translation>
         <translation>&amp;Specialtecken...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Andra...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Grad</translation>
     </message>
@@ -13257,7 +13311,7 @@ finns redan i listan.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Infoga symbol...</translation>
     </message>
@@ -13362,7 +13416,7 @@ finns redan i listan.</translation>
         <translation>Mitten vänster</translation>
     </message>
     <message>
-        <location line="-722"/>
+        <location line="-739"/>
         <source>Simple text</source>
         <translation>Enkel text</translation>
     </message>
@@ -13372,7 +13426,7 @@ finns redan i listan.</translation>
         <translation>(en rad, ingen formatering)</translation>
     </message>
     <message>
-        <location line="+657"/>
+        <location line="+674"/>
         <source>Top Right</source>
         <translation>Överst till höger</translation>
     </message>
@@ -13404,9 +13458,24 @@ finns redan i listan.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Tema för användargränssnittet:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Visar knappar, inmatningsfält, listor och andra kontroller i operativsystemets stil i stället för standardtemats stil</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Använd operativsystemets egna kontroller</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Färger</translation>
     </message>
 </context>
 <context>
@@ -13421,6 +13490,121 @@ finns redan i listan.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Fönsterbakgrund</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Verktygsfält och statusfält</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Listor och inmatningsfält</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Alternerande rader</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Sekundär text och ikoner</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Text i statusfältet</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Ledtexter, enheter och genvägar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Inaktiverad text</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Avgränsningslinjer</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Kanter</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Accentfärg</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Accentfärg (hovring)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Accentfärg (nedtryckt)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Markering</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Markeringskant</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Framhävning vid hovring</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Framhävning vid tryck</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Bakgrund för verktygstips</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Text i verktygstips</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Ljust läge:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Mörkt läge:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Välj anpassad färg</translation>
     </message>
 </context>
 <context>
@@ -13851,26 +14035,6 @@ finns redan i listan.</translation>
         <source>Light</source>
         <translation>Ljust</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Dessa inställningar påverkar upplösningen och skalan i QCAD:s användargränssnitt. Dessa inställningar kan justeras om det finns problem med användargränssnittet i QCAD, t.ex. mycket stora eller mycket små ikoner eller textetiketter.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatisk skalfaktor för skärmen</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Aktivera hög DPI-skalning</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Skalfaktor:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13884,6 +14048,11 @@ finns redan i listan.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Användargränssnitt</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Utseendet bestäms av det aktuella temat.</translation>
     </message>
 </context>
 <context>
@@ -14176,7 +14345,7 @@ finns redan i listan.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Återställ standardvärden</translation>
     </message>

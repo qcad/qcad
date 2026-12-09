@@ -290,7 +290,7 @@
         <translation>Tùy chọn bản vẽ</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Áp dụng tùy chọn</translation>
     </message>
@@ -2238,7 +2238,7 @@ Bạn có muốn khôi phục không?</translation>
         <translation>Lịch sử lệnh, tùy chọn và thông báo</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Giá trị không hợp lệ:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Bạn có muốn khôi phục không?</translation>
         <translation>Di chuyển đối tượng đến vị trí mong muốn</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Di chuyển điểm tham chiếu</translation>
     </message>
@@ -2631,7 +2631,7 @@ Bạn có muốn khôi phục không?</translation>
         <translation>Di chuyển đối tượng</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Đang sửa khối &quot;%1&quot;&lt;br&gt;Chọn &lt;i&gt;Khối &gt; Quay lại bản vẽ chính&lt;/i&gt; khi hoàn tất</translation>
     </message>
@@ -4284,7 +4284,7 @@ is already in the list.</source>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Quay lại</translation>
     </message>
@@ -5264,7 +5264,7 @@ is already in the list.</source>
         <translation>&amp;Tệp</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Định dạng:</translation>
@@ -6070,12 +6070,12 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Số khung hình xếp hàng chờ hiển thị:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Số khung hình mà khung nhìn đồ họa RHI có thể xếp hàng chờ hiển thị (macOS). 2 khung hình: khung nhìn bám theo chuột với độ trễ thấp hơn. 3 khung hình: ít bị rớt khung hình hơn nếu card đồ họa chậm so với bản vẽ.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6463,12 +6463,12 @@ is already in the list.</source>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (độ trễ thấp hơn)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (mượt hơn khi tải nặng)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6584,12 +6584,12 @@ is already in the list.</source>
         <translation>Chưa chọn ranh giới.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Vòng không khép kín tại điểm %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Mỗi đối tượng ranh giới phải là đường, cung, đường tròn, cung elip, elip, đa tuyến hoặc spline. Đã tìm thấy:</translation>
     </message>
@@ -9616,7 +9616,7 @@ is already in the list.</source>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Đang mở bản vẽ:</translation>
     </message>
@@ -9666,7 +9666,7 @@ is already in the list.</source>
         <translation>Định dạng:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Chưa đặt tên %1</translation>
     </message>
@@ -9768,11 +9768,21 @@ is already in the list.</source>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Mở</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Thư mục để mở tệp</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Không tìm thấy bộ lọc nhập nào. Đang hủy bỏ...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Mở bản vẽ</translation>
     </message>
@@ -10671,7 +10681,7 @@ is already in the list.</source>
         <translation>Chỉ cập nhật khi không có gì thay đổi trong thời gian trễ cập nhật</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11376,7 +11386,7 @@ is already in the list.</source>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Hộp thoại tệp</translation>
     </message>
@@ -11384,6 +11394,38 @@ is already in the list.</source>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Dùng hộp thoại tệp của hệ thống</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Thư mục</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Thư mục để mở tệp:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Chọn thư mục</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Nếu bỏ chọn, thư mục dùng lần cuối để mở tệp sẽ được lưu tự động</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Luôn dùng thư mục này</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11401,7 +11443,7 @@ is already in the list.</source>
         <translation>Giải mã chuỗi trong DXF/DWG dưới dạng UTF-8 (thử nghiệm)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Đang lưu</translation>
     </message>
@@ -11426,18 +11468,20 @@ is already in the list.</source>
         <translation>(để trống nếu là tên người dùng)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Tệp</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Mở/Lưu</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Lưu</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Không tìm thấy bộ lọc xuất nào. Đang hủy bỏ...</translation>
     </message>
@@ -12025,7 +12069,7 @@ is already in the list.</source>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Có ít nhất hai điểm trùng nhau.</translation>
@@ -13037,7 +13081,7 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Giá trị mặc định:</translation>
     </message>
@@ -13083,6 +13127,16 @@ is already in the list.</source>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>Gạch ng&amp;ang</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>Gạch &amp;trên</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Chỉ số dưới</translation>
     </message>
@@ -13102,12 +13156,12 @@ is already in the list.</source>
         <translation>&amp;Ký tự đặc biệt...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Khác...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Bậc</translation>
     </message>
@@ -13259,7 +13313,7 @@ is already in the list.</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Chèn ký hiệu...</translation>
     </message>
@@ -13396,9 +13450,24 @@ is already in the list.</source>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Chủ đề giao diện người dùng:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Hiển thị nút, ô nhập, danh sách và các điều khiển khác theo kiểu của hệ điều hành thay vì kiểu của chủ đề mặc định</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Dùng điều khiển gốc của hệ điều hành</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Màu</translation>
     </message>
 </context>
 <context>
@@ -13413,6 +13482,121 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Chủ đề</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Nền cửa sổ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Thanh công cụ và thanh trạng thái</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Danh sách và ô nhập</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Hàng xen kẽ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Văn bản</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Văn bản phụ và biểu tượng</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Văn bản thanh trạng thái</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Gợi ý, đơn vị và phím tắt</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Văn bản bị vô hiệu hóa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Đường phân cách</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Đường viền</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Màu nhấn</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Màu nhấn (khi di chuột)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Màu nhấn (khi bấm)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Vùng chọn</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Viền vùng chọn</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Nổi bật khi di chuột</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Nổi bật khi bấm</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Nền chú giải công cụ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Văn bản chú giải công cụ</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Chế độ sáng:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Chế độ tối:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Chọn màu tùy chỉnh</translation>
     </message>
 </context>
 <context>
@@ -13843,26 +14027,6 @@ is already in the list.</source>
         <source>Light</source>
         <translation>Sáng</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Các thiết lập này ảnh hưởng đến độ phân giải và tỷ lệ của giao diện người dùng QCAD. Có thể điều chỉnh các tùy chọn này nếu có vấn đề với giao diện người dùng của QCAD, chẳng hạn như biểu tượng hoặc nhãn văn bản quá lớn hoặc quá nhỏ.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Hệ số tỷ lệ màn hình tự động</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Bật co giãn DPI cao</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Hệ số tỷ lệ:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13876,6 +14040,11 @@ is already in the list.</source>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Giao diện người dùng</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Giao diện được xác định bởi chủ đề hiện tại.</translation>
     </message>
 </context>
 <context>
@@ -14168,7 +14337,7 @@ is already in the list.</source>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Khôi phục mặc định</translation>
     </message>

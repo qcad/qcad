@@ -290,7 +290,7 @@
         <translation>Preferencje rysunku</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Zastosuj preferencje</translation>
     </message>
@@ -2216,7 +2216,7 @@ Czy chcesz go odzyskać?</translation>
         <translation>Wiersz poleceń</translation>
     </message>
     <message>
-        <location line="+237"/>
+        <location line="+258"/>
         <source>Unknown command or invalid coordinate or value: &quot;%1&quot;</source>
         <translation>Nieznane polecenie lub nieprawidłowa współrzędna lub wartość: &quot;%1&quot;</translation>
     </message>
@@ -2241,7 +2241,7 @@ Czy chcesz go odzyskać?</translation>
         <translation>Nieudana transakcja. Proszę sprawdzić rekurencję bloku oraz zablokowane lub niewidoczne warstwy lub bloki.</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-482"/>
         <source>Widgets</source>
         <comment>PrefSectionTitle</comment>
         <translation>Widżety</translation>
@@ -2267,7 +2267,7 @@ Czy chcesz go odzyskać?</translation>
         <translation>Historia poleceń, opcji i komunikatów</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Nieprawidłowa wartość:</translation>
     </message>
@@ -2620,7 +2620,7 @@ Czy chcesz go odzyskać?</translation>
         <translation>Przenieś obiekt do określonego położenia</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Przenieś punkt odniesienia</translation>
     </message>
@@ -2635,7 +2635,7 @@ Czy chcesz go odzyskać?</translation>
         <translation>Przenieś obiekt</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Edycja bloku &quot;%1&quot;&lt;br&gt;Wybierz &lt;i&gt;Blok &gt;Powróć do głównego rysunku&lt;/i&gt; po zakończeniu</translation>
     </message>
@@ -4292,7 +4292,7 @@ jest już na liście.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Powrót</translation>
     </message>
@@ -5274,7 +5274,7 @@ jest już na liście.</translation>
         <translation>Plik</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -6033,12 +6033,12 @@ jest już na liście.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Klatki w kolejce do wyświetlenia:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Liczba klatek, które widok graficzny RHI może umieścić w kolejce do wyświetlenia (macOS). 2 klatki: widok podąża za myszą z mniejszym opóźnieniem. 3 klatki: mniej pominiętych klatek, jeśli karta graficzna jest zbyt wolna w stosunku do rysunku.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -6473,12 +6473,12 @@ jest już na liście.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (mniejsze opóźnienie)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (płynniej przy dużym obciążeniu)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ jest już na liście.</translation>
         <translation>Nie zaznaczono granicy.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Kontur nie zamknięty w punkcie %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Każdy obiekt konturu musi być linią, łukiem, okręgiem, łukiem elipsy, elipsą, linią łamaną lub splajnem. Odnaleziono:</translation>
     </message>
@@ -9626,7 +9626,7 @@ jest już na liście.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Otwieranie rysunku:</translation>
     </message>
@@ -9676,7 +9676,7 @@ jest już na liście.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Bez tytułu %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ jest już na liście.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Otwieranie</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Folder do otwierania plików</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Nie odnaleziono filtrów importowania. Anulowanie...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Otwórz rysunek</translation>
     </message>
@@ -10635,7 +10645,7 @@ jest już na liście.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2114"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
         <source>*VARIES*</source>
         <translation>*RÓŻNE*</translation>
     </message>
@@ -11390,7 +11400,7 @@ jest już na liście.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Okno dialogowe</translation>
     </message>
@@ -11398,6 +11408,38 @@ jest już na liście.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Używanie systemowego okna dialogowego</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Folder</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Folder do otwierania plików:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Wybierz folder</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Jeśli opcja nie jest zaznaczona, folder ostatnio użyty do otwarcia pliku jest zapamiętywany automatycznie</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Zawsze używaj tego folderu</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11415,7 +11457,7 @@ jest już na liście.</translation>
         <translation>Dekoduj ciągi w DXF/DWG jako UTF-8 (eksperymentalnie)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Zapisywanie</translation>
     </message>
@@ -11440,18 +11482,20 @@ jest już na liście.</translation>
         <translation>(puste dla nazwy użytkownika)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Plik</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Otwieranie/zapisywanie</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Zapisywanie</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Nie odnaleziono filtrów eksportowania. Anulowanie...</translation>
     </message>
@@ -12045,7 +12089,7 @@ jest już na liście.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Co najmniej dwa punkty są identyczne.</translation>
@@ -13057,7 +13101,7 @@ jest już na liście.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Domyślna wartość:</translation>
     </message>
@@ -13103,6 +13147,16 @@ jest już na liście.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>Prze&amp;kreślenie</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Nadkreślenie</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>Indeks dolny</translation>
     </message>
@@ -13122,12 +13176,12 @@ jest już na liście.</translation>
         <translation>Znaki specjalne...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Inne...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Stopień</translation>
     </message>
@@ -13269,7 +13323,7 @@ jest już na liście.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Wstaw symbol...</translation>
     </message>
@@ -13344,7 +13398,7 @@ jest już na liście.</translation>
         <translation>Lewa górna</translation>
     </message>
     <message>
-        <location line="-574"/>
+        <location line="-591"/>
         <source>Simple text</source>
         <translation>Prosty tekst</translation>
     </message>
@@ -13354,7 +13408,7 @@ jest już na liście.</translation>
         <translation>(jeden wiersz, bez formatowania)</translation>
     </message>
     <message>
-        <location line="+773"/>
+        <location line="+790"/>
         <source>Base Center</source>
         <translation>Podstawa - środek</translation>
     </message>
@@ -13416,9 +13470,24 @@ jest już na liście.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Motyw interfejsu użytkownika:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Wyświetla przyciski, pola wprowadzania, listy i inne kontrolki w stylu systemu operacyjnego zamiast w stylu domyślnego motywu</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Użyj natywnych kontrolek systemu operacyjnego</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Kolory</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13502,121 @@ jest już na liście.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Styl</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Tło okna</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Paski narzędzi i pasek stanu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Listy i pola wprowadzania</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Naprzemienne wiersze</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Tekst drugorzędny i ikony</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Tekst paska stanu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Wskazówki, jednostki i skróty</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Tekst nieaktywny</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Linie oddzielające</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Obramowania</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Akcent</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Akcent (po najechaniu)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Akcent (po naciśnięciu)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Zaznaczenie</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Obramowanie zaznaczenia</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Podświetlenie po najechaniu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Podświetlenie po naciśnięciu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Tło podpowiedzi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Tekst podpowiedzi</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Tryb jasny:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Tryb ciemny:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Wybierz własny kolor</translation>
     </message>
 </context>
 <context>
@@ -13863,26 +14047,6 @@ jest już na liście.</translation>
         <source>Light</source>
         <translation>Jasny</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Ustawienia te wpływają na rozdzielczość i skalę interfejsu użytkownika programu QCAD. Te preferencje można dostosować, jeśli występują problemy z interfejsem użytkownika programu QCAD, takie jak bardzo duże lub bardzo małe ikony lub etykiety tekstowe.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatyczny współczynnik skali ekranu</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Włącz skalowanie wysokiego DPI</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Współczynnik skali:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13896,6 +14060,11 @@ jest już na liście.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Interfejs użytkownika</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Wygląd jest określony przez bieżący motyw.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14357,7 @@ jest już na liście.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Przywróć ustawienia domyślne</translation>
     </message>

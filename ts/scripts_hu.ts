@@ -290,7 +290,7 @@
         <translation>Rajzolási beállítások</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Beállítások alkalmazása</translation>
     </message>
@@ -2238,7 +2238,7 @@ Szeretné helyreállítani?</translation>
         <translation>Parancsok, opciók és üzenetek előzményei</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Érvénytelen érték:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Szeretné helyreállítani?</translation>
         <translation>Helyezze át az elemet a kívánt helyre</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Helyezze át a referenciapontot</translation>
     </message>
@@ -2631,7 +2631,7 @@ Szeretné helyreállítani?</translation>
         <translation>Elem áthelyezése</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>&quot;%1&quot; blokk szerkesztése &lt;br&gt;Válassza a &lt;i&gt;Blokk &gt; Vissza a fő rajzhoz&lt;/i&gt; lehetőséget, ha kész</translation>
     </message>
@@ -4284,7 +4284,7 @@ már szerepel a listában.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Vissza</translation>
     </message>
@@ -5265,7 +5265,7 @@ már szerepel a listában.</translation>
         <translation>&amp;Fájl</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Formátum:</translation>
@@ -6039,12 +6039,12 @@ már szerepel a listában.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Megjelenítésre várakozó képkockák:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Az RHI rajz nézet által megjelenítésre sorba állítható képkockák száma (macOS). 2 képkocka: a nézet kisebb késéssel követi az egeret. 3 képkocka: kevesebb képkocka marad ki, ha a videokártya lassú a rajzhoz képest.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6464,12 +6464,12 @@ már szerepel a listában.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (kisebb késleltetés)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (egyenletesebb nagy terhelés mellett)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6585,12 +6585,12 @@ már szerepel a listában.</translation>
         <translation>Nincs határvonal kijelölve.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>A hurok nincs lezárva ennél a pontnál: %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>A határvonal elemei csak vonal, ív, kör, ellipszis ív, ellipszis, vonallánc vagy spline lehet. Ez található:</translation>
     </message>
@@ -9617,7 +9617,7 @@ már szerepel a listában.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Rajz megnyitása:</translation>
     </message>
@@ -9667,7 +9667,7 @@ már szerepel a listában.</translation>
         <translation>Formátum:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Névtelen %1</translation>
     </message>
@@ -9769,11 +9769,21 @@ már szerepel a listában.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Megnyitás</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Mappa fájlok megnyitásához</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Nincsenek importálási szűrők. Megszakítás...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Rajz megnyitása</translation>
     </message>
@@ -10622,7 +10632,7 @@ már szerepel a listában.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11377,18 +11387,20 @@ már szerepel a listában.</translation>
 <context>
     <name>SaveAs</name>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Fájl</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Megnyitás/Mentés</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Mentés</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Nincsenek exportálási szűrők. Megszakítás...</translation>
     </message>
@@ -11403,7 +11415,7 @@ már szerepel a listában.</translation>
         <translation>Mentés más&amp;ként...</translation>
     </message>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Fájl ablak</translation>
     </message>
@@ -11411,6 +11423,38 @@ már szerepel a listában.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>A rendszer fájlablakának használata</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Mappa</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Mappa fájlok megnyitásához:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Mappa kiválasztása</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Ha nincs bejelölve, a program automatikusan megjegyzi a fájl megnyitásához legutóbb használt mappát</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Mindig ezt a mappát használja</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11428,7 +11472,7 @@ már szerepel a listában.</translation>
         <translation>Karakterláncok dekódolása DXF/DWG fájlokból UTF-8 kódolással (kísérleti)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Mentés</translation>
     </message>
@@ -12026,7 +12070,7 @@ már szerepel a listában.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Legalább két pont azonos.</translation>
@@ -13038,7 +13082,7 @@ már szerepel a listában.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Alapértelmezett érték:</translation>
     </message>
@@ -13084,6 +13128,16 @@ már szerepel a listában.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>Á&amp;thúzott</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>Fölé&amp;húzott</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Alsó index</translation>
     </message>
@@ -13103,12 +13157,12 @@ már szerepel a listában.</translation>
         <translation>Speciális &amp;karakterek...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Továbbiak...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Fok</translation>
     </message>
@@ -13260,7 +13314,7 @@ már szerepel a listában.</translation>
         <translation>Ctrl-I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Szimbólum beszúrása...</translation>
     </message>
@@ -13397,9 +13451,24 @@ már szerepel a listában.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Felület megjelenése:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>A gombokat, beviteli mezőket, listákat és egyéb vezérlőket az alapértelmezett téma stílusa helyett az operációs rendszer stílusában jeleníti meg</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Az operációs rendszer natív vezérlőinek használata</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Színek</translation>
     </message>
 </context>
 <context>
@@ -13414,6 +13483,121 @@ már szerepel a listában.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Megjelenés</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Ablak háttere</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Eszköztárak és állapotjelző sor</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Listák és beviteli mezők</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Váltakozó sorok</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Szöveg</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Másodlagos szöveg és ikonok</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Állapotjelző sor szövege</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Tippek, mértékegységek és gyorsbillentyűk</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Letiltott szöveg</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Elválasztó vonalak</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Szegélyek</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Kiemelőszín</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Kiemelőszín (rámutatáskor)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Kiemelőszín (lenyomva)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Kijelölés</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Kijelölés szegélye</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Kiemelés rámutatáskor</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Kiemelés lenyomáskor</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Elemleírás háttere</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Elemleírás szövege</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Világos mód:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Sötét mód:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Egyéni szín kiválasztása</translation>
     </message>
 </context>
 <context>
@@ -13845,26 +14029,6 @@ már szerepel a listában.</translation>
         <source>Light</source>
         <translation>Világos</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Ezek a beállítások a QCAD felhasználói felület felbontását és méretarányát befolyásolják. Ezeket a beállításokat akkor lehet szükséges módosítani, ha a  felhasználói felületen problémák merülnek fel, például túl nagy vagy túl kicsi ikonok illetve szövegek.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatikus képernyő méretezési tényező</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Méretezés nagy képpontsűrűségű képernyőhöz</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Méretezési tényező:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13878,6 +14042,11 @@ már szerepel a listában.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Felhasználói felület</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>A megjelenést az aktuális téma határozza meg.</translation>
     </message>
 </context>
 <context>
@@ -14170,7 +14339,7 @@ már szerepel a listában.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Alapértelmezett értékek visszaállítása</translation>
     </message>

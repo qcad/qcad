@@ -290,7 +290,7 @@
         <translation>Çizim Tercihleri</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Tercihleri uygula</translation>
     </message>
@@ -2238,7 +2238,7 @@ Kurtarmak ister misiniz?</translation>
         <translation>Komutların, seçeneklerin ve mesajların geçmişi</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Geçersiz değer:</translation>
     </message>
@@ -2616,7 +2616,7 @@ Kurtarmak ister misiniz?</translation>
         <translation>Varlığı istenen konuma taşıma</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Referans Noktasını Taşı</translation>
     </message>
@@ -2631,7 +2631,7 @@ Kurtarmak ister misiniz?</translation>
         <translation>Varlığı Taşı</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>&quot;%1&quot; bloğunu düzenleme &lt;br&gt;İşiniz bittiğinde &lt;i&gt;Blok &gt; Ana Çizime Dön&lt;/i&gt; seçeneğini belirleyin</translation>
     </message>
@@ -4284,7 +4284,7 @@ zaten listede.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Geri</translation>
     </message>
@@ -5264,7 +5264,7 @@ zaten listede.</translation>
         <translation>&amp;Dosya</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Biçim:</translation>
@@ -6018,12 +6018,12 @@ zaten listede.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Görüntüleme için kuyruğa alınan kareler:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>RHI grafik görünümünün görüntüleme için kuyruğa alabileceği kare sayısı (macOS). 2 kare: görünüm fareyi daha az gecikmeyle izler. 3 kare: ekran kartı çizime kıyasla yavaşsa daha az kare atlanır.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6463,12 +6463,12 @@ zaten listede.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (daha düşük gecikme)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (yoğun yük altında daha akıcı)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6584,12 +6584,12 @@ zaten listede.</translation>
         <translation>Sınır seçilmedi.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Döngü %1 noktasında kapalı değil.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Her bir sınır varlığı bir çizgi, yay, daire, elips yayı, elips, çoklu çizgi veya spline olmalıdır. Bulunan:</translation>
     </message>
@@ -9616,7 +9616,7 @@ zaten listede.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Çizim açılıyor:</translation>
     </message>
@@ -9666,7 +9666,7 @@ zaten listede.</translation>
         <translation>Biçim:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>%1 isimsiz</translation>
     </message>
@@ -9768,11 +9768,21 @@ zaten listede.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Aç</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Dosya Açma Klasörü</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Hiçbir içe alma filtresi bulunamadı. Durduruluyor...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Çizim Aç</translation>
     </message>
@@ -10671,7 +10681,7 @@ zaten listede.</translation>
         <translation>Gelişmiş boyut stili geçersiz kılmalarını görüntüleme</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11376,7 +11386,7 @@ zaten listede.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dosya İletişim Kutusu</translation>
     </message>
@@ -11384,6 +11394,38 @@ zaten listede.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Sistem dosya iletişim kutusunu kullan</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Klasör</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Dosya açma klasörü:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Klasör Seç</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>İşaretli değilse, dosya açmak için en son kullanılan klasör otomatik olarak kaydedilir</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Her zaman bu klasörü kullan</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11401,7 +11443,7 @@ zaten listede.</translation>
         <translation>DXF/DWG&apos;deki dizeleri UTF-8 olarak çözme (deneysel)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Kaydetme</translation>
     </message>
@@ -11426,18 +11468,20 @@ zaten listede.</translation>
         <translation>(kullanıcı adı için boş)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Dosya</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Aç/Kaydet</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Kaydet</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Hiçbir dışa  alma filtresi bulunamadı. Durduruluyor ...</translation>
     </message>
@@ -12025,7 +12069,7 @@ zaten listede.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>En az iki nokta aynıdır.</translation>
@@ -13037,7 +13081,7 @@ zaten listede.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Varsayılan değer:</translation>
     </message>
@@ -13083,6 +13127,16 @@ zaten listede.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>Üstü &amp;çizili</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>Ü&amp;st çizgi</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>Alt simge</translation>
     </message>
@@ -13102,12 +13156,12 @@ zaten listede.</translation>
         <translation>Özel Karakterler...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Diğerleri...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Derece</translation>
     </message>
@@ -13259,7 +13313,7 @@ zaten listede.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Sembol Ekle...</translation>
     </message>
@@ -13396,9 +13450,24 @@ zaten listede.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Kullanıcı arayüzü teması:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Düğmeleri, giriş alanlarını, listeleri ve diğer denetimleri varsayılan temanın stili yerine işletim sisteminin stilinde gösterir</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>İşletim sisteminin yerel denetimlerini kullan</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Renkler</translation>
     </message>
 </context>
 <context>
@@ -13413,6 +13482,121 @@ zaten listede.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Pencere arka planı</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Araç çubukları ve durum çubuğu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Listeler ve giriş alanları</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Alternatif satırlar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Metin</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>İkincil metin ve simgeler</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Durum çubuğu metni</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>İpuçları, birimler ve kısayollar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Devre dışı metin</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Ayırıcı çizgiler</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Kenarlıklar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Vurgu rengi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Vurgu rengi (üzerine gelindiğinde)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Vurgu rengi (basıldığında)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Seçim</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Seçim kenarlığı</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Üzerine gelme vurgusu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Basılma vurgusu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Araç ipucu arka planı</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Araç ipucu metni</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Açık Mod:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Koyu Mod:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Özel renk seç</translation>
     </message>
 </context>
 <context>
@@ -13843,26 +14027,6 @@ zaten listede.</translation>
         <source>Light</source>
         <translation>Açık</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Bu ayarlar QCAD kullanıcı arayüzünün çözünürlüğünü ve ölçeğini etkiler. QCAD&apos;in kullanıcı arayüzünde çok büyük veya çok küçük simgeler veya metin etiketleri gibi sorunlar varsa bu tercihler ayarlanabilir.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Otomatik ekran ölçek faktörü</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Yüksek DPI ölçeklendirmeyi etkinleştir</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Ölçek faktörü:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13876,6 +14040,11 @@ zaten listede.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Kullanıcı Arayüzü</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Görünüş, geçerli tema tarafından belirlenir.</translation>
     </message>
 </context>
 <context>
@@ -14168,7 +14337,7 @@ zaten listede.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Varsayılanları geri yükle</translation>
     </message>

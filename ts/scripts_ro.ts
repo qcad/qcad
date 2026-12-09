@@ -290,7 +290,7 @@
         <translation>Preferințe de desenare</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Aplicați preferințele</translation>
     </message>
@@ -2242,7 +2242,7 @@ Doriți să îl recuperați?</translation>
         <translation>Istoricul comenzilor, opțiunilor și mesajelor</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Valoare invalidă:</translation>
     </message>
@@ -2620,7 +2620,7 @@ Doriți să îl recuperați?</translation>
         <translation>Mutarea entității în locația dorită</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Mutarea punctului de referință</translation>
     </message>
@@ -2635,7 +2635,7 @@ Doriți să îl recuperați?</translation>
         <translation>Mutarea entității</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Editarea blocului &quot;%1&quot;&lt;br&gt;Alegeți &lt;i&gt;Bloc &gt; Întoarcere la desenul principal&lt;/i&gt; când ați terminat</translation>
     </message>
@@ -4292,7 +4292,7 @@ este deja în listă.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Înapoi</translation>
     </message>
@@ -5274,7 +5274,7 @@ este deja în listă.</translation>
         <translation>Fișier</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -6048,12 +6048,12 @@ este deja în listă.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cadre puse în coadă pentru afișare:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Numărul de cadre pe care vizualizarea grafică RHI le poate pune în coadă pentru afișare (macOS). 2 cadre: vizualizarea urmărește mouse-ul cu o întârziere mai mică. 3 cadre: mai puține cadre pierdute dacă placa grafică este lentă în raport cu desenul.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6473,12 +6473,12 @@ este deja în listă.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (latență mai mică)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (mai fluid la sarcină mare)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ este deja în listă.</translation>
         <translation>Nu este selectată nicio limită.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+53"/>
         <source>Loop not closed at point %1.</source>
         <translation>Bucla nu este închisă în punctul %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Fiecare entitate de delimitare trebuie să fie o linie, un arc, un cerc, un arc de elipsă, o elipsă, o polilinie sau o spline. Se găsește:</translation>
     </message>
@@ -9626,7 +9626,7 @@ este deja în listă.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Se deschide desenul:</translation>
     </message>
@@ -9676,7 +9676,7 @@ este deja în listă.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Fără titlu %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ este deja în listă.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Deschidere</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Dosar pentru deschiderea fișierelor</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Nu au fost găsite filtre de import. Abandonarea...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Deschidere desen</translation>
     </message>
@@ -10685,7 +10695,7 @@ este deja în listă.</translation>
         <translation>Decimale / precizie pentru valorile afișate ale proprietăților:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -11390,7 +11400,7 @@ este deja în listă.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Dialog de fișiere</translation>
     </message>
@@ -11398,6 +11408,38 @@ este deja în listă.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Utilizați dialogul de fișiere al sistemului</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Dosar</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Dosar pentru deschiderea fișierelor:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <location line="+10"/>
+        <location line="+15"/>
+        <source>OpenFile</source>
+        <translation>OpenFile</translation>
+    </message>
+    <message>
+        <location line="-18"/>
+        <source>Choose Folder</source>
+        <translation>Alegeți dosarul</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Dacă este debifat, dosarul utilizat ultima dată la deschiderea unui fișier este memorat automat</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Utilizați întotdeauna acest dosar</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11415,7 +11457,7 @@ este deja în listă.</translation>
         <translation>Decodarea șirurilor de caractere din DXF/DWG ca UTF-8 (experimental)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Salvarea</translation>
     </message>
@@ -11440,18 +11482,20 @@ este deja în listă.</translation>
         <translation>(gol pentru numele de utilizator)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Fișier</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Deschidere/Salvare</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Salvare</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Nu au fost găsite filtre de export. Anulare...</translation>
     </message>
@@ -12045,7 +12089,7 @@ este deja în listă.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Cel puțin două puncte sunt identice.</translation>
@@ -13057,7 +13101,7 @@ este deja în listă.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+253"/>
         <source>Default value:</source>
         <translation>Valoarea implicită:</translation>
     </message>
@@ -13103,6 +13147,16 @@ este deja în listă.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Tăiat cu o linie</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Supraliniere</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Indice</translation>
     </message>
@@ -13122,12 +13176,12 @@ este deja în listă.</translation>
         <translation>Caractere speciale...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Altele...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Gradul</translation>
     </message>
@@ -13279,7 +13333,7 @@ este deja în listă.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Introduceți simbolul...</translation>
     </message>
@@ -13416,9 +13470,24 @@ este deja în listă.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Tema interfeței cu utilizatorul:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Afișează butoanele, câmpurile de introducere, listele și alte controale în stilul sistemului de operare în locul stilului temei implicite</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Utilizați controalele native ale sistemului de operare</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Culori</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13502,121 @@ este deja în listă.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Fundalul ferestrei</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Bare de instrumente și bara de stare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Liste și câmpuri de introducere</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Rânduri alternante</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Text secundar și pictograme</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Textul barei de stare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Sugestii, unități și comenzi rapide</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Text dezactivat</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Linii de separare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Chenare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Accent</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Accent (la trecerea cursorului)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Accent (la apăsare)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Selecție</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Chenarul selecției</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Evidențiere la trecerea cursorului</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Evidențiere la apăsare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Fundalul sfaturilor ecran</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Textul sfaturilor ecran</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Mod luminos:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Mod întunecat:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Alegeți o culoare personalizată</translation>
     </message>
 </context>
 <context>
@@ -13863,26 +14047,6 @@ este deja în listă.</translation>
         <source>Light</source>
         <translation>Luminos</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Aceste setări afectează rezoluția și scara interfeței utilizatorului QCAD. Aceste preferințe pot fi ajustate în cazul în care există probleme cu interfața de utilizator a QCAD, cum ar fi pictograme sau etichete de text foarte mari sau foarte mici.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Factorul de scalare automată a ecranului</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Activați scalarea DPI ridicată</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Factorul de scară:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13896,6 +14060,11 @@ este deja în listă.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Interfața cu utilizatorul</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Aspectul este definit de tema curentă.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14357,7 @@ este deja în listă.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Restabilirea valorilor implicite</translation>
     </message>
