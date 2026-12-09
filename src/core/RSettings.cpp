@@ -21,6 +21,7 @@
 #include <QToolTip>
 #include <QColor>
 #include <QDir>
+#include <QFile>
 #include <QFileInfo>
 #include <QFont>
 #include <QImageWriter>
@@ -1272,11 +1273,65 @@ QString RSettings::getRelativeCoordinatePrefix() {
 }
 
 /**
- * \return User interface appearance chosen in the application preferences
- * (Ui/Appearance): "Light" (always light), "Dark" (always dark) or "Auto"
- * (follow the operating system, default).
+ * \return Appearance the current theme (Theme/ThemeName) is designed for:
+ * "Light" or "Dark" if the stylesheet of the theme
+ * (themes/[theme]/stylesheet.css) contains the marker "Appearance:light" or
+ * "Appearance:dark" (e.g. themes Classic, Classic Dark), empty otherwise.
+ */
+static QString getThemeAppearance() {
+    static QString cachedTheme;
+    static QString cachedAppearance;
+
+    QString theme = RSettings::getStringValue("Theme/ThemeName", "");
+    if (theme.isEmpty() || theme=="Default" || theme=="Modern") {
+        return QString();
+    }
+    if (theme==cachedTheme && !cachedAppearance.isNull()) {
+        return cachedAppearance;
+    }
+
+    // empty, not null: cached, no appearance required by theme:
+    QString ret = "";
+
+    // called before the current directory is set to the application path:
+    QStringList fileNames;
+    fileNames << RSettings::getApplicationPath() + "/themes/" + theme + "/stylesheet.css";
+    fileNames << ":themes/" + theme + "/stylesheet.css";
+    for (int i=0; i<fileNames.length(); i++) {
+        QFile file(fileNames[i]);
+        if (!file.open(QIODevice::ReadOnly)) {
+            continue;
+        }
+        QString css = QString::fromUtf8(file.readAll());
+        file.close();
+        if (css.contains("Appearance:light", Qt::CaseInsensitive)) {
+            ret = "Light";
+        }
+        else if (css.contains("Appearance:dark", Qt::CaseInsensitive)) {
+            ret = "Dark";
+        }
+        break;
+    }
+
+    cachedTheme = theme;
+    cachedAppearance = ret;
+    return ret;
+}
+
+/**
+ * \return User interface appearance: "Light" (always light), "Dark" (always
+ * dark) or "Auto" (follow the operating system, default).
+ * This is the appearance required by the current theme, if any (themes
+ * with "Appearance:light" or "Appearance:dark" in their stylesheet, e.g.
+ * Classic, Classic Dark), otherwise the appearance chosen in the
+ * application preferences (Ui/Appearance).
  */
 QString RSettings::getAppearance() {
+    QString themeAppearance = getThemeAppearance();
+    if (!themeAppearance.isEmpty()) {
+        return themeAppearance;
+    }
+
     QString appearance = getStringValue("Ui/Appearance", "Auto");
     if (appearance.compare("Light", Qt::CaseInsensitive)==0) {
         return "Light";

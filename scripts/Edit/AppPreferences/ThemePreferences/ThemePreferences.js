@@ -28,9 +28,9 @@ ThemePreferences.prototype = new EAction();
 
 ThemePreferences.getPreferencesCategory = function() {
     // no themes under macOS:
-    if (RS.getSystemId()==="osx") {
-        return undefined;
-    }
+    // if (RS.getSystemId()==="osx") {
+    //     return undefined;
+    // }
 
     return [qsTr("General", "PrefSectionTitle"), qsTr("Theme")];
 };
@@ -109,9 +109,17 @@ ThemePreferences.initColors = function(pageWidget) {
         return;
     }
 
+    // native controls of the operating system instead of the widget style
+    // of the Default theme (Theme/NativeWidgets, read by the Modern style
+    // plugin at startup):
+    var nativeWidgets = pageWidget.findChild("NativeWidgets");
+
     if (!ThemePreferences.hasThemeColors()) {
         // Default theme (Modern style plugin) not loaded:
         groupBox.hide();
+        if (!isNull(nativeWidgets)) {
+            nativeWidgets.hide();
+        }
         return;
     }
 
@@ -160,9 +168,19 @@ ThemePreferences.initColors = function(pageWidget) {
     // colors are only used by the Default theme:
     var cb = pageWidget.findChild("ThemeName");
     var updateColors = function() {
-        groupBox.visible = (cb.currentIndex===0);
+        var isDefault = (cb.currentIndex===0);
+        groupBox.visible = isDefault;
+        if (!isNull(nativeWidgets)) {
+            nativeWidgets.visible = isDefault;
+            // colors are those of the widget style of the Default theme,
+            // not used with native controls:
+            groupBox.enabled = !nativeWidgets.checked;
+        }
     };
     cb["currentIndexChanged(int)"].connect(updateColors);
+    if (!isNull(nativeWidgets)) {
+        nativeWidgets.toggled.connect(updateColors);
+    }
     updateColors();
 };
 

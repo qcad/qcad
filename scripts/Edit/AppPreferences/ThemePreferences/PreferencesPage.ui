@@ -61,6 +61,19 @@
      </layout>
     </item>
     <item>
+     <widget class="QCheckBox" name="NativeWidgets">
+      <property name="toolTip">
+       <string>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</string>
+      </property>
+      <property name="text">
+       <string>Use native controls of the operating system</string>
+      </property>
+      <property name="RequiresRestart" stdset="0">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
      <widget class="QGroupBox" name="ColorsGroupBox">
       <property name="title">
        <string>Colors</string>

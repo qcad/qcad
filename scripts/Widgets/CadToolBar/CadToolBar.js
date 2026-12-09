@@ -226,8 +226,7 @@ CadToolBar.initStyle = function() {
 
     // theme provides its own application style plugin (e.g. Modern) which
     // renders CAD tool bar buttons itself, without stylesheet workarounds:
-    var theme = RSettings.getValue("Theme/ThemeName", undefined);
-    if (!isNull(theme) && RPluginLoader.hasPlugin(theme.toUpperCase() + "STYLE")) {
+    if (hasThemeStyle()) {
         toolBar.styleSheet = "";
         return;
     }
