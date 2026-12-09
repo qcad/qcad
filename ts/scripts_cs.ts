@@ -6412,7 +6412,7 @@ již v seznamu je.</translation>
     <message>
         <location line="+117"/>
         <source>Touch panning speed:</source>
-        <translation>Rychlost panorámování dotykem:</translation>
+        <translation>Rychlost posunu dotykem:</translation>
     </message>
     <message>
         <location line="+320"/>
@@ -13141,7 +13141,7 @@ již v seznamu je.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Underline</translation>
+        <translation>P&amp;odtržení</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13470,7 +13470,7 @@ již v seznamu je.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
-        <translation>Téma uživatelského rozhraní:</translation>
+        <translation>Motiv uživatelského rozhraní:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -13499,7 +13499,7 @@ již v seznamu je.</translation>
     <message>
         <location line="+0"/>
         <source>Theme</source>
-        <translation>Vzhled</translation>
+        <translation>Motiv</translation>
     </message>
     <message>
         <location line="+12"/>

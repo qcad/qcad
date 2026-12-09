@@ -904,7 +904,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Border</source>
-        <translation>Perbatasan</translation>
+        <translation>Garis Tepi</translation>
     </message>
     <message>
         <location line="+2"/>

@@ -4879,7 +4879,7 @@ jest już na liście.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawColors/ExDrawColors.js" line="+66"/>
         <source>Draw &amp;Colors</source>
-        <translation>Rysuj Kolory</translation>
+        <translation>Rysuj &amp;kolory</translation>
     </message>
 </context>
 <context>
@@ -6591,7 +6591,7 @@ jest już na liście.</translation>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>Nie zaznaczono granicy.</translation>
+        <translation>Nie zaznaczono obwiedni.</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -6611,7 +6611,7 @@ jest już na liście.</translation>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Utwórz kreskowanie lub wypełnienie stałe z wybranej granicy</translation>
+        <translation>Utwórz kreskowanie lub wypełnienie stałe z wybranej obwiedni</translation>
     </message>
 </context>
 <context>
@@ -9203,7 +9203,7 @@ jest już na liście.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Użyj rodzimego paska menu</translation>
+        <translation>Użyj natywnego paska menu</translation>
     </message>
 </context>
 <context>
@@ -9956,7 +9956,7 @@ jest już na liście.</translation>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>Pan Zoom</translation>
+        <translation>&amp;Przesuwanie i przybliżanie</translation>
     </message>
 </context>
 <context>
@@ -10883,7 +10883,7 @@ jest już na liście.</translation>
     <message>
         <location line="+10"/>
         <source>Open &amp;Recent</source>
-        <translation>Otwórz Ostatnio</translation>
+        <translation>Otwórz o&amp;statnie</translation>
     </message>
     <message>
         <location filename="../scripts/File/RecentFiles/PreferencesPage.ui" line="+17"/>
@@ -13138,12 +13138,12 @@ jest już na liście.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursywa</translation>
+        <translation>Kurs&amp;ywa</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Podkreślenie</translation>
+        <translation>Po&amp;dkreślenie</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13385,7 +13385,7 @@ jest już na liście.</translation>
     <message>
         <location line="+73"/>
         <source>Top Center</source>
-        <translation>Górne Centrum</translation>
+        <translation>Górny środek</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -13425,7 +13425,7 @@ jest już na liście.</translation>
     <message>
         <location line="+203"/>
         <source>Bottom Center</source>
-        <translation>Centrum dolne</translation>
+        <translation>Dolny środek</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -13501,7 +13501,7 @@ jest już na liście.</translation>
     <message>
         <location line="+0"/>
         <source>Theme</source>
-        <translation>Styl</translation>
+        <translation>Motyw</translation>
     </message>
     <message>
         <location line="+12"/>

@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Ikonit</translation>
+        <translation>Kuvakkeet</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -999,7 +999,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location line="+10"/>
         <source>Middle points</source>
-        <translation>Keskimmäiset pisteet</translation>
+        <translation>Keskikohdat</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2829,7 +2829,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
         <source>Arc or first of two lines</source>
-        <translation>Kaari tai toinen kahdesta viivasta</translation>
+        <translation>Kaari tai ensimmäinen kahdesta viivasta</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -2844,7 +2844,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimAngular/DimAngularInit.js" line="+2"/>
         <source>&amp;Angular</source>
-        <translation>&amp;Kulmikas</translation>
+        <translation>&amp;Kulma</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2872,7 +2872,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimDiametric/DimDiametricInit.js" line="+2"/>
         <source>&amp;Diametric</source>
-        <translation>&amp;Vastakkaiset</translation>
+        <translation>&amp;Halkaisija</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -2985,7 +2985,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimRotated/DimRotatedInit.js" line="+2"/>
         <source>&amp;Rotated (Linear)</source>
-        <translation>&amp;Kieretty (lineaarinen)</translation>
+        <translation>&amp;Kierretty (lineaarinen)</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6449,7 +6449,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+7"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>Keskimmäisen hiiren painikkeen zoomauskerroin:</translation>
+        <translation>Hiiren keskipainikkeen zoomauskerroin:</translation>
     </message>
 </context>
 <context>
@@ -12163,7 +12163,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+3"/>
         <source>Draw regular polygon from middle points of two opposite sides or two opposite corners</source>
-        <translation>Piirrä säännöllinen monikulmio kahden pisteen vastakkaiselta puolelta tai kahdelta vastakkaiselta kulmalta</translation>
+        <translation>Piirrä säännöllinen monikulmio kahden vastakkaisen sivun keskipisteistä tai kahdesta vastakkaisesta kulmasta</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Shape/ShapePolygonAFPP/ShapePolygonAFPP.ui" line="+17"/>
@@ -12740,7 +12740,7 @@ on jo luettelossa.</translation>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>Tilapalkin fontti:</translation>
+        <translation>Tilarivin fontti:</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -13425,7 +13425,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="-116"/>
         <source>Middle Center</source>
-        <translation>Keskikeskus</translation>
+        <translation>Keskikeski</translation>
     </message>
     <message>
         <location line="+203"/>
@@ -13435,7 +13435,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="-174"/>
         <source>Middle Left</source>
-        <translation>Vasen keski</translation>
+        <translation>Keskivasen</translation>
     </message>
     <message>
         <location line="-58"/>
@@ -15001,12 +15001,12 @@ on jo luettelossa.</translation>
     <message>
         <location line="+2"/>
         <source>Angular Dimensions (2 Lines)</source>
-        <translation>Kulmamitat (2 riviä)</translation>
+        <translation>Kulmamitat (2 viivaa)</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Angular Dimension (2 Lines)</source>
-        <translation>Kulmamitta (2 riviä)</translation>
+        <translation>Kulmamitta (2 viivaa)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -15016,7 +15016,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+0"/>
         <source>Angular Dimension (3 Points)</source>
-        <translation>Kulmaulottuvuus (3 pistettä)</translation>
+        <translation>Kulmamitta (3 pistettä)</translation>
     </message>
     <message>
         <location line="+2"/>

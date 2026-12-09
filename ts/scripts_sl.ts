@@ -206,7 +206,7 @@
     <message>
         <location line="+65"/>
         <source>Hatch Patterns</source>
-        <translation>Vzorec črtkanja</translation>
+        <translation>Vzorci šrafur</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Ikonce</translation>
+        <translation>Ikone</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1671,12 +1671,12 @@ Ali jo želite obnoviti?</translation>
     <message>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdatesDialog.ui" line="+53"/>
         <source>Automatically check for updates</source>
-        <translation>Samodejno preveri po posodobitvah</translation>
+        <translation>Samodejno preveri, ali so na voljo posodobitve</translation>
     </message>
     <message>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdatesInit.js" line="+6"/>
         <source>Check for &amp;Updates...</source>
-        <translation>Preveri po &amp;posodobitvah...</translation>
+        <translation>Preveri &amp;posodobitve...</translation>
     </message>
 </context>
 <context>
@@ -2160,7 +2160,7 @@ Ali jo želite obnoviti?</translation>
     <message>
         <location line="+0"/>
         <source>Printing - Colors</source>
-        <translation>Tiskanje - Barvno</translation>
+        <translation>Tiskanje - Barve</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2272,7 +2272,7 @@ Ali jo želite obnoviti?</translation>
     <message>
         <location line="+69"/>
         <source>Transaction failed. Please check for block recursions and locked or invisible layers or blocks.</source>
-        <translation>Prenos je spodletel. Preverite za rekurzije blokov ter zaklenjenih ali nevidnih slovjev oz blokov.</translation>
+        <translation>Transakcija ni uspela. Preverite, ali obstajajo rekurzije blokov ter zaklenjene ali nevidne plasti oz. bloki.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4470,7 +4470,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to enable the ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Through the ECMAScript Shell you can &lt;span style=&quot; color:#ff0000;&quot;&gt;modify your drawings&lt;/span&gt; but also &lt;span style=&quot; color:#ff0000;&quot;&gt;delete files&lt;/span&gt; or &lt;span style=&quot; color:#ff0000;&quot;&gt;crash the application&lt;/span&gt; which can lead to &lt;span style=&quot; color:#ff0000;&quot;&gt;data loss&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;For inexperienced programmers, it is recommended to limit the use of the ECMAScript shell to the &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; which is considered to be &quot;safe&quot; to use.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ste tik pred teme da aktivirate ECMAScript lupinol.&lt;/p&gt;&lt;p&gt;Skozi ECMAScript lupino lahko &lt;span style=&quot; color:#ff0000;&quot;&gt;spremenite vaše risbe&lt;/span&gt; kakor tudi &lt;span style=&quot; color:#ff0000;&quot;&gt;izbrišete datoteke&lt;/span&gt; ali &lt;span style=&quot; color:#ff0000;&quot;&gt;sesujete program&lt;/span&gt;, kar lahko privede do &lt;span style=&quot; color:#ff0000;&quot;&gt;izgube podatkov&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Za neizkušene programerje, je priporočeno omejit uporabo ECMAScript lupine na &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;, katera je obravnavana kot &quot;varna&quot; za uporabo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ste tik pred tem, da aktivirate lupino ECMAScript.&lt;/p&gt;&lt;p&gt;Z lupino ECMAScript lahko &lt;span style=&quot; color:#ff0000;&quot;&gt;spremenite vaše risbe&lt;/span&gt; kakor tudi &lt;span style=&quot; color:#ff0000;&quot;&gt;izbrišete datoteke&lt;/span&gt; ali &lt;span style=&quot; color:#ff0000;&quot;&gt;sesujete program&lt;/span&gt;, kar lahko privede do &lt;span style=&quot; color:#ff0000;&quot;&gt;izgube podatkov&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Za neizkušene programerje je priporočljivo omejiti uporabo lupine ECMAScript na &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;, ki velja za &quot;varnega&quot; za uporabo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4879,7 +4879,7 @@ je že na seznamu.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawColors/ExDrawColors.js" line="+66"/>
         <source>Draw &amp;Colors</source>
-        <translation>Nariši &amp;Barve</translation>
+        <translation>Nariši &amp;barve</translation>
     </message>
 </context>
 <context>
@@ -4913,12 +4913,12 @@ je že na seznamu.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/LayerExamples/ExLayerCustomProperty/ExLayerCustomProperty.js" line="+43"/>
         <source>Added custom property &quot;MyCustomProperty&quot; to layer &quot;0&quot;.</source>
-        <translation>Dodana prilagojena lasnost &quot;MyCustomProperty&quot; na plast &quot;0&quot;.</translation>
+        <translation>Dodana prilagojena lastnost &quot;MyCustomProperty&quot; na plast &quot;0&quot;.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Add Custom Property to a Layer</source>
-        <translation>Dodaj prilagojeno lasnost na plast</translation>
+        <translation>Dodaj prilagojeno lastnost na plast</translation>
     </message>
 </context>
 <context>
@@ -6435,7 +6435,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+7"/>
         <source>Panning threshold (px):</source>
-        <translation>Prag preokvirjanja (px):</translation>
+        <translation>Prag premika pogleda (px):</translation>
     </message>
     <message>
         <location line="+327"/>
@@ -6445,7 +6445,7 @@ je že na seznamu.</translation>
     <message>
         <location line="-320"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>Količnik preodmičevanja s srednjim miškim gumbom:</translation>
+        <translation>Faktor povečave s srednjim gumbom miške:</translation>
     </message>
     <message>
         <location line="+199"/>
@@ -6469,7 +6469,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+0"/>
         <source>Appearance</source>
-        <translation>Izgled</translation>
+        <translation>Videz</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -6677,7 +6677,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+1"/>
         <source>Appearance</source>
-        <translation>Izgled</translation>
+        <translation>Videz</translation>
     </message>
     <message>
         <location line="+83"/>
@@ -6795,7 +6795,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+22"/>
         <source>Scale pasted entities&lt;br&gt;by this factor</source>
-        <translation>Preveličini prilepljene predmete&lt;br&gt;z naslednjim količnikom</translation>
+        <translation>Spremeni velikost prilepljenih predmetov&lt;br&gt;za ta faktor</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -6810,7 +6810,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+21"/>
         <source>Paste all entities&lt;br&gt;to current layer&lt;br&gt;instead of original layer</source>
-        <translation>Prilepti vse vse predmete&lt;br&gt;na trenutno plast&lt;br&gt;namesto na izvorno</translation>
+        <translation>Prilepi vse predmete&lt;br&gt;na trenutno plast&lt;br&gt;namesto na izvorno</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9204,7 +9204,7 @@ je že na seznamu.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Uporabi lastno menijsko vrstico</translation>
+        <translation>Uporabi izvorno menijsko vrstico</translation>
     </message>
 </context>
 <context>
@@ -10003,7 +10003,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+21"/>
         <source>Paste all entities&lt;br&gt;to current layer&lt;br&gt;instead of original layer</source>
-        <translation>Prilepti vse entitete&lt;br&gt;na trenutno plast&lt;br&gt;namesto na izvorno</translation>
+        <translation>Prilepi vse entitete&lt;br&gt;na trenutno plast&lt;br&gt;namesto na izvorno</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10599,7 +10599,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+27"/>
         <source>Show Paper Borders</source>
-        <translation>Prikaži robove paprija</translation>
+        <translation>Prikaži robove papirja</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10705,7 +10705,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+1"/>
         <source>Show all properties</source>
-        <translation>Prikaži vse lasnosti</translation>
+        <translation>Prikaži vse lastnosti</translation>
     </message>
     <message>
         <location line="+458"/>
@@ -11309,7 +11309,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to run the following script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;This script could potentially modify your drawings, modify or delete your files or access your network connection.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;It is strongly recommended to only run scripts from trusted sources.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Zagnali boste sledeče skripte:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Ta skripta lahko morebiti spremeni vaše risbe,&lt;br/&gt;spremeni/izbriše vaše datoteke ali&lt;br/&gt; dostopa do omrežne povezave.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Zelo priporočljivo je, da ne zaganjate skript,&lt;br/&gt; ki niso iz zaupanaj vrednih virov.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Zagnali boste sledeče skripte:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Ta skripta lahko morebiti spremeni vaše risbe,&lt;br/&gt;spremeni/izbriše vaše datoteke ali&lt;br/&gt; dostopa do omrežne povezave.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Zelo priporočljivo je, da ne zaganjate skript,&lt;br/&gt; ki niso iz zaupanja vrednih virov.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11688,7 +11688,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+13"/>
         <source>Selection Tools Panel</source>
-        <translation>Pano orodij izbire</translation>
+        <translation>Plošča orodij za izbiro</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -12756,7 +12756,7 @@ je že na seznamu.</translation>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>Pisava v vrstici stanja:</translation>
+        <translation>Pisava statusne vrstice:</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -13149,7 +13149,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Podčrtaj</translation>
+        <translation>&amp;Podčrtano</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -14036,7 +14036,7 @@ je že na seznamu.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/UiPreferences/PreferencesPage.ui" line="+17"/>
         <source>Appearance</source>
-        <translation>Izgled</translation>
+        <translation>Videz</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15143,7 +15143,7 @@ je že na seznamu.</translation>
     <message>
         <location line="+2"/>
         <source>Infinite Lines</source>
-        <translation>Neskočne črte</translation>
+        <translation>Neskončne črte</translation>
     </message>
     <message>
         <location line="+0"/>

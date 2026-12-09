@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Icons</translation>
+        <translation>Pictogrammen</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1564,7 +1564,7 @@ Wilt u deze herstellen?</translation>
     <message>
         <location line="+0"/>
         <source>CAD Toolbar</source>
-        <translation>CAD werkbalk</translation>
+        <translation>CAD-werkbalk</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/CadToolBar/PreferencesPage.ui" line="+20"/>
@@ -3121,7 +3121,7 @@ Wilt u deze herstellen?</translation>
     <message>
         <location line="+9"/>
         <source>The scale for new dimensions is not 1:1. Dimension labels will show values that differ from the measured value in the drawing. You can correct the scale factor in the options toolbar at the top.</source>
-        <translation>De schaal voor nieuwe bematingen is niet 1:1. Maatlabels tonen waarden die afwijken van de gemeten waarde in de tekening. U kunt de schaalfactor corrigeren in de optiebalk bovenaan.</translation>
+        <translation>De schaal voor nieuwe bematingen is niet 1:1. Maatlabels tonen waarden die afwijken van de gemeten waarde in de tekening. U kunt de schaalfactor corrigeren in de optiewerkbalk bovenaan.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5848,17 +5848,17 @@ is al in de lijst.</translation>
     <message>
         <location line="+72"/>
         <source>Highlight entity within range</source>
-        <translation>Highlight object binnen bereik</translation>
+        <translation>Object binnen bereik markeren</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Highlight (and raise) images within range</source>
-        <translation>Afbeeldingen binnen bereik highlighten (en verhogen)</translation>
+        <translation>Afbeeldingen binnen bereik markeren (en naar voren halen)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) hatches and solid fills within range</source>
-        <translation>Arceringen en effen vullingen binnen bereik highlighten (en verhogen)</translation>
+        <translation>Arceringen en effen vullingen binnen bereik markeren (en naar voren halen)</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -9211,7 +9211,7 @@ is al in de lijst.</translation>
     <message>
         <location line="+6"/>
         <source>&amp;Menus and Toolbars</source>
-        <translation>&amp;Menus en werkbalken</translation>
+        <translation>&amp;Menu&apos;s en werkbalken</translation>
     </message>
 </context>
 <context>
@@ -10054,7 +10054,7 @@ is al in de lijst.</translation>
     <message>
         <location line="+73"/>
         <source>Reset to Defaults</source>
-        <translation>Beginwaarde</translation>
+        <translation>Standaardinstellingen herstellen</translation>
     </message>
 </context>
 <context>
@@ -12745,7 +12745,7 @@ is al in de lijst.</translation>
     <message>
         <location line="+13"/>
         <source>Status Bar Widgets</source>
-        <translation>Statusbalk widgets</translation>
+        <translation>Statusbalkwidgets</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13462,7 +13462,7 @@ is al in de lijst.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
-        <translation>Gebruikersinterface theme:</translation>
+        <translation>Thema van de gebruikersinterface:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -13491,7 +13491,7 @@ is al in de lijst.</translation>
     <message>
         <location line="+0"/>
         <source>Theme</source>
-        <translation>Theme</translation>
+        <translation>Thema</translation>
     </message>
     <message>
         <location line="+12"/>

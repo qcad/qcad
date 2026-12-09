@@ -536,7 +536,7 @@
     <message>
         <location filename="../src/core/RLayout.cpp" line="-23"/>
         <source>Tab Order</source>
-        <translation>Fane rækkefølge</translation>
+        <translation>Fanerækkefølge</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -614,7 +614,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Text Position</source>
-        <translation>Tekst Position</translation>
+        <translation>Tekstposition</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -644,7 +644,7 @@
     <message>
         <location line="+1"/>
         <source>Text Angle</source>
-        <translation>Tekst vinkel</translation>
+        <translation>Tekstvinkel</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -803,7 +803,7 @@
     <message>
         <location line="+1"/>
         <source>Decimal separator</source>
-        <translation>Decimal separator</translation>
+        <translation>Decimalseparator</translation>
     </message>
     <message>
         <location line="+1"/>

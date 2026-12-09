@@ -1048,7 +1048,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/View/Zoom/AutoZoom/AutoZoomInit.js" line="+2"/>
         <source>&amp;Auto Zoom</source>
-        <translation>自動變焦</translation>
+        <translation>自動縮放(&amp;A)</translation>
     </message>
 </context>
 <context>
@@ -1062,7 +1062,7 @@ Do you wish to recover it?</source>
         <location filename="../scripts/Misc/MiscIO/Batch2Pdf/Batch2PdfInit.js" line="+2"/>
         <location line="+3"/>
         <source>&amp;Batch2Pdf visible layout blocks</source>
-        <translation>Batch2Pdf可見佈局塊</translation>
+        <translation>Batch2Pdf可見佈局區塊(&amp;B)</translation>
     </message>
 </context>
 <context>
@@ -1334,12 +1334,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="+11"/>
         <source>Block &quot;%1&quot; already exists&lt;br&gt;and will be overwritten.</source>
-        <translation>塊&quot;%1 &quot;已經存在&lt;br&gt;並將被覆蓋。</translation>
+        <translation>區塊&quot;%1&quot;已經存在&lt;br&gt;並將被覆蓋。</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Block already exists.</source>
-        <translation>塊已經存在。</translation>
+        <translation>區塊已經存在。</translation>
     </message>
     <message>
         <location filename="../scripts/Block/BlockDialog.ui" line="+17"/>
@@ -1392,7 +1392,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+10"/>
         <source>Enable alternating row colors</source>
-        <translation>啟用交替的行色</translation>
+        <translation>啟用交替的列顏色</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
@@ -1405,7 +1405,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Misc/MiscBlock/BlockListAttributes/BlockListAttributes.js" line="+47"/>
         <source>Block:</source>
-        <translation>塊：</translation>
+        <translation>區塊：</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1415,12 +1415,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="+11"/>
         <source>Block attribute:</source>
-        <translation>塊屬性：</translation>
+        <translation>區塊屬性：</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&amp;List Block Attributes</source>
-        <translation>列表塊屬性</translation>
+        <translation>列出區塊屬性(&amp;L)</translation>
     </message>
 </context>
 <context>
@@ -1582,7 +1582,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+9"/>
         <source>Columns:</source>
-        <translation>欄目：</translation>
+        <translation>欄數：</translation>
     </message>
 </context>
 <context>
@@ -1763,12 +1763,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="+10"/>
         <source>Center Left of Line P1 - P2</source>
-        <translation>線路的中心左側 P1 - P2</translation>
+        <translation>圓心在直線 P1 - P2 的左側</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Center Right of Line P1 - P2</source>
-        <translation>線路中心右側 P1 - P2</translation>
+        <translation>圓心在直線 P1 - P2 的右側</translation>
     </message>
 </context>
 <context>
@@ -2158,7 +2158,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+0"/>
         <source>Printing - Colors</source>
-        <translation>印刷 - 顏色</translation>
+        <translation>列印 - 顏色</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2184,7 +2184,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+6"/>
         <source>Full color</source>
-        <translation>全綵色</translation>
+        <translation>全彩</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -2771,7 +2771,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+8"/>
         <source>into lines</source>
-        <translation>成行</translation>
+        <translation>變成線條</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2827,12 +2827,12 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
         <source>Arc or first of two lines</source>
-        <translation>弧線或兩行中的第一行</translation>
+        <translation>弧線或兩條線中的第一條</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Second line</source>
-        <translation>第二行</translation>
+        <translation>第二條線</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3269,7 +3269,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+6"/>
         <source>Decimal separator:</source>
-        <translation>小數點分離器：</translation>
+        <translation>小數分隔符號：</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -3333,7 +3333,7 @@ is already in the list.</source>
     <message>
         <location line="+2"/>
         <source>Folder not added</source>
-        <translation>未新增的資料夾</translation>
+        <translation>未加入資料夾</translation>
     </message>
 </context>
 <context>
@@ -4348,7 +4348,7 @@ is already in the list.</source>
     <message>
         <location line="+62"/>
         <source>Entity is not a block reference.</source>
-        <translation>實體不是一個塊參考。</translation>
+        <translation>實體不是區塊參考。</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4493,7 +4493,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/EditBlock/EditBlockInit.js" line="+2"/>
         <source>&amp;Edit Block</source>
-        <translation>編輯塊</translation>
+        <translation>編輯區塊(&amp;E)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4511,7 +4511,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/EditFromReference/EditFromReferenceInit.js" line="+2"/>
         <source>E&amp;dit Block from Reference</source>
-        <translation>從參考文獻中編輯塊</translation>
+        <translation>從參考編輯區塊(&amp;D)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4845,12 +4845,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/Examples/ModifyExamples/ExDeleteObject/ExDeleteObject.js" line="+59"/>
         <source>Deleted line with ID %1</source>
-        <translation>刪除了ID為%1的行</translation>
+        <translation>刪除了ID為%1的線</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can use &lt;i&gt;Edit &gt; Undo&lt;/i&gt; to restore the line entity.</source>
-        <translation>你可以使用&lt;i&gt;Edit &gt; Undo&lt;/i&gt;來恢復行實體。</translation>
+        <translation>你可以使用&lt;i&gt;Edit &gt; Undo&lt;/i&gt;來恢復線實體。</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -5848,12 +5848,12 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Select block references together with attributes</source>
-        <translation>選擇塊的引用和屬性</translation>
+        <translation>連同屬性一起選擇區塊參考</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide attributes when block references are hidden</source>
-        <translation>當塊引用被隱藏時隱藏屬性</translation>
+        <translation>當區塊參考被隱藏時隱藏屬性</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5873,12 +5873,12 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) images within range</source>
-        <translation>高亮（並提升）範圍內的影像</translation>
+        <translation>醒目提示（並提升）範圍內的影像</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) hatches and solid fills within range</source>
-        <translation>高亮（並提升）範圍內的填充圖案和實心填充</translation>
+        <translation>醒目提示（並提升）範圍內的圖案填充和實心填充</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -5888,7 +5888,7 @@ is already in the list.</source>
     <message>
         <location line="-109"/>
         <source>Highlight entity within range</source>
-        <translation>突出顯示範圍內的實體</translation>
+        <translation>醒目提示範圍內的實體</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/PreferencesPage.ui" line="+34"/>
@@ -5963,7 +5963,7 @@ is already in the list.</source>
     <message>
         <location line="+13"/>
         <source>Auto Zoom</source>
-        <translation>自動變焦</translation>
+        <translation>自動縮放</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -5973,7 +5973,7 @@ is already in the list.</source>
     <message>
         <location line="+69"/>
         <source>Auto zoom on load</source>
-        <translation>負載時自動變焦</translation>
+        <translation>載入時自動縮放</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -6178,7 +6178,7 @@ is already in the list.</source>
     <message>
         <location line="+36"/>
         <source>Display color of color by block:</source>
-        <translation>按塊顏色的顯示顏色：</translation>
+        <translation>「依圖塊」顏色的顯示顏色：</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -6784,7 +6784,7 @@ is already in the list.</source>
     <message>
         <location line="+22"/>
         <source>Scale pasted entities&lt;br&gt;by this factor</source>
-        <translation>貼上的實體的比例&lt;br&gt;由這個因素決定</translation>
+        <translation>將貼上的實體&lt;br&gt;按此係數縮放</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -6888,12 +6888,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Information/InfoAngle/InfoAngle.js" line="+67"/>
         <source>Specify first line</source>
-        <translation>指定第一行</translation>
+        <translation>指定第一條線</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Specify second line</source>
-        <translation>指定第二行</translation>
+        <translation>指定第二條線</translation>
     </message>
     <message>
         <location line="+96"/>
@@ -7721,12 +7721,12 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Cartesian coordinate separator:</source>
-        <translation>笛卡爾座標分離器：</translation>
+        <translation>笛卡爾座標分隔符號：</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Polar coordinate separator:</source>
-        <translation>極座標分離器：</translation>
+        <translation>極座標分隔符號：</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -7832,7 +7832,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/InsertBlock/InsertBlockInit.js" line="+2"/>
         <source>&amp;Insert Block</source>
-        <translation>插入塊</translation>
+        <translation>插入區塊(&amp;I)</translation>
     </message>
     <message>
         <location filename="../scripts/Block/InsertBlock/InsertBlock.ui" line="+17"/>
@@ -7842,7 +7842,7 @@ is already in the list.</source>
     <message>
         <location line="+22"/>
         <source>Rotate block&lt;br&gt;by this angle</source>
-        <translation>旋轉塊&lt;br&gt;按這個角度</translation>
+        <translation>依此角度&lt;br&gt;旋轉區塊</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -7852,7 +7852,7 @@ is already in the list.</source>
     <message>
         <location line="+22"/>
         <source>Scale block in X&lt;br&gt;by this factor</source>
-        <translation>塊在X中的比例&lt;br&gt;透過這個因素</translation>
+        <translation>依此係數&lt;br&gt;在 X 方向縮放區塊</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -7862,7 +7862,7 @@ is already in the list.</source>
     <message>
         <location line="+25"/>
         <source>Scale block in Y&lt;br&gt;by this factor</source>
-        <translation>塊的比例在Y&lt;br&gt;比這個因素</translation>
+        <translation>依此係數&lt;br&gt;在 Y 方向縮放區塊</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -7872,33 +7872,33 @@ is already in the list.</source>
     <message>
         <location line="+24"/>
         <source>Flip block&lt;br&gt;horizontally</source>
-        <translation>翻轉塊&lt;br&gt;水平方向</translation>
+        <translation>水平&lt;br&gt;翻轉區塊</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Flip block&lt;br&gt;vertically</source>
-        <translation>翻轉木塊&lt;br&gt;垂直</translation>
+        <translation>垂直&lt;br&gt;翻轉區塊</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Single Block</source>
-        <translation>單塊</translation>
+        <translation>單一區塊</translation>
     </message>
     <message>
         <location line="+17"/>
         <location filename="../scripts/Block/InsertBlock/InsertBlockDialog.ui" line="+14"/>
         <source>Array of Blocks</source>
-        <translation>塊的陣列</translation>
+        <translation>區塊陣列</translation>
     </message>
     <message>
         <location filename="../scripts/Block/InsertBlock/InsertBlockDialog.ui" line="+8"/>
         <source>Columns:</source>
-        <translation>欄目：</translation>
+        <translation>欄數：</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Rows:</source>
-        <translation>行數：</translation>
+        <translation>列數：</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -7931,7 +7931,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/InsertBlockItem/InsertBlockItemInit.js" line="+2"/>
         <source>&amp;Insert Block</source>
-        <translation>插入塊</translation>
+        <translation>插入區塊(&amp;I)</translation>
     </message>
     <message>
         <location filename="../scripts/Block/InsertBlockItem/InsertBlockItem.ui" line="+17"/>
@@ -7951,7 +7951,7 @@ is already in the list.</source>
     <message>
         <location line="+22"/>
         <source>Scale pasted entities&lt;br&gt;by this factor</source>
-        <translation>貼上的實體的比例&lt;br&gt;由這個因素決定</translation>
+        <translation>將貼上的實體&lt;br&gt;按此係數縮放</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -8335,7 +8335,7 @@ is already in the list.</source>
     <message>
         <location line="+25"/>
         <source>Entities in blocks on layer 0 take on attributes and visibility of block reference.</source>
-        <translation>第0層塊中的實體具有塊參考的屬性和可見性。</translation>
+        <translation>第0層區塊中的實體具有區塊參考的屬性和可見性。</translation>
     </message>
 </context>
 <context>
@@ -8422,7 +8422,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/LayerList/PreferencesPage.ui" line="+19"/>
         <source>Enable alternating row colors</source>
-        <translation>啟用交替的行色</translation>
+        <translation>啟用交替的列顏色</translation>
     </message>
 </context>
 <context>
@@ -8567,7 +8567,7 @@ is already in the list.</source>
     <message>
         <location line="+18"/>
         <source>Use fixed length for line</source>
-        <translation>線路使用固定長度</translation>
+        <translation>線條使用固定長度</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8653,12 +8653,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Draw/Line/LineBisector/LineBisector.js" line="+67"/>
         <source>First line</source>
-        <translation>第一行</translation>
+        <translation>第一條線</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Second line</source>
-        <translation>第二行</translation>
+        <translation>第二條線</translation>
     </message>
     <message>
         <location line="+71"/>
@@ -9188,12 +9188,12 @@ is already in the list.</source>
     <message>
         <location line="+0"/>
         <source>Menu Bar</source>
-        <translation>選單欄</translation>
+        <translation>選單列</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>使用本地選單欄</translation>
+        <translation>使用原生選單列</translation>
     </message>
 </context>
 <context>
@@ -9942,7 +9942,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>平移變焦</translation>
+        <translation>平移縮放(&amp;P)</translation>
     </message>
 </context>
 <context>
@@ -10572,12 +10572,12 @@ is already in the list.</source>
     <message>
         <location line="+27"/>
         <source>Auto zoom to page</source>
-        <translation>自動放大到頁面</translation>
+        <translation>自動縮放至頁面</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Full Color Mode</source>
-        <translation>全綵模式</translation>
+        <translation>全彩模式</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -10746,7 +10746,7 @@ is already in the list.</source>
     <message>
         <location line="+47"/>
         <source>Display properties of current block and current layer</source>
-        <translation>顯示當前塊和當前層的屬性</translation>
+        <translation>顯示當前區塊和當前層的屬性</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -10919,7 +10919,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/RenameBlock/RenameBlockInit.js" line="+2"/>
         <source>Re&amp;name Block</source>
-        <translation>重新命名塊</translation>
+        <translation>重新命名區塊(&amp;N)</translation>
     </message>
 </context>
 <context>
@@ -11557,7 +11557,7 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Factor x:</source>
-        <translation>因素十：</translation>
+        <translation>係數 x：</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11568,7 +11568,7 @@ is already in the list.</source>
     <message>
         <location line="-10"/>
         <source>Factor y:</source>
-        <translation>因素y：</translation>
+        <translation>係數 y：</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -11621,12 +11621,12 @@ is already in the list.</source>
     <message>
         <location line="+59"/>
         <source>Factor x:</source>
-        <translation>因素十：</translation>
+        <translation>係數 x：</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Factor y:</source>
-        <translation>因素y：</translation>
+        <translation>係數 y：</translation>
     </message>
     <message>
         <location line="-26"/>
@@ -12962,7 +12962,7 @@ is already in the list.</source>
     <message>
         <location line="+99"/>
         <source>Show font preview in font controls</source>
-        <translation>在字型控制元件中顯示字型預覽</translation>
+        <translation>在字型控制項中顯示字型預覽</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -13113,17 +13113,17 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>粗體</translation>
+        <translation>粗體(&amp;B)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>斜體</translation>
+        <translation>斜體(&amp;I)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>底線</translation>
+        <translation>底線(&amp;U)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13285,7 +13285,7 @@ is already in the list.</source>
     <message>
         <location line="+20"/>
         <source>Rich Text</source>
-        <translation>豐富的文字</translation>
+        <translation>格式化文字</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -14891,7 +14891,7 @@ is already in the list.</source>
     <message>
         <location line="+2"/>
         <source>3dFaces</source>
-        <translation>3d面孔</translation>
+        <translation>3D 面</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -14916,7 +14916,7 @@ is already in the list.</source>
     <message>
         <location line="+0"/>
         <source>Block Reference and Attributes</source>
-        <translation>塊參考和屬性</translation>
+        <translation>區塊參考和屬性</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -14991,12 +14991,12 @@ is already in the list.</source>
     <message>
         <location line="+2"/>
         <source>Angular Dimensions (2 Lines)</source>
-        <translation>角度尺寸（2 行）</translation>
+        <translation>角度尺寸（2 條線）</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Angular Dimension (2 Lines)</source>
-        <translation>角度尺寸（2 行）</translation>
+        <translation>角度尺寸（2 條線）</translation>
     </message>
     <message>
         <location line="+2"/>

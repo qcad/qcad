@@ -2162,7 +2162,7 @@ Prajete si ho obnoviť?</translation>
     <message>
         <location line="+0"/>
         <source>Printing - Colors</source>
-        <translation>Farba - Tlače</translation>
+        <translation>Tlač - Farby</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2234,7 +2234,7 @@ Prajete si ho obnoviť?</translation>
     <message>
         <location line="+1"/>
         <source>Command Line Output</source>
-        <translation>Výstup príkazového riadku</translation>
+        <translation>Výstup príkazového riadka</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2353,7 +2353,7 @@ Prajete si ho obnoviť?</translation>
     <message>
         <location filename="../scripts/Misc/Tutorials/CommandLineTools/CommandLineTools.js" line="+50"/>
         <source>&amp;Command Line Tools</source>
-        <translation>&amp;Nástroje príkazového riadku</translation>
+        <translation>&amp;Nástroje príkazového riadka</translation>
     </message>
 </context>
 <context>
@@ -4183,12 +4183,12 @@ už existuje v zozname.</translation>
     <message>
         <location filename="../scripts/Modify/DrawOrder/DrawOrder.js" line="+91"/>
         <source>&amp;Draw Order</source>
-        <translation>Poradie &amp;vykreslovania</translation>
+        <translation>Poradie &amp;vykresľovania</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Draw Order</source>
-        <translation>Poradie vykreslovania</translation>
+        <translation>Poradie vykresľovania</translation>
     </message>
 </context>
 <context>
@@ -4470,7 +4470,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to enable the ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Through the ECMAScript Shell you can &lt;span style=&quot; color:#ff0000;&quot;&gt;modify your drawings&lt;/span&gt; but also &lt;span style=&quot; color:#ff0000;&quot;&gt;delete files&lt;/span&gt; or &lt;span style=&quot; color:#ff0000;&quot;&gt;crash the application&lt;/span&gt; which can lead to &lt;span style=&quot; color:#ff0000;&quot;&gt;data loss&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;For inexperienced programmers, it is recommended to limit the use of the ECMAScript shell to the &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; which is considered to be &quot;safe&quot; to use.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chystáte sa povoliť modul ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Prostredníctvom modulu ECMAScript Shell môžete &lt;span style=&quot; color:#ff0000;&quot;&gt;upraviť svoje výkresy&lt;/span&gt; ale zároveň &lt;span style=&quot; color:#ff0000;&quot;&gt;zmazať súbory&lt;/span&gt; alebo &lt;span style=&quot; color:#ff0000;&quot;&gt;zpôsobiť pád aplikácie&lt;/span&gt; čo môže viesť k &lt;span style=&quot; color:#ff0000;&quot;&gt;strate dát&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Pre neskúsených programátorov sa doporučuje obmedziť použivanie shellu ECMAScript na &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; ktoré je k používaniu považované za &quot;bezpečné&quot;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chystáte sa povoliť modul ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Prostredníctvom modulu ECMAScript Shell môžete &lt;span style=&quot; color:#ff0000;&quot;&gt;upraviť svoje výkresy&lt;/span&gt;, ale zároveň &lt;span style=&quot; color:#ff0000;&quot;&gt;zmazať súbory&lt;/span&gt; alebo &lt;span style=&quot; color:#ff0000;&quot;&gt;spôsobiť pád aplikácie&lt;/span&gt;, čo môže viesť k &lt;span style=&quot; color:#ff0000;&quot;&gt;strate dát&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Pre neskúsených programátorov sa odporúča obmedziť používanie shellu ECMAScript na &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;, ktoré sa považuje za &quot;bezpečné&quot; na používanie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5833,7 +5833,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+16"/>
         <source>Right double-click to reset</source>
-        <translation>Dvojklik pravým tlačítkom reset</translation>
+        <translation>Dvojklik pravým tlačidlom na reset</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -6429,7 +6429,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+14"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>Krokovanie stredným tlačítkom myši:</translation>
+        <translation>Krokovanie stredným tlačidlom myši:</translation>
     </message>
     <message>
         <location line="+199"/>
@@ -8807,7 +8807,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+8"/>
         <source>Release to stop drawing</source>
-        <translation>Uvoľnením tlačítka prestanete kresliť</translation>
+        <translation>Uvoľnením tlačidla prestanete kresliť</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Line/LineFreehand/LineFreehandInit.js" line="+2"/>
@@ -9827,7 +9827,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+0"/>
         <source>Printing - Page</source>
-        <translation>Tlač - Stranu</translation>
+        <translation>Tlač - Strana</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9883,7 +9883,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+66"/>
         <source>Margins</source>
-        <translation>Marže</translation>
+        <translation>Okraje</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11663,7 +11663,7 @@ už existuje v zozname.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ScriptingPreferences/PreferencesPage.ui" line="+17"/>
         <source>Rescan scripts folder on startup</source>
-        <translation>Zložku so skriptami preskenovať počas štartu</translation>
+        <translation>Priečinok so skriptami preskenovať počas štartu</translation>
     </message>
 </context>
 <context>
@@ -11970,7 +11970,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+27"/>
         <source>Cross Selection</source>
-        <translation>Obrátiť výber</translation>
+        <translation>Krížový výber</translation>
     </message>
     <message>
         <location filename="../scripts/Select/SelectRectangle/SelectRectangleInit.js" line="+2"/>
@@ -12750,12 +12750,12 @@ už existuje v zozname.</translation>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>Písmo stavového riadku:</translation>
+        <translation>Písmo stavového riadka:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Status Bar Widgets</source>
-        <translation>Nástroje Stavového riadku</translation>
+        <translation>Pomôcky stavového riadka</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -12780,7 +12780,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+13"/>
         <source>Show status tips</source>
-        <translation>Zobraziť typy</translation>
+        <translation>Zobraziť stavové tipy</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/StatusBar/StatusBar.js" line="+32"/>
@@ -13501,7 +13501,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+0"/>
         <source>Theme</source>
-        <translation>Motív</translation>
+        <translation>Téma</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -14616,7 +14616,7 @@ už existuje v zozname.</translation>
     <message>
         <location line="+1"/>
         <source>Surveyor&apos;s units</source>
-        <translation>Prehľad</translation>
+        <translation>Geodetické jednotky</translation>
     </message>
     <message>
         <location line="-28"/>

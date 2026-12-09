@@ -163,7 +163,7 @@
     <message>
         <location line="+10"/>
         <source>File:</source>
-        <translation>Berkas:</translation>
+        <translation>File:</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -4462,7 +4462,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to enable the ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Through the ECMAScript Shell you can &lt;span style=&quot; color:#ff0000;&quot;&gt;modify your drawings&lt;/span&gt; but also &lt;span style=&quot; color:#ff0000;&quot;&gt;delete files&lt;/span&gt; or &lt;span style=&quot; color:#ff0000;&quot;&gt;crash the application&lt;/span&gt; which can lead to &lt;span style=&quot; color:#ff0000;&quot;&gt;data loss&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;For inexperienced programmers, it is recommended to limit the use of the ECMAScript shell to the &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; which is considered to be &quot;safe&quot; to use.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anda akan mengaktifkan ECMAScript Shell.&lt;/p&gt; &lt;p&gt;Melalui ECMAScript Shell Anda dapat &lt;span style=&quot; color:#ff0000;&quot;&gt;memodifikasi gambar Anda&lt;/span&gt; dan juga &lt;span style=&quot; color:#ff0000;&quot;&gt;menghapus file&lt;/span&gt; atau &lt;span style=&quot; color:#ff0000;&quot;&gt;menghancurkan aplikasi&lt;/span&gt; yang dapat mengakibatkan &lt;span style=&quot; color:#ff0000;&quot;&gt;penghilangan data&lt;/span&gt;.&lt;/p&gt; &lt;p&gt;Untuk programmer yang belum berpengalaman, disarankan untuk membatasi penggunaan shell ECMAScript pada &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot;text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; yang dianggap &quot;aman&quot; untuk digunakan.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anda akan mengaktifkan ECMAScript Shell.&lt;/p&gt; &lt;p&gt;Melalui ECMAScript Shell Anda dapat &lt;span style=&quot; color:#ff0000;&quot;&gt;memodifikasi gambar Anda&lt;/span&gt; dan juga &lt;span style=&quot; color:#ff0000;&quot;&gt;menghapus file&lt;/span&gt; atau &lt;span style=&quot; color:#ff0000;&quot;&gt;membuat aplikasi mogok&lt;/span&gt; yang dapat mengakibatkan &lt;span style=&quot; color:#ff0000;&quot;&gt;kehilangan data&lt;/span&gt;.&lt;/p&gt; &lt;p&gt;Untuk programmer yang belum berpengalaman, disarankan untuk membatasi penggunaan shell ECMAScript pada &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; yang dianggap &quot;aman&quot; untuk digunakan.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -6439,7 +6439,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="-14"/>
         <source>Mouse wheel / two finger swipe:</source>
-        <translation>Roda tetikus/geser dua jari:</translation>
+        <translation>Roda mouse / geser dua jari:</translation>
     </message>
     <message>
         <location line="-306"/>
@@ -9550,7 +9550,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+42"/>
         <source>Illustration of the mouse buttons</source>
-        <translation>Ilustrasi tombol tetikus</translation>
+        <translation>Ilustrasi tombol mouse</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/MouseDisplay/MouseDisplay.js" line="+38"/>
@@ -11282,7 +11282,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to run the following script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;This script could potentially modify your drawings, modify or delete your files or access your network connection.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;It is strongly recommended to only run scripts from trusted sources.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;/body&gt;&lt;p&gt;Anda akan menjalankan skrip berikut ini:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Skrip ini berpotensi mengubah gambar, mengubah atau menghapus file, atau mengakses koneksi jaringan.&lt;/p&gt;&lt;p&gt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Sangat disarankan untuk hanya menjalankan skrip dari sumber tepercaya.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anda akan menjalankan skrip berikut ini:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Skrip ini berpotensi mengubah gambar, mengubah atau menghapus file, atau mengakses koneksi jaringan.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Sangat disarankan untuk hanya menjalankan skrip dari sumber tepercaya.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11430,7 +11430,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+13"/>
         <source>Opening</source>
-        <translation>Pembukaan</translation>
+        <translation>Membuka</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13113,17 +13113,17 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Tebal</translation>
+        <translation>&amp;Tebal</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Miring</translation>
+        <translation>&amp;Miring</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Garis bawahi</translation>
+        <translation>Garis &amp;bawah</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13285,7 +13285,7 @@ sudah ada dalam daftar.</translation>
     <message>
         <location line="+20"/>
         <source>Rich Text</source>
-        <translation>Teks yang Kaya</translation>
+        <translation>Teks Kaya</translation>
     </message>
     <message>
         <location line="+36"/>

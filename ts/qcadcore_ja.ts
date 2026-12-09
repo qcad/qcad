@@ -179,7 +179,7 @@
     <message>
         <location line="+1"/>
         <source>Dark Magenta</source>
-        <translation>暗いマジェンダ</translation>
+        <translation>暗いマゼンタ</translation>
     </message>
     <message>
         <location line="+1"/>

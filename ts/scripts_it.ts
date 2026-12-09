@@ -2635,7 +2635,7 @@ Vuoi recuperarlo?</translation>
     <message>
         <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
-        <translation>Modifica blocco &quot;%1&quot;&lt;br&gt;Scegliete &lt;i&gt;Blocco &gt; Torna al disegno principale&lt;/i&gt; quando fatto</translation>
+        <translation>Modifica blocco &quot;%1&quot;&lt;br&gt;Scegli &lt;i&gt;Blocco &gt; Torna al disegno principale&lt;/i&gt; al termine</translation>
     </message>
 </context>
 <context>
@@ -4466,7 +4466,7 @@ is already in the list.</source>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to enable the ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Through the ECMAScript Shell you can &lt;span style=&quot; color:#ff0000;&quot;&gt;modify your drawings&lt;/span&gt; but also &lt;span style=&quot; color:#ff0000;&quot;&gt;delete files&lt;/span&gt; or &lt;span style=&quot; color:#ff0000;&quot;&gt;crash the application&lt;/span&gt; which can lead to &lt;span style=&quot; color:#ff0000;&quot;&gt;data loss&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;For inexperienced programmers, it is recommended to limit the use of the ECMAScript shell to the &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; which is considered to be &quot;safe&quot; to use.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siete in procinto di abilitare la shell ECMAScript.&lt;/p&gt;&lt;p&gt;Nella shell ECMAScript è possibile &lt;span style=&quot; color:#ff0000;&quot;&gt;modificare i disegni&lt;/span&gt; ma anche &lt;span style=&quot; color:#ff0000;&quot;&gt;cancellare i file&lt;/span&gt; o &lt;span style=&quot; color:#ff0000;&quot;&gt;incidere l&apos;applicazione&lt;/span&gt; che può portare a &lt;span style=&quot; color:#ff0000;&quot;&gt;perdita di dati&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Per i programmatori inesperti, si raccomanda di limitare l&apos;uso della shell ECMAScript a &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; che è considerato &quot;sicuro&quot; da usare.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siete in procinto di abilitare la shell ECMAScript.&lt;/p&gt;&lt;p&gt;Nella shell ECMAScript è possibile &lt;span style=&quot; color:#ff0000;&quot;&gt;modificare i disegni&lt;/span&gt; ma anche &lt;span style=&quot; color:#ff0000;&quot;&gt;cancellare i file&lt;/span&gt; o &lt;span style=&quot; color:#ff0000;&quot;&gt;mandare in crash l&apos;applicazione&lt;/span&gt;, il che può portare a &lt;span style=&quot; color:#ff0000;&quot;&gt;perdita di dati&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;Per i programmatori inesperti, si raccomanda di limitare l&apos;uso della shell ECMAScript alla &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;, che è considerata &quot;sicura&quot; da usare.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4867,7 +4867,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/Examples/QtExamples/ExDirListing/ExDirListing.js" line="+66"/>
         <source>&amp;Directory Listing</source>
-        <translation>Elenco &amp;direttorio</translation>
+        <translation>Elenco &amp;cartella</translation>
     </message>
 </context>
 <context>
@@ -5331,7 +5331,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Default Paper Size:</source>
-        <translation>Dimensioni carta predefinito:</translation>
+        <translation>Dimensioni carta predefinite:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6409,7 +6409,7 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Enable pan gesture</source>
-        <translation>Abilita gesto pan</translation>
+        <translation>Abilita gesto di panoramica</translation>
     </message>
     <message>
         <location line="-193"/>
@@ -6586,7 +6586,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>Nessun limite selezionato.</translation>
+        <translation>Nessun contorno selezionato.</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -6596,7 +6596,7 @@ is already in the list.</source>
     <message>
         <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
-        <translation>Ogni entità confine deve essere una linea, arco, cerchio, arco ellittico, ellissi, polilinee o spline. Trovato:</translation>
+        <translation>Ogni entità di contorno deve essere una linea, un arco, un cerchio, un arco ellittico, un&apos;ellisse, una polilinea o una spline. Trovato:</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelectionInit.js" line="+2"/>
@@ -6606,7 +6606,7 @@ is already in the list.</source>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Creare tratteggio o riempimento dal confine selezionato</translation>
+        <translation>Creare tratteggio o riempimento dal contorno selezionato</translation>
     </message>
 </context>
 <context>
@@ -13133,7 +13133,7 @@ is already in the list.</source>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Sottolineare</translation>
+        <translation>&amp;Sottolineato</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13315,7 +13315,7 @@ is already in the list.</source>
     <message>
         <location line="+170"/>
         <source>Ctrl+B</source>
-        <translation>CTRL+B</translation>
+        <translation>Ctrl+B</translation>
     </message>
     <message>
         <location line="+13"/>

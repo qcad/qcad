@@ -385,7 +385,7 @@ eelistuste muudatused jõustuksid.</translation>
     <message>
         <location filename="../scripts/Widgets/PropertyEditor/AddCustomPropertyDialog.ui" line="+14"/>
         <source>Add Custom Property</source>
-        <translation>Lisa kohandatud vara</translation>
+        <translation>Lisa kohandatud omadus</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1073,7 +1073,7 @@ Kas soovite seda taastada?</translation>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/BehaviorPreferences/BehaviorPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1179,7 +1179,7 @@ Kas soovite seda taastada?</translation>
     <message>
         <location line="-107"/>
         <source>Background</source>
-        <translation>Taustaks</translation>
+        <translation>Taust</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -2141,7 +2141,7 @@ Kas soovite seda taastada?</translation>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/ColorPreferences/ColorPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2644,7 +2644,7 @@ Kas soovite seda taastada?</translation>
         <location filename="../scripts/Navigation/DefaultNavigation/DefaultNavigation.js" line="+47"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2816,7 +2816,7 @@ Kas soovite seda taastada?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimAligned/DimAlignedInit.js" line="+2"/>
         <source>&amp;Aligned</source>
-        <translation>&amp;Kohandatud</translation>
+        <translation>&amp;Joondatud</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3380,7 +3380,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/View/DraftMode/DraftMode.js" line="+86"/>
         <source>&amp;Draft Mode</source>
-        <translation>&amp;Eelnõu režiim</translation>
+        <translation>&amp;Mustandirežiim</translation>
     </message>
 </context>
 <context>
@@ -3424,7 +3424,7 @@ on juba loendis.</translation>
     <message>
         <location line="+1"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Ülemine</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3444,7 +3444,7 @@ on juba loendis.</translation>
     <message>
         <location line="+1"/>
         <source>Right</source>
-        <translation>Õigus</translation>
+        <translation>Parempoolne</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5720,7 +5720,7 @@ on juba loendis.</translation>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/FontPreferences/FontPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5748,7 +5748,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/20_ThreeRight.ui" line="+14"/>
         <source>Three: Right</source>
-        <translation>Kolm: Õige</translation>
+        <translation>Kolm: Parempoolne</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/21_ThreeLeft.ui" line="+14"/>
@@ -5790,7 +5790,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/31_FourRight.ui" line="+14"/>
         <source>Four: Right</source>
-        <translation>Neli: Õige</translation>
+        <translation>Neli: Parempoolne</translation>
     </message>
 </context>
 <context>
@@ -5893,7 +5893,7 @@ on juba loendis.</translation>
     <message>
         <location line="-109"/>
         <source>Highlight entity within range</source>
-        <translation>Rõhutage üksus vahemikus</translation>
+        <translation>Vahemikus oleva üksuse esiletõstmine</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/PreferencesPage.ui" line="+34"/>
@@ -6173,7 +6173,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/ColorPreferences/PreferencesPage.ui" line="+35"/>
         <source>Graphics View</source>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -6414,7 +6414,7 @@ on juba loendis.</translation>
     <message>
         <location line="+444"/>
         <source>Enable pan gesture</source>
-        <translation>Võimaldage pan-žestide kasutamine</translation>
+        <translation>Nihutamisžesti lubamine</translation>
     </message>
     <message>
         <location line="-193"/>
@@ -6429,12 +6429,12 @@ on juba loendis.</translation>
     <message>
         <location line="+7"/>
         <source>Touch panning speed:</source>
-        <translation>Puuteekraani paneerimise kiirus:</translation>
+        <translation>Puutenihutamise kiirus:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Panning threshold (px):</source>
-        <translation>Paaneerimislävi (px):</translation>
+        <translation>Nihutamislävi (px):</translation>
     </message>
     <message>
         <location line="+327"/>
@@ -6458,7 +6458,7 @@ on juba loendis.</translation>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GraphicsViewPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6487,7 +6487,7 @@ on juba loendis.</translation>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/GridPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6666,7 +6666,7 @@ on juba loendis.</translation>
     <message>
         <location line="+1"/>
         <source>Graphics View</source>
-        <translation>Graafika vaade</translation>
+        <translation>Graafikavaade</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -7888,7 +7888,7 @@ on juba loendis.</translation>
         <location line="+17"/>
         <location filename="../scripts/Block/InsertBlock/InsertBlockDialog.ui" line="+14"/>
         <source>Array of Blocks</source>
-        <translation>Plokkide massiivi</translation>
+        <translation>Plokkide massiiv</translation>
     </message>
     <message>
         <location filename="../scripts/Block/InsertBlock/InsertBlockDialog.ui" line="+8"/>
@@ -8071,7 +8071,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/Projection/IsometricProjection/IsoProject/IsoProject.ui" line="+17"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Ülemine</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -8091,7 +8091,7 @@ on juba loendis.</translation>
     <message>
         <location line="+24"/>
         <source>Right</source>
-        <translation>Õigus</translation>
+        <translation>Parempoolne</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -9886,12 +9886,12 @@ on juba loendis.</translation>
     <message>
         <location line="+23"/>
         <source>Top:</source>
-        <translation>Top:</translation>
+        <translation>Ülemine:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Right:</source>
-        <translation>Õige:</translation>
+        <translation>Parem:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -9949,7 +9949,7 @@ on juba loendis.</translation>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>&amp;Pan Zoom</translation>
+        <translation>&amp;Nihutamine ja suumimine</translation>
     </message>
 </context>
 <context>
@@ -13133,7 +13133,7 @@ on juba loendis.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Rõhutage</translation>
+        <translation>Allakr&amp;iipsutus</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13295,7 +13295,7 @@ on juba loendis.</translation>
     <message>
         <location line="+20"/>
         <source>Rich Text</source>
-        <translation>Rikkalik tekst</translation>
+        <translation>Vormindatud tekst</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13390,7 +13390,7 @@ on juba loendis.</translation>
     <message>
         <location line="+32"/>
         <source>Top Center</source>
-        <translation>Top Keskus</translation>
+        <translation>Ülemine keskmine</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -14514,12 +14514,12 @@ on juba loendis.</translation>
     <message>
         <location line="+1"/>
         <source>Right</source>
-        <translation>Õigus</translation>
+        <translation>Parempoolne</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Aligned</source>
-        <translation>Kohandatud</translation>
+        <translation>Joondatud</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14535,7 +14535,7 @@ on juba loendis.</translation>
     <message>
         <location line="+5"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Ülemine</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -14656,7 +14656,7 @@ on juba loendis.</translation>
     <message>
         <location line="+1"/>
         <source>Surveyor&apos;s units</source>
-        <translation>Mõõtja üksused</translation>
+        <translation>Maamõõtja ühikud</translation>
     </message>
     <message>
         <location line="+29"/>

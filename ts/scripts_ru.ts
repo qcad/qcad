@@ -1075,7 +1075,7 @@ Do you wish to recover it?</source>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/BehaviorPreferences/BehaviorPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2143,7 +2143,7 @@ Do you wish to recover it?</source>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/ColorPreferences/ColorPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2646,7 +2646,7 @@ Do you wish to recover it?</source>
         <location filename="../scripts/Navigation/DefaultNavigation/DefaultNavigation.js" line="+47"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5725,7 +5725,7 @@ is already in the list.</source>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/FontPreferences/FontPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5853,7 +5853,7 @@ is already in the list.</source>
     <message>
         <location line="+72"/>
         <source>Highlight entity within range</source>
-        <translation>Выделить объект в пределах диапазона</translation>
+        <translation>Подсвечивать объект в диапазоне</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -5863,7 +5863,7 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) hatches and solid fills within range</source>
-        <translation>Выделяйте (и поднимайте) штриховки и заливки в пределах досягаемости</translation>
+        <translation>Подсвечивать (и выводить на передний план) штриховки и сплошные заливки в диапазоне</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -6178,7 +6178,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/ColorPreferences/PreferencesPage.ui" line="+35"/>
         <source>Graphics View</source>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -6463,7 +6463,7 @@ is already in the list.</source>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GraphicsViewPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6483,7 +6483,7 @@ is already in the list.</source>
     <message>
         <location line="+28"/>
         <source>The RHI graphics view always uses the full resolution of the display</source>
-        <translation>Графический просмотр RHI всегда использует полное разрешение экрана</translation>
+        <translation>Графический вид RHI всегда использует полное разрешение экрана</translation>
     </message>
 </context>
 <context>
@@ -6492,7 +6492,7 @@ is already in the list.</source>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/GridPreferences.js" line="+24"/>
         <source>Graphics View</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6671,7 +6671,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Graphics View</source>
-        <translation>Графический просмотр</translation>
+        <translation>Графический вид</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9198,12 +9198,12 @@ is already in the list.</source>
     <message>
         <location line="+0"/>
         <source>Menu Bar</source>
-        <translation>Панель меню</translation>
+        <translation>Строка меню</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Использовать встроенную панель меню</translation>
+        <translation>Использовать системную строку меню</translation>
     </message>
 </context>
 <context>

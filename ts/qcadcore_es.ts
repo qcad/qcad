@@ -101,7 +101,7 @@
     <message>
         <location line="+3"/>
         <source>Lightyear</source>
-        <translation>Años Luz</translation>
+        <translation>Año luz</translation>
     </message>
     <message>
         <location line="+3"/>

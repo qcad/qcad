@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Ikone</translation>
+        <translation>Symbole</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -943,7 +943,7 @@ Möchten Sie die Zeichnungen wiederherstellen?</numerusform>
         <location line="+1"/>
         <source>An autosave backup file for &quot;%1&quot; exists.
 Do you wish to recover it?</source>
-        <translation>Eine automatisch gespeicherte Backup Datei für &quot;%1&quot; wurde gefunden.
+        <translation>Eine automatisch gespeicherte Backup-Datei für &quot;%1&quot; wurde gefunden.
 Möchten Sie die Zeichnung wiederherstellen?</translation>
     </message>
     <message>
@@ -1124,7 +1124,7 @@ Möchten Sie die Zeichnung wiederherstellen?</translation>
     <message>
         <location filename="../scripts/File/BitmapExport/BitmapExport.js" line="+78"/>
         <source>Error while generating bitmap file &quot;%1&quot;: %2</source>
-        <translation>Fehler beim Generieren der Bitmap Datei &quot;%1&quot;: %2</translation>
+        <translation>Fehler beim Generieren der Bitmap-Datei &quot;%1&quot;: %2</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -2181,7 +2181,7 @@ Möchten Sie die Zeichnung wiederherstellen?</translation>
     <message>
         <location line="+44"/>
         <source>Color Mode</source>
-        <translation>Farb Modus</translation>
+        <translation>Farbmodus</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -2704,7 +2704,7 @@ Möchten Sie die Zeichnung wiederherstellen?</translation>
     <message>
         <location filename="../scripts/Misc/MiscDevelopment/DevDebug/DevDebug.js" line="+45"/>
         <source>&amp;Debug Mode</source>
-        <translation>&amp;Debug Modus</translation>
+        <translation>&amp;Debug-Modus</translation>
     </message>
 </context>
 <context>
@@ -5013,12 +5013,12 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+1"/>
         <source>Registered a file exporter for file type &quot;.example&quot;. Use File &gt; Save As to see the filter in action.</source>
-        <translation>Datei Exporter für Dateityp &quot;.example&quot; registriert. Verwenden Sie Datei &gt; Speichern unter um den Filter in Aktion zu sehen.</translation>
+        <translation>Dateiexporter für Dateityp &quot;.example&quot; registriert. Verwenden Sie Datei &gt; Speichern unter, um den Filter in Aktion zu sehen.</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&amp;Register File Exporter</source>
-        <translation>Datei Exporter &amp;registrieren</translation>
+        <translation>Dateiexporter &amp;registrieren</translation>
     </message>
 </context>
 <context>
@@ -5036,7 +5036,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+36"/>
         <source>Registered a file importer for file type &quot;.example&quot;. Use File &gt; Open to see the filter in action.</source>
-        <translation>Datei Importer für Dateityp &quot;.example&quot; registriert. Verwenden Sie Datei &gt; Öffnen um den Filter in Aktion zu sehen.</translation>
+        <translation>Dateiimporter für Dateityp &quot;.example&quot; registriert. Verwenden Sie Datei &gt; Öffnen, um den Filter in Aktion zu sehen.</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -5046,7 +5046,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Register File Importer</source>
-        <translation>Datei Importer &amp;registrieren</translation>
+        <translation>Dateiimporter &amp;registrieren</translation>
     </message>
 </context>
 <context>
@@ -9519,7 +9519,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+1"/>
         <source>MOL Files</source>
-        <translation>MOL Dateien</translation>
+        <translation>MOL-Dateien</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -9537,7 +9537,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location filename="../scripts/Misc/MiscIO/MolImport/MolImporter.js" line="+161"/>
         <source>Importing Leetro MOL file...</source>
-        <translation>Leetro MOL Datei importieren...</translation>
+        <translation>Leetro-MOL-Datei wird importiert...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11264,7 +11264,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location filename="../scripts/Misc/MiscDevelopment/RunScript/RunScript.js" line="+60"/>
         <source>Open Script File</source>
-        <translation>Skript Datei öffnen</translation>
+        <translation>Skriptdatei öffnen</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11274,7 +11274,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+0"/>
         <source>ECMAScript Files</source>
-        <translation>ECMAScript Dateien</translation>
+        <translation>ECMAScript-Dateien</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -11289,7 +11289,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+5"/>
         <source>Open and run a script file</source>
-        <translation>Skript Datei öffnen und ausführen</translation>
+        <translation>Skriptdatei öffnen und ausführen</translation>
     </message>
     <message>
         <location filename="../scripts/Misc/MiscDevelopment/RunScript/RunScriptDialog.ui" line="+20"/>
@@ -12740,7 +12740,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>Schrift der Statusleiste:</translation>
+        <translation>Schrift der Statuszeile:</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -12844,7 +12844,7 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+1"/>
         <source>SVG Files</source>
-        <translation>SVG Dateien</translation>
+        <translation>SVG-Dateien</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -13415,12 +13415,12 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+246"/>
         <source>Ctrl+B</source>
-        <translation>Ctrl-F</translation>
+        <translation>Ctrl+B</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Ctrl+I</source>
-        <translation>Ctrl-I</translation>
+        <translation>Ctrl+I</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -15275,17 +15275,17 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+108"/>
         <source>All CAD Files</source>
-        <translation>Alle CAD Dateien</translation>
+        <translation>Alle CAD-Dateien</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DXF Files</source>
-        <translation>DXF Dateien</translation>
+        <translation>DXF-Dateien</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>SVG Files</source>
-        <translation>SVG Dateien</translation>
+        <translation>SVG-Dateien</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15300,12 +15300,12 @@ ist bereits in der Liste.</translation>
     <message>
         <location line="+1"/>
         <source>PDF File</source>
-        <translation>PDF Datei</translation>
+        <translation>PDF-Datei</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>PDF/A-1B File</source>
-        <translation>PDF/A-1B Datei</translation>
+        <translation>PDF/A-1B-Datei</translation>
     </message>
 </context>
 <context>

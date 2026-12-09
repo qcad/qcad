@@ -1177,7 +1177,7 @@ Kurtarmak ister misiniz?</translation>
     <message>
         <location line="-107"/>
         <source>Background</source>
-        <translation>Arkaplan</translation>
+        <translation>Arka plan</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -2174,7 +2174,7 @@ Kurtarmak ister misiniz?</translation>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/ColorSettings/PreferencesPage.ui" line="+19"/>
         <source>Background color:</source>
-        <translation>Arkaplan rengi:</translation>
+        <translation>Arka plan rengi:</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -2652,7 +2652,7 @@ Kurtarmak ister misiniz?</translation>
     <message>
         <location line="+5"/>
         <source>Zoom (Wheel Mouse)</source>
-        <translation>Zoom (Fare Tekerleği)</translation>
+        <translation>Yakınlaştırma (Fare Tekerleği)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5336,7 +5336,7 @@ zaten listede.</translation>
     <message>
         <location line="+1"/>
         <source>Background Color:</source>
-        <translation>Arkaplan Rengi:</translation>
+        <translation>Arka Plan Rengi:</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/FirstStart/FirstStartDialog.ui" line="+56"/>
@@ -6419,12 +6419,12 @@ zaten listede.</translation>
     <message>
         <location line="-320"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>Orta fare düğmesi zoom faktörü:</translation>
+        <translation>Orta fare düğmesi yakınlaştırma faktörü:</translation>
     </message>
     <message>
         <location line="+313"/>
         <source>Enable pan gesture</source>
-        <translation>Pan hareketini etkinleştir</translation>
+        <translation>Kaydırma hareketini etkinleştir</translation>
     </message>
     <message>
         <location line="-334"/>
@@ -13113,17 +13113,17 @@ zaten listede.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Kalın</translation>
+        <translation>K&amp;alın</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>İtalik</translation>
+        <translation>İ&amp;talik</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Altı çizili</translation>
+        <translation>A&amp;ltı çizili</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13138,22 +13138,22 @@ zaten listede.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Subscript</source>
-        <translation>Alt simge</translation>
+        <translation>Alt si&amp;mge</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&amp;Superscript</source>
-        <translation>Üst simge</translation>
+        <translation>Üst simg&amp;e</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&amp;Color...</source>
-        <translation>Renk...</translation>
+        <translation>&amp;Renk...</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&amp;Special Characters...</source>
-        <translation>Özel Karakterler...</translation>
+        <translation>&amp;Özel Karakterler...</translation>
     </message>
     <message>
         <location line="+367"/>

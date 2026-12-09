@@ -590,13 +590,13 @@
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Right</source>
-        <translation>Õigus</translation>
+        <translation>Parempoolne</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Ülemine</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -790,7 +790,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Alignment</source>
-        <translation>Kohandamine</translation>
+        <translation>Joondus</translation>
     </message>
     <message>
         <location line="-1"/>

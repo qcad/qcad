@@ -572,7 +572,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Boundary</source>
-        <translation>Frontieră</translation>
+        <translation>Limite</translation>
     </message>
     <message>
         <location line="-3"/>

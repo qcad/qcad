@@ -3272,7 +3272,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+6"/>
         <source>Decimal separator:</source>
-        <translation>Decimal separator:</translation>
+        <translation>Decimalseparator:</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -4875,7 +4875,7 @@ er allerede på listen.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawColors/ExDrawColors.js" line="+66"/>
         <source>Draw &amp;Colors</source>
-        <translation>Tegn &amp;Farver</translation>
+        <translation>Tegn &amp;farver</translation>
     </message>
 </context>
 <context>
@@ -4883,7 +4883,7 @@ er allerede på listen.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawFonts/ExDrawFonts.js" line="+85"/>
         <source>Draw &amp;Fonts</source>
-        <translation>Tegne &amp;Fonts</translation>
+        <translation>Tegn &amp;skrifttyper</translation>
     </message>
 </context>
 <context>
@@ -5173,7 +5173,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+1"/>
         <source>Import XML</source>
-        <translation>Importere XML</translation>
+        <translation>Importer XML</translation>
     </message>
     <message>
         <location filename="../scripts/Misc/Examples/IOExamples/ExXmlImport/ExXmlImportInit.js" line="+2"/>
@@ -6774,7 +6774,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+22"/>
         <source>Rotate pasted entities&lt;br&gt;by this angle</source>
-        <translation>Rotere indsatte enheder&lt;br&gt;med denne vinkel</translation>
+        <translation>Roter indsatte enheder&lt;br&gt;med denne vinkel</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -7025,7 +7025,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+23"/>
         <source>Calculate Area of Sector</source>
-        <translation>Beregne sektorens areal</translation>
+        <translation>Beregn sektorens areal</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -7157,7 +7157,7 @@ er allerede på listen.</translation>
     <message>
         <location line="-1"/>
         <source>Arc sector mode</source>
-        <translation>Arc sektor-tilstand</translation>
+        <translation>Buesektortilstand</translation>
     </message>
     <message>
         <location line="+82"/>
@@ -7941,7 +7941,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+22"/>
         <source>Rotate pasted entities&lt;br&gt;by this angle</source>
-        <translation>Rotere indsatte enheder&lt;br&gt;med denne vinkel</translation>
+        <translation>Roter indsatte enheder&lt;br&gt;med denne vinkel</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -12875,7 +12875,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+48"/>
         <source>Import SVG</source>
-        <translation>Importere SVG</translation>
+        <translation>Importer SVG</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14996,7 +14996,7 @@ er allerede på listen.</translation>
     <message>
         <location line="+0"/>
         <source>Angular Dimension</source>
-        <translation>Vinkel dimension</translation>
+        <translation>Vinkeldimension</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -15022,7 +15022,7 @@ er allerede på listen.</translation>
         <location line="+2"/>
         <location line="+0"/>
         <source>Arc Dimension</source>
-        <translation>Bue dimension</translation>
+        <translation>Buedimension</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -15037,12 +15037,12 @@ er allerede på listen.</translation>
     <message>
         <location line="+2"/>
         <source>Ordinate Dimensions</source>
-        <translation>Ordinate dimensioner</translation>
+        <translation>Ordinatdimensioner</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Ordinate Dimension</source>
-        <translation>Ordinat dimension</translation>
+        <translation>Ordinatdimension</translation>
     </message>
     <message>
         <location line="+2"/>

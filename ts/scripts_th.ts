@@ -2270,7 +2270,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+69"/>
         <source>Transaction failed. Please check for block recursions and locked or invisible layers or blocks.</source>
-        <translation>ทรานแซกชันล้มเหลว กรุณาตรวจสอบการเรียกซ้ำบล็อกและชั้นหรือบล็อกที่ล็อคหรือมองไม่เห็น</translation>
+        <translation>ทรานแซกชันล้มเหลว กรุณาตรวจสอบการเรียกซ้ำบล็อกและชั้นหรือบล็อกที่ล็อกหรือมองไม่เห็น</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -5873,12 +5873,12 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) images within range</source>
-        <translation>เน้น (และยก) ภาพในช่วง</translation>
+        <translation>ไฮไลต์ (และยก) ภาพที่อยู่ในระยะ</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) hatches and solid fills within range</source>
-        <translation>เน้น (และยก) แรเงาและการเติมทึบในช่วง</translation>
+        <translation>ไฮไลต์ (และยก) แรเงาและการเติมทึบที่อยู่ในระยะ</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -8296,12 +8296,12 @@ is already in the list.</source>
     <message>
         <location line="+33"/>
         <source>Locking all layers</source>
-        <translation>กำลังล็อคชั้นทั้งหมด</translation>
+        <translation>กำลังล็อกชั้นทั้งหมด</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unlocking all layers</source>
-        <translation>กำลังปลดล็อคชั้นทั้งหมด</translation>
+        <translation>กำลังปลดล็อกชั้นทั้งหมด</translation>
     </message>
 </context>
 <context>
@@ -9150,7 +9150,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Layer/LockAllLayers/LockAllLayersInit.js" line="+2"/>
         <source>&amp;Lock All Layers</source>
-        <translation>&amp;ล็อคชั้นทั้งหมด</translation>
+        <translation>&amp;ล็อกชั้นทั้งหมด</translation>
     </message>
 </context>
 <context>
@@ -9158,7 +9158,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Snap/LockRelativeZero/LockRelativeZeroInit.js" line="+2"/>
         <source>&amp;Lock Relative Zero</source>
-        <translation>&amp;ล็อคศูนย์สัมพัทธ์</translation>
+        <translation>&amp;ล็อกศูนย์สัมพัทธ์</translation>
     </message>
 </context>
 <context>
@@ -9193,7 +9193,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>ใช้แถบเมนูดั้งเดิม</translation>
+        <translation>ใช้แถบเมนูระบบ</translation>
     </message>
 </context>
 <context>
@@ -13113,12 +13113,12 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>&amp;ตัวหนา</translation>
+        <translation>ตัวห&amp;นา</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>&amp;ตัวเอียง</translation>
+        <translation>ตัวเอีย&amp;ง</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13128,7 +13128,7 @@ is already in the list.</source>
     <message>
         <location line="+9"/>
         <source>&amp;Strikethrough</source>
-        <translation>ขีด&amp;ทับ</translation>
+        <translation>ขี&amp;ดทับ</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13138,12 +13138,12 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Subscript</source>
-        <translation>&amp;ตัวห้อย</translation>
+        <translation>ตัว&amp;ห้อย</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&amp;Superscript</source>
-        <translation>&amp;ตัวยก</translation>
+        <translation>ตัว&amp;ยก</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13660,7 +13660,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Layer/ToggleLayerLock/ToggleLayerLockInit.js" line="+2"/>
         <source>&amp;Toggle Lock Status</source>
-        <translation>&amp;สลับสถานะล็อค</translation>
+        <translation>&amp;สลับสถานะล็อก</translation>
     </message>
 </context>
 <context>
@@ -14211,7 +14211,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Layer/UnlockAllLayers/UnlockAllLayersInit.js" line="+2"/>
         <source>&amp;Unlock All Layers</source>
-        <translation>&amp;ปลดล็อคชั้นทั้งหมด</translation>
+        <translation>&amp;ปลดล็อกชั้นทั้งหมด</translation>
     </message>
 </context>
 <context>
@@ -14697,7 +14697,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/View/Zoom/WindowZoom/WindowZoomInit.js" line="+2"/>
         <source>&amp;Window Zoom</source>
-        <translation>&amp;หน้าต่างซูม</translation>
+        <translation>ซูมแบบ&amp;หน้าต่าง</translation>
     </message>
 </context>
 <context>

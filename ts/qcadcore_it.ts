@@ -561,7 +561,7 @@
     <message>
         <location line="+1"/>
         <source>Italic</source>
-        <translation>Italico</translation>
+        <translation>Corsivo</translation>
     </message>
     <message>
         <location line="+1"/>

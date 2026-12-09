@@ -227,12 +227,12 @@
     <message>
         <location line="+1"/>
         <source>Linetype Scale</source>
-        <translation>Linjetype Skala</translation>
+        <translation>Linjetypeskala</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension Font</source>
-        <translation>Dimensjon Font</translation>
+        <translation>Dimensjonsskrifttype</translation>
     </message>
 </context>
 <context>
@@ -415,7 +415,7 @@
     <message>
         <location line="+1"/>
         <source>Dimension line gap</source>
-        <translation>Dimensjon linjeavstand</translation>
+        <translation>Dimensjonslinjeavstand</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -470,7 +470,7 @@
     <message>
         <location line="+1"/>
         <source>Zero suppression</source>
-        <translation>Null undertrykkelse</translation>
+        <translation>Nullundertrykkelse</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -537,7 +537,7 @@
     <message>
         <location line="+1"/>
         <source>Linetype Scale</source>
-        <translation>Linjetype Skala</translation>
+        <translation>Linjetypeskala</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -717,7 +717,7 @@
     <message>
         <location line="+1"/>
         <source>Object Invisible</source>
-        <translation>Objekt Usynlig</translation>
+        <translation>Objekt usynlig</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -734,7 +734,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Text Position</source>
-        <translation>Tekst Posisjon</translation>
+        <translation>Tekstposisjon</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -749,7 +749,7 @@
     <message>
         <location line="+1"/>
         <source>Font Name</source>
-        <translation>Skrifttype Navn</translation>
+        <translation>Skrifttypenavn</translation>
     </message>
     <message>
         <location line="+1"/>

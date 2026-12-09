@@ -856,7 +856,7 @@
     <message>
         <location filename="../src/core/RGuiAction.cpp" line="+210"/>
         <source>Requires selection</source>
-        <translation>Изисква подбор</translation>
+        <translation>Изисква селекция</translation>
     </message>
 </context>
 <context>

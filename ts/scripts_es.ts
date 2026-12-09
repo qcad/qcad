@@ -1236,12 +1236,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="-197"/>
         <source>Margin</source>
-        <translation>Márgen</translation>
+        <translation>Margen</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Margin:</source>
-        <translation>Márgen:</translation>
+        <translation>Margen:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -2654,12 +2654,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="+5"/>
         <source>Zoom (Wheel Mouse)</source>
-        <translation>Zoom (rueda del mouse)</translation>
+        <translation>Zoom (rueda del ratón)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Scroll (Trackpad, Multi-Touch Mouse)</source>
-        <translation>Desplazamiento (Trackpad, mouse multitáctil)</translation>
+        <translation>Desplazamiento (Trackpad, ratón multitáctil)</translation>
     </message>
 </context>
 <context>
@@ -2773,7 +2773,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+8"/>
         <source>into lines</source>
-        <translation>en lineas</translation>
+        <translation>en líneas</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6404,12 +6404,12 @@ ya está en la lista.</translation>
     <message>
         <location filename="../scripts/Navigation/DefaultNavigation/PreferencesPage.ui" line="+456"/>
         <source>Mouse wheel / two finger swipe:</source>
-        <translation>Rueda del mouse / deslizar dos dedos:</translation>
+        <translation>Rueda del ratón / deslizar dos dedos:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Enable pan gesture</source>
-        <translation>Habilitar gesto panorámico</translation>
+        <translation>Habilitar gesto para mover la vista</translation>
     </message>
     <message>
         <location line="-193"/>
@@ -6419,7 +6419,7 @@ ya está en la lista.</translation>
     <message>
         <location line="-134"/>
         <source>Touch panning speed:</source>
-        <translation>Velocidad de barrido táctil:</translation>
+        <translation>Velocidad al mover la vista con gestos táctiles:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6444,7 +6444,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+14"/>
         <source>Panning threshold (px):</source>
-        <translation>Umbral de panoramización:</translation>
+        <translation>Umbral para mover la vista (px):</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -6586,7 +6586,7 @@ ya está en la lista.</translation>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>No hay límite seleccionado.</translation>
+        <translation>No hay contorno seleccionado.</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -6596,7 +6596,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
-        <translation>Cada objeto de frontera debe ser una línea, arco, círculo, arco elíptico, una elipse, polilínea o spline. Encuentran:</translation>
+        <translation>Cada entidad del contorno debe ser una línea, arco, círculo, arco elíptico, elipse, polilínea o spline. Se encontró:</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelectionInit.js" line="+2"/>
@@ -6606,7 +6606,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Crear rayado o relleno del límite seleccionado</translation>
+        <translation>Crear rayado o relleno sólido a partir del contorno seleccionado</translation>
     </message>
 </context>
 <context>
@@ -6977,7 +6977,7 @@ ya está en la lista.</translation>
     <message>
         <location line="-245"/>
         <source>Choose arc, circle, ellipse or elliptical arc</source>
-        <translation>Seleccionar arco, círculo, elipse o elíptica arco</translation>
+        <translation>Seleccionar arco, círculo, elipse o arco elíptico</translation>
     </message>
     <message>
         <location line="+246"/>
@@ -9206,7 +9206,7 @@ ya está en la lista.</translation>
     <message>
         <location filename="../scripts/Misc/Tutorials/MenusAndToolBars/MenusAndToolBars.js" line="+32"/>
         <source>MenusAndToolBars() is running...</source>
-        <translation>MenusAndToolBars() se está ejecutando....</translation>
+        <translation>MenusAndToolBars() se está ejecutando...</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9537,7 +9537,7 @@ ya está en la lista.</translation>
     <message>
         <location filename="../scripts/Misc/MiscIO/MolImport/MolImporter.js" line="+161"/>
         <source>Importing Leetro MOL file...</source>
-        <translation>Importación del archivo Leetro MOL....</translation>
+        <translation>Importación del archivo Leetro MOL...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9844,7 +9844,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+37"/>
         <source>Paper height:</source>
-        <translation>Altura papel: </translation>
+        <translation>Altura papel:</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -9864,7 +9864,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+23"/>
         <source>Right:</source>
-        <translation>Derecho:</translation>
+        <translation>Derecha:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -13133,7 +13133,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Subrayar</translation>
+        <translation>&amp;Subrayado</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -14183,7 +14183,7 @@ ya está en la lista.</translation>
     <message>
         <location line="+1"/>
         <source>Lightyear</source>
-        <translation>Años Luz</translation>
+        <translation>Año luz</translation>
     </message>
     <message>
         <location line="+1"/>

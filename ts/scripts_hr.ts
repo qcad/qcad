@@ -206,7 +206,7 @@
     <message>
         <location line="+65"/>
         <source>Hatch Patterns</source>
-        <translation>Uzorci ispuna</translation>
+        <translation>Uzorci šrafure</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Ikonice</translation>
+        <translation>Ikone</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1001,7 +1001,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+10"/>
         <source>Middle points</source>
-        <translation>Središnje točke</translation>
+        <translation>Srednje točke</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1469,7 +1469,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Modify/BreakOut/BreakOut.js" line="+59"/>
         <source>Choose line, arc, circle, ellipse, spline or polyline segment</source>
-        <translation>Odaberite liniju, luk, krug, elipsu, spline ili segment polilinije</translation>
+        <translation>Odaberite liniju, luk, krug, elipsu, splajn ili segment polilinije</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1515,7 +1515,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Modify/BreakOutManual/BreakOutManual.js" line="+79"/>
         <source>Choose line, arc, circle, ellipse, spline or polyline to break up</source>
-        <translation>Odaberite liniju, luk, krug, elipsu, spline ili poliliniju za razbijanje</translation>
+        <translation>Odaberite liniju, luk, krug, elipsu, splajn ili poliliniju za razbijanje</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2766,7 +2766,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+8"/>
         <source>into lines, solids and texts</source>
-        <translation>u linije, čvrsta tijela i tekstove</translation>
+        <translation>u linije, pune ispune i tekstove</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3276,7 +3276,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+6"/>
         <source>Decimal separator:</source>
-        <translation>Decimalni separator:</translation>
+        <translation>Decimalni razdjelnik:</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -3335,7 +3335,7 @@ Do you wish to recover it?</source>
 is already in the list.</source>
         <translation>Mapa
 &quot;%1&quot;
-večpostoji na popisu.</translation>
+već postoji na popisu.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3996,12 +3996,12 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+1"/>
         <source>3th degree fit point Spline, less than 3 references.</source>
-        <translation>Spline 3. stupnja točke prilagodbe, manje od 3 reference.</translation>
+        <translation>Splajn 3. stupnja s točkama prilagodbe, manje od 3 reference.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>3th degree control point Spline, less than 4 references.</source>
-        <translation>Spline 3. stupnja kontrolne točke, manje od 4 reference.</translation>
+        <translation>Splajn 3. stupnja s kontrolnim točkama, manje od 4 reference.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6559,7 +6559,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+6"/>
         <source>Solid Fill</source>
-        <translation>Čvrsta ispuna</translation>
+        <translation>Puna ispuna</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -7909,7 +7909,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+14"/>
         <source>Rows:</source>
-        <translation>Redovi:</translation>
+        <translation>Redci:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -10284,7 +10284,7 @@ večpostoji na popisu.</translation>
     <message>
         <location filename="../scripts/Misc/MiscDraw/PolylineBreakSymbol/PolylineBreakSymbol.js" line="+108"/>
         <source>Choose line, arc, circle, ellipse, spline or polyline to break up</source>
-        <translation>Odaberite liniju, luk, krug, elipsu, spline ili poliliniju za razbijanje</translation>
+        <translation>Odaberite liniju, luk, krug, elipsu, splajn ili poliliniju za razbijanje</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12705,7 +12705,7 @@ večpostoji na popisu.</translation>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPointsInit.js" line="+2"/>
         <source>&amp;Spline (Control Points)</source>
-        <translation>&amp;Spline (kontrolne točke)</translation>
+        <translation>&amp;Splajn (kontrolne točke)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -13144,7 +13144,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>&amp;Podvučeno</translation>
+        <translation>Po&amp;dcrtano</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13301,7 +13301,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+7"/>
         <source>(one line, no formatting)</source>
-        <translation>(jedan red, bez oblikovanja)</translation>
+        <translation>(jedan redak, bez oblikovanja)</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -13401,7 +13401,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+32"/>
         <source>Top Center</source>
-        <translation>Gornji centar</translation>
+        <translation>Gore sredina</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -13446,7 +13446,7 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+29"/>
         <source>Bottom Center</source>
-        <translation>Donji centar</translation>
+        <translation>Dolje sredina</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -15178,12 +15178,12 @@ večpostoji na popisu.</translation>
     <message>
         <location line="+2"/>
         <source>Solids</source>
-        <translation>Čvrsta tijela</translation>
+        <translation>Pune ispune</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Solid</source>
-        <translation>Čvrsto</translation>
+        <translation>Puna ispuna</translation>
     </message>
     <message>
         <location line="+2"/>

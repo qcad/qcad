@@ -6501,7 +6501,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/DrawingPreferences/GridSettings/GridSettings.js" line="+29"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -6586,7 +6586,7 @@ est déjà dans la liste.</translation>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>Pas de frontière sélectionnée.</translation>
+        <translation>Aucun contour sélectionné.</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -6596,7 +6596,7 @@ est déjà dans la liste.</translation>
     <message>
         <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
-        <translation>Chaque objet frontière doit être une ligne, arc, cercle, un arc elliptique, ellipse, polyligne ou une spline. Trouvés:</translation>
+        <translation>Chaque entité du contour doit être une ligne, un arc, un cercle, un arc elliptique, une ellipse, une polyligne ou une spline. Trouvé :</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelectionInit.js" line="+2"/>
@@ -6606,7 +6606,7 @@ est déjà dans la liste.</translation>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Créer une hachure ou un remplissage à partir de la limite sélectionnée</translation>
+        <translation>Créer une hachure ou un remplissage à partir du contour sélectionné</translation>
     </message>
 </context>
 <context>
@@ -7770,7 +7770,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/AppPreferences/InputPreferences/InputPreferences.js" line="+33"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -8196,7 +8196,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/AppPreferences/KeyboardPreferences/KeyboardPreferences.js" line="+24"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -9123,7 +9123,7 @@ est déjà dans la liste.</translation>
         <location line="+2"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -10114,7 +10114,7 @@ est déjà dans la liste.</translation>
         <location line="+0"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/PointDisplaySettings/PreferencesPage.ui" line="+21"/>
@@ -11465,7 +11465,7 @@ est déjà dans la liste.</translation>
     <message>
         <location line="+13"/>
         <source>Opening</source>
-        <translation>Charger</translation>
+        <translation>Ouverture</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -11480,7 +11480,7 @@ est déjà dans la liste.</translation>
     <message>
         <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
-        <translation>Enregistrer</translation>
+        <translation>Enregistrement</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13315,7 +13315,7 @@ est déjà dans la liste.</translation>
     <message>
         <location line="+170"/>
         <source>Ctrl+B</source>
-        <translation>CTRL+B</translation>
+        <translation>Ctrl+B</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -13486,7 +13486,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/AppPreferences/ThemePreferences/ThemePreferences.js" line="+35"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -14044,7 +14044,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/AppPreferences/UiPreferences/UiPreferences.js" line="+29"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -14071,7 +14071,7 @@ est déjà dans la liste.</translation>
         <location filename="../scripts/Edit/DrawingPreferences/UnitSettings/UnitSettings.js" line="+29"/>
         <source>General</source>
         <comment>PrefSectionTitle</comment>
-        <translation>Générale</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -14247,7 +14247,7 @@ est déjà dans la liste.</translation>
     <message>
         <location filename="../scripts/View/ViewToolBars/ViewToolBarsPostInit.js" line="+6"/>
         <source>&amp;Toolbars and Widgets</source>
-        <translation>&amp;Barre d&apos;Outils et widgets</translation>
+        <translation>&amp;Barres d&apos;outils et widgets</translation>
     </message>
     <message>
         <location line="+4"/>

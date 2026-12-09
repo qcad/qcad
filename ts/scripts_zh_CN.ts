@@ -303,8 +303,8 @@
         <location line="+1"/>
         <source>Please restart QCAD for
 the preference changes to take effect.</source>
-        <translation>请重新启动 QCAD 以便
-的设置更改生效。</translation>
+        <translation>请重新启动 QCAD，
+以使首选项更改生效。</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -372,7 +372,7 @@ the preference changes to take effect.</source>
     <message>
         <location line="+7"/>
         <source>Reset to &apos;Undefined&apos;</source>
-        <translation>重置为&quot;未定义&quot;。</translation>
+        <translation>重置为&quot;未定义&quot;</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1122,12 +1122,12 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/File/BitmapExport/BitmapExport.js" line="+78"/>
         <source>Error while generating bitmap file &quot;%1&quot;: %2</source>
-        <translation>生成位图文件&quot;%1 &quot;时出错：%2</translation>
+        <translation>生成位图文件&quot;%1&quot;时出错：%2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bitmap file has been exported to &quot;%1&quot;</source>
-        <translation>位图文件已被导出到&quot;%1&quot;。</translation>
+        <translation>位图文件已被导出到&quot;%1&quot;</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -1272,7 +1272,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/File/BitmapExport/BitmapExportWorker.js" line="+65"/>
         <source>Invalid image size (width x height must be less than %1)</source>
-        <translation>无效的图像大小（宽度x高度必须小于%1）。</translation>
+        <translation>无效的图像大小（宽度x高度必须小于%1）</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1334,7 +1334,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+11"/>
         <source>Block &quot;%1&quot; already exists&lt;br&gt;and will be overwritten.</source>
-        <translation>块&quot;%1 &quot;已经存在&lt;br&gt;并将被覆盖。</translation>
+        <translation>块&quot;%1&quot;已经存在&lt;br&gt;并将被覆盖。</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2362,7 +2362,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+3"/>
         <source>Unit &quot;%1&quot; selected. Nothing to be done</source>
-        <translation>单位&quot;%1 &quot;被选中。没有什么可做的</translation>
+        <translation>单位&quot;%1&quot;被选中。没有什么可做的</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -3169,7 +3169,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+1"/>
         <source>The drawing unit must be &quot;Inch&quot; to display dimension labels in formats &quot;Architectural&quot; or &quot;Engineering&quot;. Format changed to &quot;Decimal&quot;.</source>
-        <translation>图纸单位必须是 &quot;英寸 &quot;才能显示 &quot;建筑 &quot;或 &quot;工程 &quot;格式中的尺寸标签。格式改为 &quot;十进制&quot;。</translation>
+        <translation>图纸单位必须是&quot;英寸&quot;才能显示&quot;建筑&quot;或&quot;工程&quot;格式中的尺寸标签。格式改为&quot;十进制&quot;。</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/DimensionSettings/PreferencesPage.ui" line="+29"/>
@@ -3548,7 +3548,7 @@ is already in the list.</source>
     <message>
         <location line="+18"/>
         <source>Arc with Radius:</source>
-        <translation>带半径的弧线</translation>
+        <translation>带半径的弧线：</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -3653,7 +3653,7 @@ is already in the list.</source>
     <message>
         <location line="+15"/>
         <source>Not a correct &apos;New layer&apos; switch, ignored. Text line: %1</source>
-        <translation>不是一个正确的 &quot;新图层 &quot;开关，被忽略。文本行：%1</translation>
+        <translation>不是一个正确的&quot;新图层&quot;开关，被忽略。文本行：%1</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -4235,7 +4235,7 @@ is already in the list.</source>
     <message>
         <location line="+62"/>
         <source>Arc with Radius:</source>
-        <translation>带半径的弧线</translation>
+        <translation>带半径的弧线：</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -4462,7 +4462,7 @@ is already in the list.</source>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to enable the ECMAScript Shell.&lt;/p&gt;&lt;p&gt;Through the ECMAScript Shell you can &lt;span style=&quot; color:#ff0000;&quot;&gt;modify your drawings&lt;/span&gt; but also &lt;span style=&quot; color:#ff0000;&quot;&gt;delete files&lt;/span&gt; or &lt;span style=&quot; color:#ff0000;&quot;&gt;crash the application&lt;/span&gt; which can lead to &lt;span style=&quot; color:#ff0000;&quot;&gt;data loss&lt;/span&gt;.&lt;/p&gt;&lt;p&gt;For inexperienced programmers, it is recommended to limit the use of the ECMAScript shell to the &lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt; which is considered to be &quot;safe&quot; to use.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;你即将启用ECMAScript Shell。&lt;/p&gt;&lt;p&gt;通过ECMAScript Shell，你可以&lt;span style=&quot; color:#ff0000;&quot;&gt;修改你的绘图&lt;/span&gt;，但也可以&lt;span style=&quot; color：#ff0000;&quot;&gt;删除文件&lt;/span&gt;或&lt;span style=&quot; color:#ff0000;&quot;&gt;崩溃应用程序&lt;/span&gt;，这可能导致&lt;span style=&quot; color:#ff0000;&quot;&gt;数据损失&lt;/span&gt;。&lt;/p&gt;&lt;p&gt;对于没有经验的程序员，建议将ECMAScript shell的使用限制在&lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;，这被认为是 &quot;安全 &quot;使用的。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;你即将启用ECMAScript Shell。&lt;/p&gt;&lt;p&gt;通过ECMAScript Shell，你可以&lt;span style=&quot; color:#ff0000;&quot;&gt;修改你的绘图&lt;/span&gt;，但也可以&lt;span style=&quot; color:#ff0000;&quot;&gt;删除文件&lt;/span&gt;或&lt;span style=&quot; color:#ff0000;&quot;&gt;崩溃应用程序&lt;/span&gt;，这可能导致&lt;span style=&quot; color:#ff0000;&quot;&gt;数据损失&lt;/span&gt;。&lt;/p&gt;&lt;p&gt;对于没有经验的程序员，建议将ECMAScript shell的使用限制在&lt;a href=&quot;http://www.qcad.org/doc/qcad/latest/developer/group__ecma__simple.html&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;QCAD Simple API&lt;/span&gt;&lt;/a&gt;，这被认为是&quot;安全&quot;使用的。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4905,7 +4905,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/Examples/LayerExamples/ExLayerCustomProperty/ExLayerCustomProperty.js" line="+43"/>
         <source>Added custom property &quot;MyCustomProperty&quot; to layer &quot;0&quot;.</source>
-        <translation>为图层 &quot;0 &quot;添加了自定义属性 &quot;MyCustomProperty&quot;。</translation>
+        <translation>为图层&quot;0&quot;添加了自定义属性&quot;MyCustomProperty&quot;。</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5009,7 +5009,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Registered a file exporter for file type &quot;.example&quot;. Use File &gt; Save As to see the filter in action.</source>
-        <translation>为文件类型&quot;.example &quot;注册了一个文件导出器。使用 &quot;文件&quot;&gt;&quot;另存为 &quot;来查看过滤器的运行情况。</translation>
+        <translation>为文件类型&quot;.example&quot;注册了一个文件导出器。使用&quot;文件 &gt; 另存为&quot;来查看过滤器的运行情况。</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -5037,7 +5037,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Registered a file importer for file type &quot;.example&quot;. Use File &gt; Open to see the filter in action.</source>
-        <translation>为文件类型&quot;.example &quot;注册了一个文件导入器。使用 &quot;文件&quot;&gt;&quot;打开 &quot;来查看过滤器的运行情况。</translation>
+        <translation>为文件类型&quot;.example&quot;注册了一个文件导入器。使用&quot;文件 &gt; 打开&quot;来查看过滤器的运行情况。</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -5277,7 +5277,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>The file &quot;%1&quot; already exists. Do you wish to overwrite it?</source>
-        <translation>文件&quot;%1 &quot;已经存在。你是否希望覆盖它？</translation>
+        <translation>文件&quot;%1&quot;已经存在。你是否希望覆盖它？</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -5542,7 +5542,7 @@ is already in the list.</source>
     <message>
         <location line="+3"/>
         <source>FlexPainter Beta 0.42e © CVH 2020 </source>
-        <translation>FlexPainter Beta 0.42e © CVH 2020</translation>
+        <translation>FlexPainter Beta 0.42e © CVH 2020 </translation>
     </message>
     <message>
         <location line="+272"/>
@@ -5743,7 +5743,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/20_ThreeRight.ui" line="+14"/>
         <source>Three: Right</source>
-        <translation>三: 右边</translation>
+        <translation>三：右侧</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/21_ThreeLeft.ui" line="+14"/>
@@ -5753,7 +5753,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/22_ThreeAbove.ui" line="+14"/>
         <source>Three: Above</source>
-        <translation>三: 以上</translation>
+        <translation>三：上方</translation>
     </message>
 </context>
 <context>
@@ -5785,7 +5785,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/31_FourRight.ui" line="+14"/>
         <source>Four: Right</source>
-        <translation>四r: 右边</translation>
+        <translation>四：右侧</translation>
     </message>
 </context>
 <context>
@@ -7332,7 +7332,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>(De-)Activate a transaction listener for binding changes applied to 2D Centroid markers</source>
-        <translation>(为应用于二维中心点标记的绑定更改激活事务监听器。</translation>
+        <translation>（取消）激活应用于二维中心点标记的绑定更改的事务监听器</translation>
     </message>
 </context>
 <context>
@@ -8111,7 +8111,7 @@ is already in the list.</source>
     <message>
         <location line="+18"/>
         <source>Method:</source>
-        <translation>方法</translation>
+        <translation>方法：</translation>
     </message>
 </context>
 <context>
@@ -8325,7 +8325,7 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Layer 0 behaves like a regular layer (QCAD)</source>
-        <translation>图层 0 的行为就像一个普通的图层（QCAD）。</translation>
+        <translation>图层 0 的行为就像一个普通的图层（QCAD）</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8726,7 +8726,7 @@ is already in the list.</source>
     <message>
         <location line="+30"/>
         <source>Style:</source>
-        <translation>风格</translation>
+        <translation>风格：</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9044,7 +9044,7 @@ is already in the list.</source>
     <message>
         <location line="+3"/>
         <source>Draw tangent (point, circle)</source>
-        <translation>绘制切线（点、圆）。</translation>
+        <translation>绘制切线（点、圆）</translation>
     </message>
 </context>
 <context>
@@ -9072,7 +9072,7 @@ is already in the list.</source>
     <message>
         <location line="+3"/>
         <source>Draw tangent (circle, circle)</source>
-        <translation>绘制切线（圆，圆）。</translation>
+        <translation>绘制切线（圆、圆）</translation>
     </message>
 </context>
 <context>
@@ -9193,7 +9193,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>使用本地菜单栏</translation>
+        <translation>使用原生菜单栏</translation>
     </message>
 </context>
 <context>
@@ -9874,7 +9874,7 @@ is already in the list.</source>
     <message>
         <location line="+10"/>
         <source>Left:</source>
-        <translation>左侧:</translation>
+        <translation>左侧：</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -9884,7 +9884,7 @@ is already in the list.</source>
     <message>
         <location line="+23"/>
         <source>Right:</source>
-        <translation>右侧:</translation>
+        <translation>右侧：</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -10592,7 +10592,7 @@ is already in the list.</source>
     <message>
         <location line="+27"/>
         <source>Show Paper Borders</source>
-        <translation>显示纸质边框</translation>
+        <translation>显示纸张边框</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -11310,7 +11310,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>The file &quot;%1&quot; already exists. Do you wish to overwrite it?</source>
-        <translation>文件&quot;%1 &quot;已经存在。你是否希望覆盖它？</translation>
+        <translation>文件&quot;%1&quot;已经存在。你是否希望覆盖它？</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -11488,7 +11488,7 @@ is already in the list.</source>
     <message>
         <location line="+27"/>
         <source>Store &quot;last saved by&quot; file information as:</source>
-        <translation>将 &quot;最后保存者 &quot;的文件信息存储为：</translation>
+        <translation>将&quot;最后保存者&quot;的文件信息存储为：</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -12310,7 +12310,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Help/ShowReadme/ShowReadme.js" line="+46"/>
         <source>File &quot;%1&quot; doesn&apos;t exist.</source>
-        <translation>文件&quot;%1 &quot;不存在。</translation>
+        <translation>文件&quot;%1&quot;不存在。</translation>
     </message>
     <message>
         <location filename="../scripts/Help/ShowReadme/ShowReadmeInit.js" line="+2"/>
@@ -13604,7 +13604,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/23_ThreeBelow.ui" line="+14"/>
         <source>Three: Below</source>
-        <translation>三是：下面</translation>
+        <translation>三：下方</translation>
     </message>
 </context>
 <context>

@@ -13306,12 +13306,12 @@ már szerepel a listában.</translation>
     <message>
         <location line="+170"/>
         <source>Ctrl+B</source>
-        <translation>Ctrl-B</translation>
+        <translation>Ctrl+B</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Ctrl+I</source>
-        <translation>Ctrl-I</translation>
+        <translation>Ctrl+I</translation>
     </message>
     <message>
         <location line="+67"/>

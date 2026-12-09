@@ -179,7 +179,7 @@
     <message>
         <location line="+1"/>
         <source>Dark Magenta</source>
-        <translation>Tamno Magenta</translation>
+        <translation>Tamno magenta</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -390,7 +390,7 @@
     <message>
         <location line="+1"/>
         <source>Row Spacing</source>
-        <translation>Razmak redova</translation>
+        <translation>Razmak redaka</translation>
     </message>
     <message>
         <location line="+3"/>

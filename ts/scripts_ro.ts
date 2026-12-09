@@ -10308,7 +10308,7 @@ este deja în listă.</translation>
     <message>
         <location line="+1"/>
         <source>Pick the second break point</source>
-        <translation>Alege al doilea punct de întrerupere</translation>
+        <translation>Alegeți al doilea punct de întrerupere</translation>
     </message>
     <message>
         <location line="+170"/>
@@ -13143,7 +13143,7 @@ este deja în listă.</translation>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Subliniați</translation>
+        <translation>S&amp;ubliniere</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13305,7 +13305,7 @@ este deja în listă.</translation>
     <message>
         <location line="+20"/>
         <source>Rich Text</source>
-        <translation>Text bogat</translation>
+        <translation>Text formatat</translation>
     </message>
     <message>
         <location line="+36"/>

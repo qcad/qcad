@@ -350,7 +350,7 @@ QCADを再起動してください。</translation>
     <message>
         <location line="+6"/>
         <source>Position Y:</source>
-        <translation>ポジションY</translation>
+        <translation>ポジションY:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -362,12 +362,12 @@ QCADを再起動してください。</translation>
     <message>
         <location line="-42"/>
         <source>Position X:</source>
-        <translation>ポジションX</translation>
+        <translation>ポジションX:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Point mass:</source>
-        <translation>点質量</translation>
+        <translation>点質量:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1405,17 +1405,17 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Misc/MiscBlock/BlockListAttributes/BlockListAttributes.js" line="+47"/>
         <source>Block:</source>
-        <translation>ブロック</translation>
+        <translation>ブロック:</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Block reference ID:</source>
-        <translation>ブロックリファレンスID</translation>
+        <translation>ブロックリファレンスID:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Block attribute:</source>
-        <translation>ブロック属性</translation>
+        <translation>ブロック属性:</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1567,7 +1567,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Widgets/CadToolBar/PreferencesPage.ui" line="+20"/>
         <source>Icon size:</source>
-        <translation>アイコンのサイズ</translation>
+        <translation>アイコンのサイズ:</translation>
     </message>
     <message>
         <location line="+71"/>
@@ -1622,7 +1622,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Widgets/CadToolMatrix/PreferencesPage.ui" line="+17"/>
         <source>Icon size:</source>
-        <translation>アイコンのサイズ</translation>
+        <translation>アイコンのサイズ:</translation>
     </message>
     <message>
         <location line="+96"/>
@@ -2310,7 +2310,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Widgets/CommandLine/PreferencesPage.ui" line="+17"/>
         <source>History size:</source>
-        <translation>ヒストリーサイズ</translation>
+        <translation>ヒストリーサイズ:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -2436,7 +2436,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Widgets/CoordinateDisplay/PreferencesPage.ui" line="+17"/>
         <source>Forced update every N mouse moves:</source>
-        <translation>マウスがN回動くごとに強制的に更新される</translation>
+        <translation>マウスがN回動くごとに強制的に更新される:</translation>
     </message>
 </context>
 <context>
@@ -2485,17 +2485,17 @@ Do you wish to recover it?</source>
     <message>
         <location line="+24"/>
         <source>Number Format:</source>
-        <translation>番号形式</translation>
+        <translation>番号形式:</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Prefix:</source>
-        <translation>接頭辞</translation>
+        <translation>接頭辞:</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Suffix:</source>
-        <translation>サフィックス</translation>
+        <translation>サフィックス:</translation>
     </message>
 </context>
 <context>
@@ -3224,7 +3224,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+108"/>
         <source>Dimension line increment:</source>
-        <translation>寸法線増分</translation>
+        <translation>寸法線増分:</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3254,12 +3254,12 @@ Do you wish to recover it?</source>
     <message>
         <location line="+6"/>
         <source>Label font:</source>
-        <translation>ラベルのフォント</translation>
+        <translation>ラベルのフォント:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Label color:</source>
-        <translation>ラベルの色</translation>
+        <translation>ラベルの色:</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -4887,12 +4887,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/Examples/IOExamples/ExDumpPolyline/ExDumpPolyline.js" line="+48"/>
         <source>Clockwise polyline:</source>
-        <translation>時計回りのポリライン</translation>
+        <translation>時計回りのポリライン:</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Counterclockwise polyline:</source>
-        <translation>反時計回りのポリライン</translation>
+        <translation>反時計回りのポリライン:</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -5060,7 +5060,7 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>Size:</source>
-        <translation>サイズ</translation>
+        <translation>サイズ:</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -5652,7 +5652,7 @@ is already in the list.</source>
     <message>
         <location line="+10"/>
         <source>Centered</source>
-        <translation>センタリング</translation>
+        <translation>中央揃え</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5748,7 +5748,7 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Cube size:</source>
-        <translation>キューブサイズ</translation>
+        <translation>キューブサイズ:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -5888,7 +5888,7 @@ is already in the list.</source>
     <message>
         <location line="-64"/>
         <source>Cursor range for picking entities:</source>
-        <translation>エンティティを拾うためにカーソルで範囲指定</translation>
+        <translation>エンティティを選択する際のカーソル範囲:</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/PreferencesPage.ui" line="+34"/>
@@ -6043,27 +6043,27 @@ is already in the list.</source>
     <message>
         <location line="+426"/>
         <source>Maximum selected entities with reference points:</source>
-        <translation>参照点を持つエンティティの最大選択</translation>
+        <translation>参照点を持つ選択エンティティの最大数:</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>Maximum selected entities with displayed reference points:</source>
-        <translation>表示されている参照点での最大選択実体</translation>
+        <translation>参照点を表示する選択エンティティの最大数:</translation>
     </message>
     <message>
         <location line="-507"/>
         <source>Number of threads:</source>
-        <translation>スレッドの数</translation>
+        <translation>スレッドの数:</translation>
     </message>
     <message>
         <location line="+577"/>
         <source>Reference point size (px):</source>
-        <translation>基準点の大きさ(px)</translation>
+        <translation>基準点の大きさ(px):</translation>
     </message>
     <message>
         <location line="+77"/>
         <source>Text height threshold (px):</source>
-        <translation>テキストの高さの閾値(px)</translation>
+        <translation>テキストの高さの閾値(px):</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/BehaviorPreferences/PreferencesPage.ui" line="+109"/>
@@ -6104,12 +6104,12 @@ is already in the list.</source>
     <message>
         <location line="+339"/>
         <source>Display entities with more than N dashes as continuous:</source>
-        <translation>エンティティをこの数以上の連続点として表示する</translation>
+        <translation>ダッシュが N 個を超えるエンティティを実線として表示:</translation>
     </message>
     <message>
         <location line="-85"/>
         <source>Minimum angle step for rendering arcs (degrees):</source>
-        <translation>弧を描く時に分割する最小角度（度）</translation>
+        <translation>弧を描く時に分割する最小角度（度）:</translation>
     </message>
     <message>
         <location line="-506"/>
@@ -6278,7 +6278,7 @@ is already in the list.</source>
     <message>
         <location line="+36"/>
         <source>Primary reference points:</source>
-        <translation>一次基準点</translation>
+        <translation>一次基準点:</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -6313,7 +6313,7 @@ is already in the list.</source>
     <message>
         <location line="+50"/>
         <source>Tertiary reference points:</source>
-        <translation>三次基準点</translation>
+        <translation>三次基準点:</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -6358,7 +6358,7 @@ is already in the list.</source>
     <message>
         <location line="+78"/>
         <source>Zoom Tools</source>
-        <translation>拡大ツール</translation>
+        <translation>ズームツール</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -6381,17 +6381,17 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/FontPreferences/PreferencesPage.ui" line="+41"/>
         <source>Ruler font:</source>
-        <translation>定規のフォント</translation>
+        <translation>定規のフォント:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Snap label font:</source>
-        <translation>スナップラベルのフォント</translation>
+        <translation>スナップラベルのフォント:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Info label font:</source>
-        <translation>情報ラベルのフォント</translation>
+        <translation>情報ラベルのフォント:</translation>
     </message>
 </context>
 <context>
@@ -6404,7 +6404,7 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Enable pan gesture</source>
-        <translation>パンゼスチャを有効にする</translation>
+        <translation>パンジェスチャを有効にする</translation>
     </message>
     <message>
         <location line="-193"/>
@@ -6424,7 +6424,7 @@ is already in the list.</source>
     <message>
         <location line="+7"/>
         <source>Panning threshold (px):</source>
-        <translation>パンニングスレッショルド(px)</translation>
+        <translation>パンニングスレッショルド(px):</translation>
     </message>
     <message>
         <location line="+327"/>
@@ -6434,7 +6434,7 @@ is already in the list.</source>
     <message>
         <location line="-320"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>マウス中ボタンによる拡大率</translation>
+        <translation>マウス中ボタンのズーム倍率:</translation>
     </message>
     <message>
         <location line="+199"/>
@@ -6548,7 +6548,7 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Solid Fill</source>
-        <translation>全面色</translation>
+        <translation>ソリッド塗りつぶし</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -6764,7 +6764,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/File/ImportFile/ImportFile.ui" line="+17"/>
         <source>As Block:</source>
-        <translation>ブロックとして</translation>
+        <translation>ブロックとして:</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -6779,7 +6779,7 @@ is already in the list.</source>
     <message>
         <location line="+110"/>
         <source>Scale:</source>
-        <translation>スケール</translation>
+        <translation>スケール:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7112,27 +7112,27 @@ is already in the list.</source>
     <message>
         <location line="+9"/>
         <source>Enclosed area:</source>
-        <translation>囲われたエリア</translation>
+        <translation>囲われたエリア:</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Approximated enclosed area:</source>
-        <translation>おおよその囲い込み面積</translation>
+        <translation>おおよその囲い込み面積:</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Hatched area:</source>
-        <translation>ハッチングを施した部分</translation>
+        <translation>ハッチングを施した部分:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total hatched area:</source>
-        <translation>ハッチングされた部分の合計</translation>
+        <translation>ハッチングされた部分の合計:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Differential hatched area:</source>
-        <translation>差分ハッチング領域</translation>
+        <translation>差分ハッチング領域:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -7168,12 +7168,12 @@ is already in the list.</source>
     <message>
         <location line="+4"/>
         <source>Approximated centroid:</source>
-        <translation>セントロイドの近似値</translation>
+        <translation>セントロイドの近似値:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Centroid:</source>
-        <translation>セントロイド</translation>
+        <translation>セントロイド:</translation>
     </message>
     <message>
         <location line="+207"/>
@@ -7228,7 +7228,7 @@ is already in the list.</source>
     <message>
         <location line="+42"/>
         <source>Distance:</source>
-        <translation>距離</translation>
+        <translation>距離:</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -7238,7 +7238,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Azimuth:</source>
-        <translation>アジマス（方位角）</translation>
+        <translation>アジマス（方位角）:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -7540,12 +7540,12 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Combined uniform point mass (%1):</source>
-        <translation>均一な点状質量の組み合わせ（%1）</translation>
+        <translation>均一な点状質量の組み合わせ（%1）:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Combined point mass (%1):</source>
-        <translation>結合点質量(%1)</translation>
+        <translation>結合点質量(%1):</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7560,17 +7560,17 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>area (Informational):</source>
-        <translation>領域（Informational）</translation>
+        <translation>領域（Informational）:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>wire length (Informational):</source>
-        <translation>ワイヤー長（Informational）</translation>
+        <translation>ワイヤー長（Informational）:</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Combined centroid:</source>
-        <translation>複合セントロイド</translation>
+        <translation>複合セントロイド:</translation>
     </message>
     <message>
         <location filename="../scripts/Misc/MiscInformation/InfoCentroids/InfoSumCentroidsWeighted/InfoSumCentroidsWeightedInit.js" line="+19"/>
@@ -7603,13 +7603,13 @@ is already in the list.</source>
     <message>
         <location line="+12"/>
         <source>Length:</source>
-        <translation>長さ</translation>
+        <translation>長さ:</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+7"/>
         <source>Approximated length:</source>
-        <translation>長さの目安</translation>
+        <translation>長さの目安:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7644,7 +7644,7 @@ is already in the list.</source>
     <message>
         <location line="+39"/>
         <source>Total length:</source>
-        <translation>全長</translation>
+        <translation>全長:</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7655,12 +7655,12 @@ is already in the list.</source>
     <message>
         <location line="+4"/>
         <source>Approximated centroid:</source>
-        <translation>セントロイドの近似値</translation>
+        <translation>セントロイドの近似値:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Centroid:</source>
-        <translation>セントロイド</translation>
+        <translation>セントロイド:</translation>
     </message>
     <message>
         <location line="+125"/>
@@ -7721,17 +7721,17 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Cartesian coordinate separator:</source>
-        <translation>直交座標セパレータ</translation>
+        <translation>直交座標セパレータ:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Polar coordinate separator:</source>
-        <translation>極座標セパレータ</translation>
+        <translation>極座標セパレータ:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Relative coordinate prefix:</source>
-        <translation>相対座標の接頭辞</translation>
+        <translation>相対座標の接頭辞:</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7741,22 +7741,22 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Absolute Cartesian coordinate:</source>
-        <translation>絶対直交座標</translation>
+        <translation>絶対直交座標:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Absolute polar coordinate:</source>
-        <translation>絶対極座標</translation>
+        <translation>絶対極座標:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Relative Cartesian coordinate:</source>
-        <translation>相対的な直交座標</translation>
+        <translation>相対的な直交座標:</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Relative polar coordinate:</source>
-        <translation>相対極座標</translation>
+        <translation>相対極座標:</translation>
     </message>
 </context>
 <context>
@@ -7994,27 +7994,27 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Block/InsertScriptItem/InsertScriptItem.js" line="+85"/>
         <source>Cannot read file:</source>
-        <translation>ファイルを読み込むことができません</translation>
+        <translation>ファイルを読み込むことができません:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>No constructor found in file:</source>
-        <translation>ファイル内にコンストラクタが見つかりません</translation>
+        <translation>ファイル内にコンストラクタが見つかりません:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>No &apos;init&apos; function found in file:</source>
-        <translation>ファイル内に &apos;init&apos; 関数が見つかりません</translation>
+        <translation>ファイル内に &apos;init&apos; 関数が見つかりません:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>No &apos;generate&apos; function found in file:</source>
-        <translation>ファイルに &apos;generate&apos; 関数が見つかりませんでした</translation>
+        <translation>ファイルに &apos;generate&apos; 関数が見つかりませんでした:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>No &apos;generatePreview&apos; function found in file:</source>
-        <translation>ファイルに &apos;generatePreview&apos; 関数が見つかりませんでした</translation>
+        <translation>ファイルに &apos;generatePreview&apos; 関数が見つかりませんでした:</translation>
     </message>
 </context>
 <context>
@@ -8167,7 +8167,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/KeyboardPreferences/PreferencesPage.ui" line="+17"/>
         <source>Shortcut timeout:</source>
-        <translation>ショートカットのタイムアウト</translation>
+        <translation>ショートカットのタイムアウト:</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -8224,7 +8224,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/LanguagePreferences/PreferencesPage.ui" line="+20"/>
         <source>Language of user interface:</source>
-        <translation>ユーザーインターフェースの言語</translation>
+        <translation>ユーザーインターフェースの言語:</translation>
     </message>
 </context>
 <context>
@@ -8711,7 +8711,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/MiscDraw/LineBoxJoint/LineBoxJoint.ui" line="+17"/>
         <source>Depth:</source>
-        <translation>奥行き</translation>
+        <translation>奥行き:</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -8721,12 +8721,12 @@ is already in the list.</source>
     <message>
         <location line="+30"/>
         <source>Finger/Slot Ratio:</source>
-        <translation>フィンガー／スロット比</translation>
+        <translation>フィンガー／スロット比:</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Style:</source>
-        <translation>スタイル</translation>
+        <translation>スタイル:</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -8769,12 +8769,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/MiscDraw/LineDove/LineDove.ui" line="+17"/>
         <source>Number of Dovetails:</source>
-        <translation>ダブテイルの数</translation>
+        <translation>ダブテールの数:</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Dovetail Height:</source>
-        <translation>ダブテールハイト</translation>
+        <translation>ダブテールハイト:</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -8784,7 +8784,7 @@ is already in the list.</source>
     <message>
         <location line="+30"/>
         <source>Dovetail/Pin Ratio:</source>
-        <translation>ダブテール/ピン比</translation>
+        <translation>ダブテール/ピン比:</translation>
     </message>
 </context>
 <context>
@@ -8950,7 +8950,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/MiscDraw/LineRadicalAxis/LineRadicalAxis.ui" line="+17"/>
         <source>Length:</source>
-        <translation>長さ</translation>
+        <translation>長さ:</translation>
     </message>
 </context>
 <context>
@@ -9129,7 +9129,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/LinetypeSettings/PreferencesPage.ui" line="+19"/>
         <source>Global linetype scale:</source>
-        <translation>グローバルな線種スケール</translation>
+        <translation>グローバルな線種スケール:</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -9573,7 +9573,7 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Position X:</source>
-        <translation>ポジションX</translation>
+        <translation>ポジションX:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9584,7 +9584,7 @@ is already in the list.</source>
     <message>
         <location line="-7"/>
         <source>Position Y:</source>
-        <translation>ポジションY</translation>
+        <translation>ポジションY:</translation>
     </message>
 </context>
 <context>
@@ -9929,7 +9929,7 @@ is already in the list.</source>
     <message>
         <location line="+16"/>
         <source>Point size (mm):</source>
-        <translation>ポイントサイズ（mm）</translation>
+        <translation>ポイントサイズ（mm）:</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -9942,7 +9942,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>&amp;P スクロール</translation>
+        <translation>&amp;P パンズーム</translation>
     </message>
 </context>
 <context>
@@ -10112,7 +10112,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/PointDisplaySettings/PreferencesPage.ui" line="+21"/>
         <source>Mode:</source>
-        <translation>モード</translation>
+        <translation>モード:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -10346,7 +10346,7 @@ is already in the list.</source>
     <message>
         <location line="-13"/>
         <source>Peak Ratio:</source>
-        <translation>ピーク比</translation>
+        <translation>ピーク比:</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -10406,7 +10406,7 @@ is already in the list.</source>
     <message>
         <location line="+75"/>
         <source>Restore to Default Values</source>
-        <translation>初期値に置き換える</translation>
+        <translation>初期値に戻す</translation>
     </message>
 </context>
 <context>
@@ -10811,7 +10811,7 @@ is already in the list.</source>
     <message>
         <location line="-169"/>
         <source>Decimals / precision for displayed property values:</source>
-        <translation>表示されるプロパティ値の小数点以下の桁数／精度</translation>
+        <translation>表示されるプロパティ値の小数点以下の桁数／精度:</translation>
     </message>
     <message>
         <location line="+116"/>
@@ -11460,7 +11460,7 @@ is already in the list.</source>
     <message>
         <location line="+27"/>
         <source>Store &quot;last saved by&quot; file information as:</source>
-        <translation>last saved by &quot;のファイル情報を保存する</translation>
+        <translation>「最終保存者」ファイル情報として保存する名前:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11493,7 +11493,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/File/SaveAs/SaveAsInit.js" line="+2"/>
         <source>Save &amp;As...</source>
-        <translation>&amp;A 形式を指定して保存...</translation>
+        <translation>&amp;A 名前を付けて保存...</translation>
     </message>
 </context>
 <context>
@@ -11557,7 +11557,7 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Factor x:</source>
-        <translation>ファクターx</translation>
+        <translation>ファクターx:</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11568,7 +11568,7 @@ is already in the list.</source>
     <message>
         <location line="-10"/>
         <source>Factor y:</source>
-        <translation>因子y</translation>
+        <translation>ファクターy:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -11621,12 +11621,12 @@ is already in the list.</source>
     <message>
         <location line="+59"/>
         <source>Factor x:</source>
-        <translation>ファクターx</translation>
+        <translation>ファクターx:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Factor y:</source>
-        <translation>因子y</translation>
+        <translation>ファクターy:</translation>
     </message>
     <message>
         <location line="-26"/>
@@ -11728,12 +11728,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Misc/MiscSelect/SelectByHandle/SelectByHandle.js" line="+58"/>
         <source>Object selected:</source>
-        <translation>選択されたオブジェクト</translation>
+        <translation>選択されたオブジェクト:</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Object is not a drawing entity:</source>
-        <translation>オブジェクトは描画対象ではありません</translation>
+        <translation>オブジェクトは描画対象ではありません:</translation>
     </message>
     <message>
         <location filename="../scripts/Misc/MiscSelect/SelectByHandle/SelectByHandleInit.js" line="+2"/>
@@ -12063,7 +12063,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Draw/Shape/Shape2.ui" line="+17"/>
         <source>Radius:</source>
-        <translation>半径</translation>
+        <translation>半径:</translation>
     </message>
 </context>
 <context>
@@ -12472,7 +12472,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Snap/SnapDistance/SnapDistance.ui" line="+17"/>
         <source>Snap Distance:</source>
-        <translation>スナップディスタンス</translation>
+        <translation>スナップディスタンス:</translation>
     </message>
 </context>
 <context>
@@ -12500,7 +12500,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Snap/SnapDistanceManual/SnapDistanceManual.ui" line="+17"/>
         <source>Snap Distance:</source>
-        <translation>スナップディスタンス</translation>
+        <translation>スナップディスタンス:</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -12730,7 +12730,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>ステータスバーのフォント</translation>
+        <translation>ステータスバーのフォント:</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -12931,7 +12931,7 @@ is already in the list.</source>
         <location filename="../scripts/Draw/Text/Text.ui" line="+17"/>
         <location filename="../scripts/Misc/MiscDraw/TextAlong/TextAlong.ui" line="+17"/>
         <source>Text:</source>
-        <translation>テキスト</translation>
+        <translation>テキスト:</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -12957,7 +12957,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
         <source>Font size in text dialog preview:</source>
-        <translation>テキストダイアログのプレビューの文字サイズ</translation>
+        <translation>テキストダイアログのプレビューの文字サイズ:</translation>
     </message>
     <message>
         <location line="+99"/>
@@ -13123,7 +13123,7 @@ is already in the list.</source>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>アンダーライン</translation>
+        <translation>&amp;U 下線</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13452,7 +13452,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
-        <translation>ユーザーインターフェースのテーマ</translation>
+        <translation>ユーザーインターフェースのテーマ:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -13676,7 +13676,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ToolBarPreferences/PreferencesPage.ui" line="+19"/>
         <source>Icon size:</source>
-        <translation>アイコンのサイズ</translation>
+        <translation>アイコンのサイズ:</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -14203,7 +14203,7 @@ is already in the list.</source>
     <message>
         <location line="+10"/>
         <source>Measurement system (for line types and hatch patterns):</source>
-        <translation>測定システム（ラインタイプ、ハッチパターン用）</translation>
+        <translation>測定システム（ラインタイプ、ハッチパターン用）:</translation>
     </message>
 </context>
 <context>
@@ -14339,7 +14339,7 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
-        <translation>デフォルトを置き換え</translation>
+        <translation>デフォルトに戻す</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -14379,7 +14379,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Alt phi</source>
-        <translation>アルト ファイ</translation>
+        <translation>別字形のファイ</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -14565,7 +14565,7 @@ is already in the list.</source>
     <message>
         <location line="+5"/>
         <source>Centered</source>
-        <translation>センタリング</translation>
+        <translation>中央</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -14731,17 +14731,17 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/View/Zoom/Zoom.js" line="+51"/>
         <source>Zoom</source>
-        <translation>拡大</translation>
+        <translation>ズーム</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Zoom Tools</source>
-        <translation>拡大ツール </translation>
+        <translation>ズームツール</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&amp;Zoom</source>
-        <translation>拡大 (&amp;Z)</translation>
+        <translation>ズーム (&amp;Z)</translation>
     </message>
 </context>
 <context>

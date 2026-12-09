@@ -416,7 +416,7 @@
     <message>
         <location line="+1"/>
         <source>Draw Order</source>
-        <translation>描画顺序</translation>
+        <translation>绘制顺序</translation>
     </message>
     <message>
         <location line="+2"/>

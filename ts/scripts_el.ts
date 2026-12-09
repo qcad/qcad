@@ -3336,7 +3336,7 @@ is already in the list.</source>
     <message>
         <location line="+2"/>
         <source>Folder not added</source>
-        <translation>Φάκελος που δεν προστέθηκε</translation>
+        <translation>Ο φάκελος δεν προστέθηκε</translation>
     </message>
 </context>
 <context>
@@ -4901,7 +4901,7 @@ is already in the list.</source>
     <message>
         <location line="+15"/>
         <source>&amp;Output Polyline Vertices</source>
-        <translation>Έξοδος κορυφές πολυγραμμής</translation>
+        <translation>&amp;Έξοδος κορυφών πολυγραμμής</translation>
     </message>
 </context>
 <context>
@@ -6303,7 +6303,7 @@ is already in the list.</source>
     <message>
         <location line="+36"/>
         <source>Selection box border:</source>
-        <translation>Όριο πλαισίου επιλογής:</translation>
+        <translation>Περίγραμμα πλαισίου επιλογής:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13123,17 +13123,17 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Έντονο</translation>
+        <translation>Έ&amp;ντονο</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Πλάγια</translation>
+        <translation>&amp;Πλάγιο</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Υπογράμμιση</translation>
+        <translation>&amp;Υπογράμμιση</translation>
     </message>
     <message>
         <location line="+9"/>

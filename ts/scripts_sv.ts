@@ -5801,7 +5801,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+6"/>
         <source>Right-click to deselect entities</source>
-        <translation>Högercklicka för att avmarkera objekt</translation>
+        <translation>Högerklicka för att avmarkera objekt</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5841,7 +5841,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+16"/>
         <source>Right double-click to reset</source>
-        <translation>Höger dubbelklicka för att återställa</translation>
+        <translation>Högerdubbelklicka för att återställa</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5861,27 +5861,27 @@ finns redan i listan.</translation>
     <message>
         <location line="+10"/>
         <source>Cursor Range</source>
-        <translation>Cursorområde</translation>
+        <translation>Markörområde</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>Cursor range for picking entities:</source>
-        <translation>Cursorområde för att välja enheter:</translation>
+        <translation>Markörområde för att välja enheter:</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Cursor range for snap:</source>
-        <translation>Cursorområde för snäpp:</translation>
+        <translation>Markörområde för snäpp:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) images within range</source>
-        <translation>Markera (och höja) bilder inom räckvidd</translation>
+        <translation>Framhäv (och lägg överst) bilder inom räckvidd</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) hatches and solid fills within range</source>
-        <translation>Markera (och höja) mönsterfyllningar och heldragna fyllningar inom räckvidd</translation>
+        <translation>Framhäv (och lägg överst) skrafferingar och fasta fyllningar inom räckvidd</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -5891,7 +5891,7 @@ finns redan i listan.</translation>
     <message>
         <location line="-109"/>
         <source>Highlight entity within range</source>
-        <translation>Markera enhet inom räckvidden</translation>
+        <translation>Framhäv enhet inom räckvidd</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/PreferencesPage.ui" line="+32"/>
@@ -6301,7 +6301,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+36"/>
         <source>Selection box border:</source>
-        <translation>Gränsen för valboxen:</translation>
+        <translation>Kant på urvalsrutan:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -6376,7 +6376,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+12"/>
         <source>Zoom box border:</source>
-        <translation>Gräns för zoomrutan:</translation>
+        <translation>Kant på zoomrutan:</translation>
     </message>
 </context>
 <context>
@@ -9196,7 +9196,7 @@ finns redan i listan.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Använd den ursprungliga menyraden</translation>
+        <translation>Använd operativsystemets egen menyrad</translation>
     </message>
 </context>
 <context>
@@ -11297,7 +11297,7 @@ finns redan i listan.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to run the following script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;This script could potentially modify your drawings, modify or delete your files or access your network connection.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;It is strongly recommended to only run scripts from trusted sources.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Du är på väg att köra följande skript:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Det här skriptet kan potentiellt ändra dina ritningar, ändra eller ta bort dina filer eller komma åt din nätverksanslutning.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Det rekommenderas starkt att endast köra skript från betrodda källor.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Du är på väg att köra följande skript:&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Det här skriptet kan potentiellt ändra dina ritningar, ändra eller ta bort dina filer eller komma åt din nätverksanslutning.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;Det rekommenderas starkt att endast köra skript från betrodda källor.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -13121,17 +13121,17 @@ finns redan i listan.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Fet</translation>
+        <translation>F&amp;et</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursivt</translation>
+        <translation>&amp;Kursiv</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Understrykning</translation>
+        <translation>Un&amp;derstrykning</translation>
     </message>
     <message>
         <location line="+9"/>

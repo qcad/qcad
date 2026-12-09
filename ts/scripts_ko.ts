@@ -13113,17 +13113,17 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>굵게</translation>
+        <translation>굵게(&amp;B)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>이탤릭체</translation>
+        <translation>이탤릭체(&amp;I)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>밑줄</translation>
+        <translation>밑줄(&amp;U)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -14444,7 +14444,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Alt phi</source>
-        <translation>알트 파이</translation>
+        <translation>대체 φ</translation>
     </message>
     <message>
         <location line="+1"/>

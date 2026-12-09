@@ -961,7 +961,7 @@ Você deseja recuperá-lo?</translation>
     <message>
         <location line="-53"/>
         <source>Autosaving to:</source>
-        <translation>A salvar automaticamente:</translation>
+        <translation>Salvando automaticamente em:</translation>
     </message>
     <message>
         <location filename="../scripts/File/AutoSave/PreferencesPage.ui" line="+17"/>
@@ -1656,7 +1656,7 @@ Você deseja recuperá-lo?</translation>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdates.js" line="+68"/>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdatesDialog.ui" line="+14"/>
         <source>Checking for Updates...</source>
-        <translation>A verificar se há actualizações...</translation>
+        <translation>Verificando se há atualizações...</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2944,7 +2944,7 @@ Você deseja recuperá-lo?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimRegen/DimRegen.js" line="+64"/>
         <source>No dimension entities with custom label positions selected.</source>
-        <translation>Sem entidades de cota com posições de etiqueta personalizadas seleccionadas.</translation>
+        <translation>Sem entidades de cota com posições de etiqueta personalizadas selecionadas.</translation>
     </message>
     <message numerus="yes">
         <location line="+3"/>
@@ -3121,7 +3121,7 @@ Você deseja recuperá-lo?</translation>
     <message>
         <location line="+9"/>
         <source>The scale for new dimensions is not 1:1. Dimension labels will show values that differ from the measured value in the drawing. You can correct the scale factor in the options toolbar at the top.</source>
-        <translation>A escala para novas cotas não é de 1:1. As etiquetas das cotas mostrarão valores que diferem do valor medido no desenho. É possível corrigir o factor da escala na barra de ferramentas de opções no topo.</translation>
+        <translation>A escala para novas cotas não é de 1:1. As etiquetas das cotas mostrarão valores que diferem do valor medido no desenho. É possível corrigir o fator da escala na barra de ferramentas de opções no topo.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4137,7 +4137,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+9"/>
         <source>Updated layer: %1</source>
-        <translation>Camada actualizada: %1</translation>
+        <translation>Camada atualizada: %1</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4372,7 +4372,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+4"/>
         <source>Entity is not an arc.</source>
-        <translation>O objecto não é um arco.</translation>
+        <translation>A entidade não é um arco.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6419,7 +6419,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="-134"/>
         <source>Touch panning speed:</source>
-        <translation>Velocidade de deslocação por toque:</translation>
+        <translation>Velocidade de deslocamento por toque:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6439,12 +6439,12 @@ já se encontra na lista.</translation>
     <message>
         <location line="-341"/>
         <source>Limit scrolling to vertical and horizontal</source>
-        <translation>Limitar a deslocação vertical e horizontal</translation>
+        <translation>Limitar a rolagem à vertical e à horizontal</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Panning threshold (px):</source>
-        <translation>Limiar de deslocamento:</translation>
+        <translation>Limiar de deslocamento (px):</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -7096,7 +7096,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+1"/>
         <source>Please, make a selection first. Command terminated.</source>
-        <translation>Por favor, faça uma selecção primeiro. Comando terminado.</translation>
+        <translation>Por favor, faça uma seleção primeiro. Comando terminado.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -7136,7 +7136,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+43"/>
         <source>Centroid markers circle in selection. No results.</source>
-        <translation>Os marcadores centróides circulam na selecção. Sem resultados.</translation>
+        <translation>Círculo de marcador de centroide na seleção. Sem resultados.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -7210,12 +7210,12 @@ já se encontra na lista.</translation>
     <message>
         <location line="+7"/>
         <source>Create an area 2D Centroid for a selected entity</source>
-        <translation>Criar uma área 2D Centroid para uma entidade seleccionada</translation>
+        <translation>Criar um centroide de área 2D para uma entidade selecionada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creates a new uniform areal density 2D Centroid marker and value labels for a selected entity</source>
-        <translation>Cria um novo marcador de densidade areolar 2D uniforme e etiquetas de valor para uma entidade seleccionada</translation>
+        <translation>Cria um novo marcador de centroide 2D de densidade de área uniforme e etiquetas de valor para uma entidade selecionada</translation>
     </message>
 </context>
 <context>
@@ -7471,7 +7471,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+1"/>
         <source>Please, make a selection first. Command terminated.</source>
-        <translation>Por favor, faça uma selecção primeiro. Comando terminado.</translation>
+        <translation>Por favor, faça uma seleção primeiro. Comando terminado.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7515,7 +7515,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+6"/>
         <source>No 2D Centroid markers found in the selection.</source>
-        <translation>Não foram encontrados marcadores Centroid 2D na selecção.</translation>
+        <translation>Não foram encontrados marcadores Centroid 2D na seleção.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7603,7 +7603,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+1"/>
         <source>Please, make a selection first. Command terminated.</source>
-        <translation>Por favor, faça uma selecção primeiro. Comando terminado.</translation>
+        <translation>Por favor, faça uma seleção primeiro. Comando terminado.</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -7690,7 +7690,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+1"/>
         <source>Creates a new uniform linear density 2D Centroid marker and value labels for a selection of entities</source>
-        <translation>Cria um novo marcador de densidade linear uniforme 2D centróide e etiquetas de valor para uma selecção de entidades</translation>
+        <translation>Cria um novo marcador de centroide 2D de densidade linear uniforme e etiquetas de valor para uma seleção de entidades</translation>
     </message>
 </context>
 <context>
@@ -7936,7 +7936,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+22"/>
         <source>Scale pasted entities&lt;br&gt;by this factor</source>
-        <translation>Escala de entidades coladas&lt;br&gt;por este factor</translation>
+        <translation>Escalone as entidades coladas&lt;br&gt;por este fator</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -9255,7 +9255,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+14"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Utilizar a camada e os atributos actuais</translation>
+        <translation>Utilizar a camada e os atributos atuais</translation>
     </message>
 </context>
 <context>
@@ -9949,7 +9949,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>&amp;Zoom panorâmico</translation>
+        <translation>Deslocar &amp;vista</translation>
     </message>
 </context>
 <context>
@@ -9998,7 +9998,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+21"/>
         <source>Paste all entities&lt;br&gt;to current layer&lt;br&gt;instead of original layer</source>
-        <translation>Colar todas as entidades&lt;br&gt;na camada actual em&lt;br&gt;vez da camada original</translation>
+        <translation>Colar todas as entidades&lt;br&gt;na camada atual em&lt;br&gt;vez da camada original</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10028,7 +10028,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Edit/Paste/PreferencesPage.ui" line="+17"/>
         <source>Reset to defaults every time tool is used</source>
-        <translation>Repor predefinições sempre que a ferramenta é utilizada</translation>
+        <translation>Restaurar padrões sempre que a ferramenta for usada</translation>
     </message>
 </context>
 <context>
@@ -10442,7 +10442,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+6"/>
         <source>Print current drawing</source>
-        <translation>Imprimir desenho actual</translation>
+        <translation>Imprimir desenho atual</translation>
     </message>
 </context>
 <context>
@@ -10524,7 +10524,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+7"/>
         <source>Preview how current drawing would be printed</source>
-        <translation>Pré-visualizar como seria impresso o desenho actual</translation>
+        <translation>Pré-visualizar como seria impresso o desenho atual</translation>
     </message>
     <message>
         <location filename="../scripts/File/PrintPreview/PrintPreview.ui" line="+17"/>
@@ -11084,7 +11084,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Utilizar a camada e os atributos actuais</translation>
+        <translation>Utilizar a camada e os atributos atuais</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11289,7 +11289,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;You are about to run the following script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;This script could potentially modify your drawings, modify or delete your files or access your network connection.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;It is strongly recommended to only run scripts from trusted sources.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Você está prestes a executar o(s) seguinte(s) script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Este script poderia modificar seus desenhos, modificar ou exclua seus arquivos ou acesse sua conexão de rede.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-weight:600; color:#ff0000;&quot;&gt;É altamente recomendável executar somente scripts de fontes confiáveis.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Você está prestes a executar o(s) seguinte(s) script(s):&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;Este script poderia modificar seus desenhos, modificar ou excluir seus arquivos ou acessar sua conexão de rede.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#ff0000;&quot;&gt;É altamente recomendável executar somente scripts de fontes confiáveis.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11372,7 +11372,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="-34"/>
         <source>Saving...</source>
-        <translation>A salvar...</translation>
+        <translation>Salvando...</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -11559,7 +11559,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Utilizar a camada e os atributos actuais</translation>
+        <translation>Utilizar a camada e os atributos atuais</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11673,7 +11673,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Select/Select.js" line="+216"/>
         <source>Selection Tools</source>
-        <translation>Ferramentas de selecção</translation>
+        <translation>Ferramentas de seleção</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11776,7 +11776,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+3"/>
         <source>(De-)Select connected entities</source>
-        <translation>(De-)seleccionar entidades ligadas</translation>
+        <translation>(De-)selecionar entidades ligadas</translation>
     </message>
     <message>
         <location filename="../scripts/Select/SelectContour/SelectContour.ui" line="+17"/>
@@ -11834,7 +11834,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+3"/>
         <source>(De-)Select all entities intersected by a line</source>
-        <translation>(De-)seleccione todas as entidades intersectadas por uma linha</translation>
+        <translation>(De-)selecione todas as entidades intersectadas por uma linha</translation>
     </message>
     <message>
         <location filename="../scripts/Select/SelectIntersectedEntities/SelectIntersectedEntities.ui" line="+17"/>
@@ -11943,7 +11943,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+3"/>
         <source>(De-)Select all entities inside a rectangle</source>
-        <translation>(De-)seleccione todas as entidades dentro de um rectângulo</translation>
+        <translation>(De-)selecione todas as entidades dentro de um retângulo</translation>
     </message>
     <message>
         <location filename="../scripts/Select/SelectRectangle/SelectRectangle.ui" line="+17"/>
@@ -12296,7 +12296,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Layer/ShowActiveLayer/ShowActiveLayerInit.js" line="+2"/>
         <source>Show &amp;Only Active</source>
-        <translation>Mostrar &amp;só activa</translation>
+        <translation>Mostrar &amp;só ativa</translation>
     </message>
 </context>
 <context>
@@ -12557,7 +12557,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Snap/SnapIntersection/SnapIntersectionInit.js" line="+2"/>
         <source>&amp;Intersection</source>
-        <translation>&amp;Intersecção</translation>
+        <translation>&amp;Interseção</translation>
     </message>
 </context>
 <context>
@@ -12565,7 +12565,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Snap/SnapIntersectionManual/SnapIntersectionManualInit.js" line="+2"/>
         <source>&amp;Intersection Manual</source>
-        <translation>&amp;Intersecção manual</translation>
+        <translation>&amp;Interseção manual</translation>
     </message>
     <message>
         <location filename="../scripts/Snap/SnapIntersectionManual/SnapIntersectionManual.js" line="+47"/>
@@ -12576,7 +12576,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+0"/>
         <source>Intersection Manual</source>
-        <translation>Intersecção manual</translation>
+        <translation>Interseção manual</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -12684,12 +12684,12 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPoints.js" line="+60"/>
         <source>First control point</source>
-        <translation>Primeiro ponto de controlo</translation>
+        <translation>Primeiro ponto de controle</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Next control point</source>
-        <translation>Próximo ponto de controlo</translation>
+        <translation>Próximo ponto de controle</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPointsInit.js" line="+2"/>
@@ -12740,12 +12740,12 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Widgets/StatusBar/PreferencesPage.ui" line="+47"/>
         <source>Status bar font:</source>
-        <translation>Fonte da barra de Status:</translation>
+        <translation>Fonte da barra de status:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Status Bar Widgets</source>
-        <translation>Widgets da barra de Status</translation>
+        <translation>Widgets da barra de status</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -12782,7 +12782,7 @@ já se encontra na lista.</translation>
         <location line="+0"/>
         <location line="+18"/>
         <source>Status Bar</source>
-        <translation>Barra de Status</translation>
+        <translation>Barra de status</translation>
     </message>
     <message>
         <location line="-12"/>
@@ -13462,7 +13462,7 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
-        <translation>Tema interface de usuário:</translation>
+        <translation>Tema da interface do usuário:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -13816,7 +13816,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Utilizar a camada e os atributos actuais</translation>
+        <translation>Utilizar a camada e os atributos atuais</translation>
     </message>
 </context>
 <context>
@@ -13894,7 +13894,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Utilizar a camada e os atributos actuais</translation>
+        <translation>Utilizar a camada e os atributos atuais</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/TranslateRotate/PreferencesPage.ui" line="+17"/>
@@ -13960,7 +13960,7 @@ já se encontra na lista.</translation>
     <message>
         <location line="+174"/>
         <source>The two entities don&apos;t intersect, or are currently not supported for trimming.</source>
-        <translation>As duas entidades não se cruzam, ou não são actualmente suportadas para o corte.</translation>
+        <translation>As duas entidades não se cruzam, ou não são atualmente suportadas para o corte.</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -14775,12 +14775,12 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/View/Zoom/ZoomToSelection/ZoomToSelection.js" line="+31"/>
         <source>No selection found.</source>
-        <translation>Não foi encontrada nenhuma selecção.</translation>
+        <translation>Não foi encontrada nenhuma seleção.</translation>
     </message>
     <message>
         <location filename="../scripts/View/Zoom/ZoomToSelection/ZoomToSelectionInit.js" line="+2"/>
         <source>Zoom to &amp;Selection</source>
-        <translation>Zoom para &amp;Selecção</translation>
+        <translation>Zoom para &amp;Seleção</translation>
     </message>
 </context>
 <context>
@@ -14811,12 +14811,12 @@ já se encontra na lista.</translation>
     <message>
         <location filename="../scripts/library.js" line="+1304"/>
         <source>Objects</source>
-        <translation>Objectos</translation>
+        <translation>Objetos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Object</source>
-        <translation>Objecto</translation>
+        <translation>Objeto</translation>
     </message>
     <message>
         <location line="+2"/>

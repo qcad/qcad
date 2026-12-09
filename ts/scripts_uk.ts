@@ -5803,12 +5803,12 @@ is already in the list.</source>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/BehaviorPreferences/PreferencesPage.ui" line="+32"/>
         <source>Right-Click</source>
-        <translation>Клікніть правою кнопкою миші</translation>
+        <translation>Клік правою кнопкою миші</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Right-click to deselect entities</source>
-        <translation>Клікніть правою кнопкою миші, щоб зняти виділення з об&apos;єктів</translation>
+        <translation>Клік правою кнопкою миші для зняття виділення з об&apos;єктів</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5873,7 +5873,7 @@ is already in the list.</source>
     <message>
         <location line="+55"/>
         <source>Cursor range for picking entities:</source>
-        <translation>Діапазон курсору для об&apos;єктів вибору:</translation>
+        <translation>Діапазон курсору для вибору об&apos;єктів:</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -5928,7 +5928,7 @@ is already in the list.</source>
     <message>
         <location line="+6"/>
         <source>Show large origin axis</source>
-        <translation>Показати велику вісь абсцис</translation>
+        <translation>Показувати великі осі початку координат</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -6278,22 +6278,22 @@ is already in the list.</source>
     <message>
         <location line="+33"/>
         <source>Selection</source>
-        <translation>Вибір</translation>
+        <translation>Виділення</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Primary selection color:</source>
-        <translation>Основний колір вибору:</translation>
+        <translation>Основний колір виділення:</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Use secondary selection color</source>
-        <translation>Використовувати вторинний колір вибору</translation>
+        <translation>Використовувати вторинний колір виділення</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Secondary selection color:</source>
-        <translation>Вторинний колір вибору:</translation>
+        <translation>Вторинний колір виділення:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -6313,12 +6313,12 @@ is already in the list.</source>
     <message>
         <location line="+36"/>
         <source>Selection box fill:</source>
-        <translation>Заповнення поля вибору:</translation>
+        <translation>Заповнення поля виділення:</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Cross-selection box fill:</source>
-        <translation>Заповнення поля перехресного вибору:</translation>
+        <translation>Заповнення поля перехресного виділення:</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -7736,7 +7736,7 @@ is already in the list.</source>
     <message>
         <location line="+14"/>
         <source>Polar coordinate separator:</source>
-        <translation>Полярний роздільник координат:</translation>
+        <translation>Роздільник полярних координат:</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -13133,17 +13133,17 @@ is already in the list.</source>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Потовщений</translation>
+        <translation>&amp;Жирний</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Курсив</translation>
+        <translation>&amp;Курсив</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Підкреслений</translation>
+        <translation>&amp;Підкреслений</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13183,7 +13183,7 @@ is already in the list.</source>
     <message>
         <location line="+171"/>
         <source>Degree</source>
-        <translation>Ступінь</translation>
+        <translation>Градус</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13223,7 +13223,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>Identity</source>
-        <translation>Ідентичний</translation>
+        <translation>Тотожність</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13279,7 +13279,7 @@ is already in the list.</source>
         <location line="+18"/>
         <location line="+274"/>
         <source>Bold</source>
-        <translation>Потовщений</translation>
+        <translation>Жирний</translation>
     </message>
     <message>
         <location line="-267"/>

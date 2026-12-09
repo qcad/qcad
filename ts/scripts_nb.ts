@@ -2116,7 +2116,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Window/CloseAll/CloseAllInit.js" line="+2"/>
         <source>&amp;Close All</source>
-        <translation>Lukk Alle</translation>
+        <translation>&amp;Lukk alle</translation>
     </message>
 </context>
 <context>
@@ -3177,7 +3177,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/DimensionSettings/PreferencesPage.ui" line="+29"/>
         <source>Dimension Style</source>
-        <translation>Dimensjon Stil</translation>
+        <translation>Dimensjonsstil</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3267,7 +3267,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+13"/>
         <source>Number Format</source>
-        <translation>Nummer Format</translation>
+        <translation>Tallformat</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -4618,7 +4618,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+7"/>
         <source>Start parameter</source>
-        <translation>Start parameter</translation>
+        <translation>Startparameter</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4875,7 +4875,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawColors/ExDrawColors.js" line="+66"/>
         <source>Draw &amp;Colors</source>
-        <translation>Tegne farger</translation>
+        <translation>Tegn &amp;farger</translation>
     </message>
 </context>
 <context>
@@ -5134,7 +5134,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+67"/>
         <source>&amp;Transaction Listener</source>
-        <translation>Transaksjon Lytter</translation>
+        <translation>&amp;Transaksjonslytter</translation>
     </message>
 </context>
 <context>
@@ -5557,17 +5557,17 @@ er allerede i listen.</translation>
     <message>
         <location line="+3"/>
         <source>FlexPainter Beta 0.42e © CVH 2020 </source>
-        <translation>FlexPainter Beta 0.42e © CVH 2020</translation>
+        <translation>FlexPainter Beta 0.42e © CVH 2020 </translation>
     </message>
     <message>
         <location line="+272"/>
         <source>Document Units.</source>
-        <translation>Dokument enheter.</translation>
+        <translation>Dokumentenheter.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>#Undefined#</source>
-        <translation>#Udefinert</translation>
+        <translation>#Udefinert#</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -6378,7 +6378,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+12"/>
         <source>Zoom box border:</source>
-        <translation>Zoom boksens kant:</translation>
+        <translation>Zoomboksens kant:</translation>
     </message>
 </context>
 <context>
@@ -6586,7 +6586,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>Ingen grense valgt.</translation>
+        <translation>Ingen avgrensning valgt.</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -6596,7 +6596,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
-        <translation>Hver grenseenhet må være en linje, bue, sirkel, ellipsebue, ellipse, polylinje eller spline. Funnet:</translation>
+        <translation>Hver avgrensningsenhet må være en linje, bue, sirkel, ellipsebue, ellipse, polylinje eller spline. Funnet:</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelectionInit.js" line="+2"/>
@@ -6606,7 +6606,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Opprett skravering eller solid fyll fra valgt grense</translation>
+        <translation>Opprett skravering eller solid fyll fra valgt avgrensning</translation>
     </message>
 </context>
 <context>
@@ -8172,7 +8172,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/KeyboardPreferences/PreferencesPage.ui" line="+17"/>
         <source>Shortcut timeout:</source>
-        <translation>Snarvei timeout:</translation>
+        <translation>Snarvei-timeout:</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -9198,7 +9198,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Bruk egen menylinje</translation>
+        <translation>Bruk operativsystemets menylinje</translation>
     </message>
 </context>
 <context>
@@ -9841,7 +9841,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/PageSettings/PreferencesPage.ui" line="+116"/>
         <source>Page Orientation</source>
-        <translation>Side Orientering</translation>
+        <translation>Sideorientering</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9949,7 +9949,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>Pan Zoom</translation>
+        <translation>&amp;Panorering og zoom</translation>
     </message>
 </context>
 <context>
@@ -10519,7 +10519,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/File/PrintPreview/PrintPreview.ui" line="+17"/>
         <source>Close Print Preview</source>
-        <translation>Lukk Utskriftsforhåndsvisning</translation>
+        <translation>Lukk utskriftsforhåndsvisning</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -10881,7 +10881,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+10"/>
         <source>Open &amp;Recent</source>
-        <translation>Åpne Nylig</translation>
+        <translation>Åpne &amp;nylige</translation>
     </message>
 </context>
 <context>
@@ -11001,7 +11001,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Snap/RestrictOff/RestrictOffInit.js" line="+2"/>
         <source>Restrictions &amp;Off</source>
-        <translation>Restriksjoner Av</translation>
+        <translation>Restriksjoner &amp;av</translation>
     </message>
 </context>
 <context>
@@ -13123,12 +13123,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Fet</translation>
+        <translation>&amp;Fet</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursiv</translation>
+        <translation>Kurs&amp;iv</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13355,7 +13355,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+39"/>
         <source>Text Geometry</source>
-        <translation>Tekst Geometri</translation>
+        <translation>Tekstgeometri</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13415,17 +13415,17 @@ er allerede i listen.</translation>
     <message>
         <location line="+29"/>
         <source>Base Left</source>
-        <translation>Base Venstre</translation>
+        <translation>Grunnlinje til venstre</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Base Center</source>
-        <translation>Basesenter</translation>
+        <translation>Grunnlinje i midten</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Base Right</source>
-        <translation>Base Right</translation>
+        <translation>Grunnlinje til høyre</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -14881,12 +14881,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+2"/>
         <source>Dimension Styles</source>
-        <translation>Dimensjon Stiler</translation>
+        <translation>Dimensjonsstiler</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Dimension Style</source>
-        <translation>Dimensjon Stil</translation>
+        <translation>Dimensjonsstil</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14956,7 +14956,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+0"/>
         <source>Attribute Definition</source>
-        <translation>Attributt Definisjon</translation>
+        <translation>Attributtdefinisjon</translation>
     </message>
     <message>
         <location line="+2"/>

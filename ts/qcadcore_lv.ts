@@ -260,7 +260,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Origin</source>
-        <translation>Izcelsme</translation>
+        <translation>Sākumpunkts</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -590,13 +590,13 @@
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Right</source>
-        <translation>Tiesības</translation>
+        <translation>Labā</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Augša</translation>
     </message>
     <message>
         <location line="+2"/>

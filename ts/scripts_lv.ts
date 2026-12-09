@@ -1396,7 +1396,7 @@ Vai vēlaties to atjaunot?</translation>
     <message>
         <location line="+10"/>
         <source>Enable alternating row colors</source>
-        <translation>Iespējot pārmaiņus rindu krāsas</translation>
+        <translation>Iespējot rindu krāsu miju</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
@@ -2803,12 +2803,12 @@ Vai vēlaties to atjaunot?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimAligned/DimAligned.js" line="+60"/>
         <source>First extension line origin</source>
-        <translation>Pirmās pagarinājuma līnijas izcelsme</translation>
+        <translation>Pirmās pagarinājuma līnijas sākumpunkts</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Second extension line origin</source>
-        <translation>Otrās pagarinājuma līnijas izcelsme</translation>
+        <translation>Otrās pagarinājuma līnijas sākumpunkts</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2968,12 +2968,12 @@ Vai vēlaties to atjaunot?</translation>
     <message>
         <location filename="../scripts/Draw/Dimension/DimRotated/DimRotated.js" line="+60"/>
         <source>First extension line origin</source>
-        <translation>Pirmās pagarinājuma līnijas izcelsme</translation>
+        <translation>Pirmās pagarinājuma līnijas sākumpunkts</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Second extension line origin</source>
-        <translation>Otrās pagarinājuma līnijas izcelsme</translation>
+        <translation>Otrās pagarinājuma līnijas sākumpunkts</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3634,7 +3634,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+82"/>
         <source>Setting new relative origin failed, ignored. Text line: %1</source>
-        <translation>Jaunas relatīvās izcelsmes iestatīšana neizdevās, ignorēts. Teksta rinda: %1</translation>
+        <translation>Jauna relatīvā sākumpunkta iestatīšana neizdevās, ignorēts. Teksta rinda: %1</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -4871,7 +4871,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/QtExamples/ExDirListing/ExDirListing.js" line="+66"/>
         <source>&amp;Directory Listing</source>
-        <translation>Uzziņu saraksts</translation>
+        <translation>&amp;Direktorija saturs</translation>
     </message>
 </context>
 <context>
@@ -5753,7 +5753,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/20_ThreeRight.ui" line="+14"/>
         <source>Three: Right</source>
-        <translation>Trīs: Tiesības</translation>
+        <translation>Trīs: Labā</translation>
     </message>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/21_ThreeLeft.ui" line="+14"/>
@@ -5795,7 +5795,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Widgets/ViewportWidget/Templates/31_FourRight.ui" line="+14"/>
         <source>Four: Right</source>
-        <translation>Četri: Tiesības</translation>
+        <translation>Četri: Labā</translation>
     </message>
 </context>
 <context>
@@ -5803,7 +5803,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/BehaviorPreferences/PreferencesPage.ui" line="+32"/>
         <source>Right-Click</source>
-        <translation>Ar peles labo poguļa klikšķi</translation>
+        <translation>Peles labās pogas klikšķis</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5848,7 +5848,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+16"/>
         <source>Right double-click to reset</source>
-        <translation>Tiesības dubultklikšķi, lai atiestatītu</translation>
+        <translation>Peles labās pogas dubultklikšķis, lai atiestatītu</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5928,7 +5928,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+6"/>
         <source>Show large origin axis</source>
-        <translation>Rādīt lielu izcelsmes asi</translation>
+        <translation>Rādīt lielu sākumpunkta asi</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -6118,7 +6118,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+72"/>
         <source>Maximum complexity for solid fills at high quality:</source>
-        <translation>Maksimāla sarežģītība, lai iegūtu augstas kvalitātes cietus aizpildījumus:</translation>
+        <translation>Maksimālā sarežģītība vienlaidu aizpildījumiem augstā kvalitātē:</translation>
     </message>
     <message>
         <location line="-219"/>
@@ -6183,7 +6183,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+12"/>
         <source>Background:</source>
-        <translation>Pamatinformācija:</translation>
+        <translation>Fons:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -6213,7 +6213,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+12"/>
         <source>Origin:</source>
-        <translation>Izcelsme:</translation>
+        <translation>Sākumpunkts:</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -6223,7 +6223,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+33"/>
         <source>Grid</source>
-        <translation>Tīkls</translation>
+        <translation>Režģis</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -6419,7 +6419,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+444"/>
         <source>Enable pan gesture</source>
-        <translation>Iespējot panoramēšanas žestu</translation>
+        <translation>Iespējot skata pārvietošanas žestu</translation>
     </message>
     <message>
         <location line="-193"/>
@@ -6434,12 +6434,12 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+7"/>
         <source>Touch panning speed:</source>
-        <translation>Skārienjutīgā panninga ātrums:</translation>
+        <translation>Skārienžestu skata pārvietošanas ātrums:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Panning threshold (px):</source>
-        <translation>Panninga slieksnis (px):</translation>
+        <translation>Skata pārvietošanas slieksnis (px):</translation>
     </message>
     <message>
         <location line="+327"/>
@@ -6454,7 +6454,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="-306"/>
         <source>Middle mouse button zoom factor:</source>
-        <translation>Vidējās peles pogas tālummaiņas koeficients:</translation>
+        <translation>Peles vidējās pogas tālummaiņas koeficients:</translation>
     </message>
 </context>
 <context>
@@ -6497,7 +6497,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+0"/>
         <source>Grid</source>
-        <translation>Tīkls</translation>
+        <translation>Režģis</translation>
     </message>
 </context>
 <context>
@@ -6512,7 +6512,7 @@ jau ir sarakstā.</translation>
         <location line="+0"/>
         <location line="+2"/>
         <source>Grid</source>
-        <translation>Tīkls</translation>
+        <translation>Režģis</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6558,7 +6558,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+6"/>
         <source>Solid Fill</source>
-        <translation>Cietais pildījums</translation>
+        <translation>Vienlaidu aizpildījums</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8153,7 +8153,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/View/IsometricView/IsometricGridTop/IsometricGridTop.js" line="+143"/>
         <source>&amp;Top Projection</source>
-        <translation>Top projekcija</translation>
+        <translation>&amp;Augšējā projekcija</translation>
     </message>
 </context>
 <context>
@@ -8177,7 +8177,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/KeyboardPreferences/PreferencesPage.ui" line="+17"/>
         <source>Shortcut timeout:</source>
-        <translation>Īsinājumtaustiņš:</translation>
+        <translation>Īsceļa noildze:</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -8432,7 +8432,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Widgets/LayerList/PreferencesPage.ui" line="+19"/>
         <source>Enable alternating row colors</source>
-        <translation>Iespējot pārmaiņus rindu krāsas</translation>
+        <translation>Iespējot rindu krāsu miju</translation>
     </message>
 </context>
 <context>
@@ -9203,7 +9203,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Izmantot vietējo izvēlnes joslu</translation>
+        <translation>Izmantot operētājsistēmas izvēlnes joslu</translation>
     </message>
 </context>
 <context>
@@ -9230,7 +9230,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+0"/>
         <source>Mirror</source>
-        <translation>Spogulis</translation>
+        <translation>Spoguļot</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9255,7 +9255,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Mirror/MirrorInit.js" line="+2"/>
         <source>&amp;Mirror</source>
-        <translation>Spogulis</translation>
+        <translation>Spoguļot</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Mirror/PreferencesPage.ui" line="+17"/>
@@ -9893,12 +9893,12 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+23"/>
         <source>Top:</source>
-        <translation>Uz augšu:</translation>
+        <translation>Augšā:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Right:</source>
-        <translation>Tiesības:</translation>
+        <translation>Labajā pusē:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -9908,7 +9908,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+86"/>
         <source>Set to Printer Margins</source>
-        <translation>Iestatīt uz Printer Margins</translation>
+        <translation>Izmantot printera piemales</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -9933,7 +9933,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+28"/>
         <source>Zero-Point</source>
-        <translation>Nulles punkta</translation>
+        <translation>Nulles punkts</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -11051,7 +11051,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+0"/>
         <source>Rotate</source>
-        <translation>Pagrieziet</translation>
+        <translation>Pagriezt</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -11101,7 +11101,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Rotate/RotateInit.js" line="+2"/>
         <source>&amp;Rotate</source>
-        <translation>Pagrieziet</translation>
+        <translation>Pagriezt</translation>
     </message>
 </context>
 <context>
@@ -11134,7 +11134,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Rotate2/Rotate2Init.js" line="+2"/>
         <source>Rotate T&amp;wo</source>
-        <translation>Pagrieziet divus</translation>
+        <translation>Divkārša pagriešana</translation>
     </message>
 </context>
 <context>
@@ -11142,7 +11142,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Rotate2/Rotate2Dialog.ui" line="+14"/>
         <source>Rotate Two Options</source>
-        <translation>Pagrieziet divas opcijas</translation>
+        <translation>Divkāršas pagriešanas opcijas</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11263,7 +11263,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Round/RoundInit.js" line="+2"/>
         <source>&amp;Round</source>
-        <translation>Apaļš</translation>
+        <translation>Noapaļot</translation>
     </message>
 </context>
 <context>
@@ -12078,7 +12078,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+17"/>
         <source>Fill</source>
-        <translation>Aizpildiet</translation>
+        <translation>Aizpildīt</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Shape/Shape2.ui" line="+17"/>
@@ -12559,7 +12559,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Snap/SnapGrid/SnapGridInit.js" line="+2"/>
         <source>&amp;Grid</source>
-        <translation>Tīkls</translation>
+        <translation>&amp;Režģis</translation>
     </message>
 </context>
 <context>
@@ -12835,7 +12835,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/Modify/Stretch/StretchInit.js" line="+2"/>
         <source>&amp;Stretch</source>
-        <translation>Stretch</translation>
+        <translation>Stiept</translation>
     </message>
 </context>
 <context>
@@ -13133,17 +13133,17 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Treknraksts</translation>
+        <translation>&amp;Treknraksts</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursīvais</translation>
+        <translation>&amp;Kursīvais</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Pasvītrot</translation>
+        <translation>Pa&amp;svītrot</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13158,12 +13158,12 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Subscript</source>
-        <translation>Indekss</translation>
+        <translation>Apakš&amp;raksts</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&amp;Superscript</source>
-        <translation>Superscript</translation>
+        <translation>&amp;Augšraksts</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13400,7 +13400,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+32"/>
         <source>Top Center</source>
-        <translation>Top centrs</translation>
+        <translation>Augšējais centrs</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -13435,7 +13435,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+29"/>
         <source>Base Right</source>
-        <translation>Bāzes tiesības</translation>
+        <translation>Bāze pa labi</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -13672,7 +13672,7 @@ jau ir sarakstā.</translation>
     <message>
         <location filename="../scripts/View/ToggleGrid/ToggleGrid.js" line="+90"/>
         <source>&amp;Grid</source>
-        <translation>Tīkls</translation>
+        <translation>&amp;Režģis</translation>
     </message>
 </context>
 <context>
@@ -15011,7 +15011,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+2"/>
         <source>Angular Dimensions (2 Lines)</source>
-        <translation>Leņķa izmēri (2 rindas)</translation>
+        <translation>Leņķa izmēri (2 līnijas)</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -15026,7 +15026,7 @@ jau ir sarakstā.</translation>
     <message>
         <location line="+0"/>
         <source>Angular Dimension (3 Points)</source>
-        <translation>Leņķa dimensija (3 punkti)</translation>
+        <translation>Leņķa izmērs (3 punkti)</translation>
     </message>
     <message>
         <location line="+2"/>

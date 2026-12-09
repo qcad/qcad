@@ -174,7 +174,7 @@
     <message>
         <location line="+1"/>
         <source>Dark Cyan</source>
-        <translation>Ciemny niebieski</translation>
+        <translation>Ciemny cyjanowy</translation>
     </message>
     <message>
         <location line="+1"/>

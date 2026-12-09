@@ -511,7 +511,7 @@
     <message>
         <location line="+1"/>
         <source>Locked</source>
-        <translation>ล็อค</translation>
+        <translation>ล็อก</translation>
     </message>
     <message>
         <location line="+1"/>

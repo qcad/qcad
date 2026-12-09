@@ -1103,7 +1103,7 @@
     <message>
         <location line="+1"/>
         <source>Electric</source>
-        <translation>Eléctrico</translation>
+        <translation>Elétrico</translation>
     </message>
     <message>
         <location line="+1"/>

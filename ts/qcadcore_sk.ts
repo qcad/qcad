@@ -416,7 +416,7 @@
     <message>
         <location line="+1"/>
         <source>Draw Order</source>
-        <translation>Poradové číslo prvku</translation>
+        <translation>Poradie vykresľovania</translation>
     </message>
     <message>
         <location line="+2"/>
