@@ -212,7 +212,11 @@ DefaultAction.prototype.mouseMoveEvent = function(event) {
             } else {
                 // if the dragging started on top of an entity,
                 // start moving the entity:
-                entityId = view.getClosestEntity(this.d1Screen, this.minPickRangePixels, 10, false);
+                // strict range must not exceed the range: solid fills (and
+                // blocks with solid fills) report the strict range as distance
+                // for positions inside the fill and would never be found
+                // otherwise:
+                entityId = view.getClosestEntity(this.d1Screen, this.minPickRangePixels, Math.min(10, this.minPickRangePixels), false);
 
                 // in block easy drag and drop:
                 if (entityId !== RObject.INVALID_ID) {
