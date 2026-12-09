@@ -211,6 +211,32 @@ private:
         return false;
     }
 
+    void setBlockStrikethrough(bool on) {
+        if (!blockStrikethrough.isEmpty()) {
+            blockStrikethrough.top() = on;
+        }
+    }
+
+    bool getBlockStrikethrough() const {
+        if (!blockStrikethrough.isEmpty()) {
+            return blockStrikethrough.top();
+        }
+        return false;
+    }
+
+    void setBlockOverline(bool on) {
+        if (!blockOverline.isEmpty()) {
+            blockOverline.top() = on;
+        }
+    }
+
+    bool getBlockOverline() const {
+        if (!blockOverline.isEmpty()) {
+            return blockOverline.top();
+        }
+        return false;
+    }
+
     void setBlockHeight(double h) {
         if (!blockHeight.isEmpty()) {
             blockHeight.top() = h;
@@ -327,6 +353,14 @@ public:
     static QRegularExpression rxUnderline;
     static QString escUnderlineStr;
     static QRegularExpression escUnderline;
+    static QString rxStrikethroughStr;
+    static QRegularExpression rxStrikethrough;
+    static QString escStrikethroughStr;
+    static QRegularExpression escStrikethrough;
+    static QString rxOverlineStr;
+    static QRegularExpression rxOverline;
+    static QString escOverlineStr;
+    static QRegularExpression escOverline;
     static QString rxNoOpStr;
     static QRegularExpression rxNoOp;
     static QString rxNoOpEndStr;
@@ -379,6 +413,8 @@ private:
     QStack<bool> blockBold;
     QStack<bool> blockItalic;
     QStack<bool> blockUnderline;
+    QStack<bool> blockStrikethrough;
+    QStack<bool> blockOverline;
     QStack<QStringList> openTags;
 };
 

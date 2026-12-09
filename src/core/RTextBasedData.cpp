@@ -705,6 +705,8 @@ QString RTextBasedData::toEscapedText(const QTextDocument& textDocument, const R
     int fontWeight = textDocument.defaultFont().weight();
     bool fontItalic = textDocument.defaultFont().italic();
     bool fontUnderline = textDocument.defaultFont().underline();
+    bool fontStrikeOut = textDocument.defaultFont().strikeOut();
+    bool fontOverline = textDocument.defaultFont().overline();
     double fontHeight = textDocument.defaultFont().pointSizeF() / fontHeightFactor;
     // stacked text state (superscript / subscript) that is currently open in the output:
     QTextCharFormat::VerticalAlignment stackState = QTextCharFormat::AlignNormal;
@@ -770,6 +772,8 @@ QString RTextBasedData::toEscapedText(const QTextDocument& textDocument, const R
 
             bool fontChanged = false;
             bool underlineChanged = false;
+            bool strikeOutChanged = false;
+            bool overlineChanged = false;
             bool colorChanged = false;
             bool heightChanged = false;
 
@@ -797,6 +801,18 @@ QString RTextBasedData::toEscapedText(const QTextDocument& textDocument, const R
             if (format.fontUnderline()!=fontUnderline) {
                 fontUnderline = format.fontUnderline();
                 underlineChanged = true;
+            }
+
+            // detect overline change:
+            if (format.fontOverline()!=fontOverline) {
+                fontOverline = format.fontOverline();
+                overlineChanged = true;
+            }
+
+            // detect strikethrough change:
+            if (format.fontStrikeOut()!=fontStrikeOut) {
+                fontStrikeOut = format.fontStrikeOut();
+                strikeOutChanged = true;
             }
 
             // detect font family change:
@@ -864,6 +880,24 @@ QString RTextBasedData::toEscapedText(const QTextDocument& textDocument, const R
                 }
                 else {
                     ret += (simpleText ? QString("%%u") : QString("\\l"));
+                }
+            }
+
+            if (overlineChanged) {
+                if (fontOverline) {
+                    ret += (simpleText ? QString("%%o") : QString("\\O"));
+                }
+                else {
+                    ret += (simpleText ? QString("%%o") : QString("\\o"));
+                }
+            }
+
+            if (strikeOutChanged) {
+                if (fontStrikeOut) {
+                    ret += (simpleText ? QString("%%k") : QString("\\K"));
+                }
+                else {
+                    ret += (simpleText ? QString("%%k") : QString("\\k"));
                 }
             }
 

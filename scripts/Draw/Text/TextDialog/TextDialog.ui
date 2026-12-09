@@ -382,6 +382,23 @@
             </widget>
            </item>
            <item>
+            <widget class="QToolButton" name="Strikethrough">
+             <property name="shortcut">
+              <string notr="true">Ctrl+Shift+X</string>
+             </property>
+             <property name="checkable">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QToolButton" name="Overline">
+             <property name="checkable">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
             <widget class="Line" name="line">
              <property name="orientation">
               <enum>Qt::Vertical</enum>

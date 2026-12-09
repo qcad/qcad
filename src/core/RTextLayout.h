@@ -115,6 +115,20 @@ public:
         return layout->font().underline();
     }
 
+    bool isStrikethrough() const {
+        if (layout.isNull()) {
+            return false;
+        }
+        return layout->font().strikeOut();
+    }
+
+    bool isOverline() const {
+        if (layout.isNull()) {
+            return false;
+        }
+        return layout->font().overline();
+    }
+
 //    RVector getPosition() const {
 //        return position;
 //    }

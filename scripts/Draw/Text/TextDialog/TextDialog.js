@@ -57,6 +57,8 @@ function TextDialog(mode) {
     this.actionTextBold = undefined;
     this.actionTextItalic = undefined;
     this.actionTextUnderline = undefined;
+    this.actionTextStrikethrough = undefined;
+    this.actionTextOverline = undefined;
 
     this.actionSubscript = undefined;
     this.actionSuperscript = undefined;
@@ -574,6 +576,23 @@ TextDialog.prototype.setupTextActions = function() {
     this.actionTextUnderline.checkable = true;
     this.dialog.findChild("Underline").setDefaultAction(this.actionTextUnderline);
 
+    this.actionTextStrikethrough = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Strikethrough.svg")), qsTr("&Strikethrough"), this.dialog);
+    this.actionTextStrikethrough.shortcut = new QKeySequence("Shift+Ctrl+X");
+    var strikethrough = new QFont();
+    strikethrough.setStrikeOut(true);
+    this.actionTextStrikethrough.font = strikethrough;
+    this.actionTextStrikethrough.triggered.connect(this, this.textStrikethrough);
+    this.actionTextStrikethrough.checkable = true;
+    this.dialog.findChild("Strikethrough").setDefaultAction(this.actionTextStrikethrough);
+
+    this.actionTextOverline = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Overline.svg")), qsTr("&Overline"), this.dialog);
+    var overline = new QFont();
+    overline.setOverline(true);
+    this.actionTextOverline.font = overline;
+    this.actionTextOverline.triggered.connect(this, this.textOverline);
+    this.actionTextOverline.checkable = true;
+    this.dialog.findChild("Overline").setDefaultAction(this.actionTextOverline);
+
     this.actionSubscript = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Subscript.svg")), qsTr("&Subscript"), this.dialog);
     this.actionSubscript.shortcut = new QKeySequence("Shift+Ctrl+B");
     this.actionSubscript.triggered.connect(this, this.textSubscript);
@@ -831,6 +850,24 @@ TextDialog.prototype.textUnderline = function() {
 };
 
 /**
+ * Called when user clicks strikethrough button.
+ */
+TextDialog.prototype.textStrikethrough = function() {
+    var fmt = new QTextCharFormat();
+    fmt.setFontStrikeOut(this.actionTextStrikethrough.checked);
+    this.mergeFormatOnWordOrSelection(fmt);
+};
+
+/**
+ * Called when user clicks overline button.
+ */
+TextDialog.prototype.textOverline = function() {
+    var fmt = new QTextCharFormat();
+    fmt.setFontOverline(this.actionTextOverline.checked);
+    this.mergeFormatOnWordOrSelection(fmt);
+};
+
+/**
  * Called when user clicks subscript button.
  */
 TextDialog.prototype.textSubscript = function() {
@@ -984,6 +1021,8 @@ TextDialog.prototype.fontChanged = function(font) {
     this.actionTextBold.setChecked(font.bold());
     this.actionTextItalic.setChecked(font.italic());
     this.actionTextUnderline.setChecked(font.underline());
+    this.actionTextStrikethrough.setChecked(font.strikeOut());
+    this.actionTextOverline.setChecked(font.overline());
 };
 
 /**
