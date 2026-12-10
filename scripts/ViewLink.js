@@ -416,6 +416,17 @@ ViewLink.createPath = function(color, penWidth, fillAlpha) {
 };
 
 /**
+ * \return Overlay drawable for the given painter path. The drawable is an
+ * on screen marker: pixel units and pixel widths refer to pixels on screen,
+ * also in the print preview, and the drawable is never printed.
+ */
+ViewLink.createDrawable = function(path) {
+    var drawable = RGraphicsSceneDrawable.createFromPainterPath(path);
+    drawable.setMode(RGraphicsSceneDrawable.ScreenPixelUnit, true);
+    return drawable;
+};
+
+/**
  * \return Factor to convert pixels into the unit of pixel unit overlays of
  * the given view.
  */
@@ -442,7 +453,7 @@ ViewLink.getPositionDrawables = function(viewInfo, pos) {
         // image based view: circle
         path = ViewLink.createPath(color, 2*f);
         path.addEllipse(-r, -r, 2*r, 2*r);
-        drawable = RGraphicsSceneDrawable.createFromPainterPath(path);
+        drawable = ViewLink.createDrawable(path);
         drawable.setPixelUnit(true);
         drawable.setOffset(pos);
         ret.push(drawable);
@@ -478,7 +489,7 @@ ViewLink.getPositionDrawables = function(viewInfo, pos) {
             if (ri>0) {
                 path.addEllipse(-ri, -ri, 2*ri, 2*ri);
             }
-            drawable = RGraphicsSceneDrawable.createFromPainterPath(path);
+            drawable = ViewLink.createDrawable(path);
             drawable.setPixelUnit(true);
             drawable.setOffset(pos);
             ret.push(drawable);
@@ -504,7 +515,7 @@ ViewLink.getAreaDrawables = function(viewInfo, box) {
     path.lineTo(new RVector(c1.x, c2.y));
     path.lineTo(new RVector(c1.x, c1.y));
 
-    return [ RGraphicsSceneDrawable.createFromPainterPath(path) ];
+    return [ ViewLink.createDrawable(path) ];
 };
 
 /**
@@ -542,7 +553,7 @@ ViewLink.getEntityDrawables = function(viewInfo, doc, entityIds) {
         for (var k=0; k<shapes.length; k++) {
             ViewLink.addShapeToPath(path, shapes[k]);
         }
-        ret.push(RGraphicsSceneDrawable.createFromPainterPath(path));
+        ret.push(ViewLink.createDrawable(path));
     }
 
     return ret;

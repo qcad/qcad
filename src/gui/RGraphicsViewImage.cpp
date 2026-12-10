@@ -1098,13 +1098,21 @@ void RGraphicsViewImage::paintOverlay() {
             for (int i=0; i<overlayDrawables[overlayId][objId].length(); i++) {
 
                 RGraphicsSceneDrawable drawable = overlayDrawables[overlayId][objId].at(i);
+
+                // on screen markers (e.g. highlighted locations) keep their
+                // size in pixels in the print preview and are never printed:
+                bool screenPixelUnit = drawable.getMode(RGraphicsSceneDrawable::ScreenPixelUnit);
+                if (screenPixelUnit && isPrintingOrExporting()) {
+                    continue;
+                }
+
                 if (drawable.getType()==RGraphicsSceneDrawable::PainterPath) {
                     RPainterPath path = drawable.getPainterPath();
 
                     //RVector sp = path.getBoundingBox().getCenter();
                     //path.move(-sp);
                     if (drawable.getPixelUnit() || path.getPixelUnit()) {
-                        if (!isPrinting() && !isPrintPreview()) {
+                        if (screenPixelUnit || (!isPrinting() && !isPrintPreview())) {
                             path.scale(1/factor,1/factor);
                         }
                         else {
