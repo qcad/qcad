@@ -25,11 +25,11 @@
  * x.x.x   for releases
  * x.x.x.x for snapshots only
  */
-#define R_QCAD_VERSION_STRING "27"
+#define R_QCAD_VERSION_STRING "27.1"
 
 #define R_QCAD_VERSION_MAJOR    27
-#define R_QCAD_VERSION_MINOR    0
-#define R_QCAD_VERSION_REV      7
+#define R_QCAD_VERSION_MINOR    1
+#define R_QCAD_VERSION_REV      0
 #define R_QCAD_VERSION_BUILD    0
 
 #endif
