@@ -1,6 +1,6 @@
 QCAD
 
-This is QCAD version 27.0.0.
+This is QCAD version 27.1.
 
 QCAD is an application for computer aided drafting (CAD) in two dimensions (2D).
 
