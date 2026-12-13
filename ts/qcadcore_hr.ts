@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>Prema sloju</translation>
     </message>
@@ -179,7 +179,7 @@
     <message>
         <location line="+1"/>
         <source>Dark Magenta</source>
-        <translation>Tamno Magenta</translation>
+        <translation>Tamno magenta</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -325,7 +325,7 @@
         <translation>Vanjska referenca</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>Detektirana kružna (rekurzivna) referenca bloka:</translation>
     </message>
@@ -390,7 +390,7 @@
     <message>
         <location line="+1"/>
         <source>Row Spacing</source>
-        <translation>Razmak redova</translation>
+        <translation>Razmak redaka</translation>
     </message>
     <message>
         <location line="+3"/>

@@ -679,10 +679,22 @@ Explode.explodeEntity = function(entity, options) {
 
         // explode block reference into contained entities:
         else {
+            // custom entity (smart object): the entities in its block are
+            // an implementation detail (rendered by its handler). the
+            // result of the explosion are plain entities that look like
+            // the custom entity did:
+            var isCustom = entity.getType()>=RS.EntityCustom;
+
             var subIds = document.queryBlockEntities(data.getReferencedBlockId());
             for (k=0; k<subIds.length; k++) {
                 var subEntity = data.queryEntity(subIds[k], true);
                 if (isNull(subEntity)) {
+                    continue;
+                }
+
+                // invisible helper entities of custom entities (e.g.
+                // source shapes) are not part of the result:
+                if (isCustom && subEntity.isInvisible()) {
                     continue;
                 }
 
@@ -732,6 +744,9 @@ Explode.explodeEntity = function(entity, options) {
                             // hatch pattern: add transformed entity:
                             e.setSelected(true);
                             e.copyAttributesFrom(getPtr(subEntity));
+                            if (isCustom) {
+                                Explode.resolveCustomEntityAttributes(document, entity, e);
+                            }
                             ret.push(e);
                         }
                     }
@@ -741,6 +756,9 @@ Explode.explodeEntity = function(entity, options) {
                         e = new RHatchEntity(document, explodedHatchData);
                         e.setSelected(true);
                         e.copyAttributesFrom(getPtr(subEntity));
+                        if (isCustom) {
+                            Explode.resolveCustomEntityAttributes(document, entity, e);
+                        }
                         ret.push(e);
                     }
                     continue;
@@ -752,6 +770,10 @@ Explode.explodeEntity = function(entity, options) {
                 //storage.setObjectId(e, RObject.INVALID_ID);
                 e.setBlockId(document.getCurrentBlockId());
 
+                if (isCustom) {
+                    Explode.resolveCustomEntityAttributes(document, entity, e);
+                }
+
                 e.setSelected(true);
                 ret.push(e);
             }
@@ -759,6 +781,55 @@ Explode.explodeEntity = function(entity, options) {
     }
 
     return ret;
+};
+
+/**
+ * Resolves the layer and the attributes of an entity from the block of a
+ * custom entity (smart object) that is being exploded, so that the entity
+ * is displayed outside of the block like it was as part of the custom
+ * entity:
+ *
+ * - An entity on layer 0 is displayed on the layer of the custom entity:
+ *   it is moved to that layer.
+ * - Attributes "ByBlock" (color, linetype, lineweight) are the attributes
+ *   of the custom entity: they are replaced with those. If the custom
+ *   entity has an attribute "ByLayer" and the entity stays on another
+ *   layer, the attribute of the layer of the custom entity is used.
+ *
+ * \param document RDocument
+ * \param customEntity The custom entity that is being exploded
+ * \param e Entity from the block of the custom entity (changed)
+ */
+Explode.resolveCustomEntityAttributes = function(document, customEntity, e) {
+    if (e.getLayerId()===document.getLayer0Id()) {
+        e.setLayerId(customEntity.getLayerId());
+    }
+    var sameLayer = e.getLayerId()===customEntity.getLayerId();
+    var layer = document.queryLayerDirect(customEntity.getLayerId());
+
+    if (e.getColor().isByBlock()) {
+        var color = customEntity.getColor();
+        if (color.isByLayer() && !sameLayer && !isNull(layer)) {
+            color = layer.getColor();
+        }
+        e.setColor(color);
+    }
+
+    if (e.getLinetypeId()===document.getLinetypeByBlockId()) {
+        var linetypeId = customEntity.getLinetypeId();
+        if (linetypeId===document.getLinetypeByLayerId() && !sameLayer && !isNull(layer)) {
+            linetypeId = layer.getLinetypeId();
+        }
+        e.setLinetypeId(linetypeId);
+    }
+
+    if (e.getLineweight()===RLineweight.WeightByBlock) {
+        var lineweight = customEntity.getLineweight();
+        if (lineweight===RLineweight.WeightByLayer && !sameLayer && !isNull(layer)) {
+            lineweight = layer.getLineweight();
+        }
+        e.setLineweight(lineweight);
+    }
 };
 
 /**

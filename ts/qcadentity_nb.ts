@@ -231,7 +231,7 @@
         <location line="+1"/>
         <location filename="../src/entity/REllipseEntity.cpp" line="-9"/>
         <source>Start Angle</source>
-        <translation>Start vinkel</translation>
+        <translation>Startvinkel</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -359,7 +359,7 @@
     <message>
         <location filename="../src/entity/RDimArcLengthEntity.cpp" line="+190"/>
         <source>Arc Symbol Type</source>
-        <translation>Buesymbol Type</translation>
+        <translation>Buesymboltype</translation>
     </message>
     <message>
         <location filename="../src/entity/RDimDiametricEntity.cpp" line="-6"/>
@@ -383,7 +383,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Dimension Line</source>
-        <translation>Dimensjon Linje</translation>
+        <translation>Dimensjonslinje</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -430,7 +430,7 @@
     <message>
         <location filename="../src/entity/RDimRotatedEntity.cpp" line="+172"/>
         <source>Dimension Angle</source>
-        <translation>Dimensjon Vinkel</translation>
+        <translation>Dimensjonsvinkel</translation>
     </message>
     <message>
         <location filename="../src/entity/RDimensionEntity.cpp" line="-8"/>
@@ -458,14 +458,14 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Definition Point</source>
-        <translation>Definisjon Punkt</translation>
+        <translation>Definisjonspunkt</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <location line="+1"/>
         <source>Text Position</source>
-        <translation>Tekst Posisjon</translation>
+        <translation>Tekstposisjon</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -527,12 +527,12 @@
     <message>
         <location line="+1"/>
         <source>Start Parameter</source>
-        <translation>Start Parameter</translation>
+        <translation>Startparameter</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>End Parameter</source>
-        <translation>Slutt Parameter</translation>
+        <translation>Sluttparameter</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -816,7 +816,7 @@
     <message>
         <location line="+3"/>
         <source>Start Width</source>
-        <translation>Start bredde</translation>
+        <translation>Startbredde</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -939,14 +939,14 @@
     <message>
         <location line="+6"/>
         <source>Use Start Tangent</source>
-        <translation>Bruk Start Tangent</translation>
+        <translation>Bruk starttangent</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <location line="+1"/>
         <source>Start Tangent</source>
-        <translation>Start Tangent</translation>
+        <translation>Starttangent</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -958,7 +958,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>End Tangent</source>
-        <translation>Slutt tangent</translation>
+        <translation>Slutt-tangent</translation>
     </message>
     <message>
         <location filename="../src/entity/RToleranceEntity.cpp" line="-5"/>

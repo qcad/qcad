@@ -212,7 +212,11 @@ DefaultAction.prototype.mouseMoveEvent = function(event) {
             } else {
                 // if the dragging started on top of an entity,
                 // start moving the entity:
-                entityId = view.getClosestEntity(this.d1Screen, this.minPickRangePixels, 10, false);
+                // strict range must not exceed the range: solid fills (and
+                // blocks with solid fills) report the strict range as distance
+                // for positions inside the fill and would never be found
+                // otherwise:
+                entityId = view.getClosestEntity(this.d1Screen, this.minPickRangePixels, Math.min(10, this.minPickRangePixels), false);
 
                 // in block easy drag and drop:
                 if (entityId !== RObject.INVALID_ID) {
@@ -378,6 +382,14 @@ DefaultAction.prototype.mouseReleaseEvent = function(event) {
             break;
         }
     } else if (event.button() == Qt.RightButton) {
+        // right-click in idle mode removes the highlighting of a location
+        // linked from the command line history (see ViewLink), if there is
+        // any (instead of showing the context menu):
+        if (this.state===DefaultAction.State.Neutral && ViewLink.clear(this.di)) {
+            event.accept();
+            return;
+        }
+
         var handled = false;
 
         if (this.state!==DefaultAction.State.Neutral && this.state!==DefaultAction.State.MovingEntityInBlock) {
@@ -441,6 +453,12 @@ DefaultAction.prototype.mouseReleaseEvent = function(event) {
 };
 
 DefaultAction.prototype.mousePressEvent = function(event) {
+    if (event.button() == Qt.LeftButton && this.state == DefaultAction.State.Neutral) {
+        // left click in idle mode (e.g. to select an entity) removes the
+        // highlighting of a location linked from the command line history:
+        ViewLink.clear(this.di);
+    }
+
     if (event.button() == Qt.LeftButton
             && event.modifiers().valueOf() != Qt.ControlModifier.valueOf()) {
         if (this.state == DefaultAction.State.Neutral) {
@@ -645,6 +663,7 @@ DefaultAction.prototype.deselectEntity = function(entityId) {
         return;
     }
 
+    ViewLink.clear(this.di);
     this.di.deselectEntity(entityId);
 };
 
@@ -656,6 +675,7 @@ DefaultAction.prototype.selectEntity = function(entityId, add) {
         return;
     }
 
+    ViewLink.clear(this.di);
     this.di.selectEntity(entityId, add);
 };
 

@@ -30,6 +30,7 @@
 QColor RColor::CompatByLayer = QColor(1,1,1);
 QColor RColor::CompatByBlock = QColor(2,2,2);
 QList<QPair<QString, RColor> > RColor::list;
+QList<QPair<QString, RColor> > RColor::systemList;
 QMap<QPair<RColor, QPair<int, int> >, QIcon> RColor::iconMap;
 bool RColor::isInitialized = false;
 #include "RColorCodes.h"

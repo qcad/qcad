@@ -3119,12 +3119,27 @@ function autoIconPath(path, inverse) {
     return RGuiAction.getIconPath(autoPath(path), inverse);
 }
 
+/**
+ * \return True if the current theme comes with its own application style
+ * plugin (e.g. Modern) and that style is in use, i.e. the user has not
+ * chosen to keep the native controls of the operating system
+ * (General > Theme, Theme/NativeWidgets, flagged by the plugin at startup
+ * with the application property "NativeWidgets").
+ */
+function hasThemeStyle() {
+    var theme = RSettings.getValue("Theme/ThemeName", undefined);
+    if (isNull(theme) || !RPluginLoader.hasPlugin(theme.toUpperCase() + "STYLE")) {
+        return false;
+    }
+    return qApp.property("NativeWidgets")!==true;
+}
+
 function applyTheme() {
     var systemId = RS.getSystemId();
     var theme = RSettings.getValue("Theme/ThemeName", undefined);
 
-    // only allow Modern theme on macOS:
-    if (!isNull(theme) && (systemId!=="osx" || theme==="Modern")) {
+    // only allow Modern, Classic or Classic Dark themes on macOS:
+    if (!isNull(theme) && (systemId!=="osx" || (theme==="Modern" || theme==="Classic" || theme==="Classic Dark"))) {
         var path = "themes/" + theme + "/";
 
         qApp.styleSheet = "";

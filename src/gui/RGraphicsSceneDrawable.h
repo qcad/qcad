@@ -51,7 +51,8 @@ public:
         NoMode = 0x0000,
         NoPlot = 0x0001,               //!< not plotted (from not plottable layers)
         PixelUnit = 0x0002,            //!< unit interpreted as pixels
-        WorkingSet = 0x0004            //!< in current working set
+        WorkingSet = 0x0004,           //!< in current working set
+        ScreenPixelUnit = 0x0008       //!< pixel unit always refers to pixels on screen (also in print preview), not printed
     };
     Q_DECLARE_FLAGS(Modes, Mode)
 

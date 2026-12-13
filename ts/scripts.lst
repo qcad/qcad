@@ -1265,6 +1265,7 @@
 /Users/andrew/data/QCAD4/qcad/scripts/View/Zoom/ZoomOut/ZoomOutInit.js
 /Users/andrew/data/QCAD4/qcad/scripts/View/Zoom/ZoomToSelection/ZoomToSelection.js
 /Users/andrew/data/QCAD4/qcad/scripts/View/Zoom/ZoomToSelection/ZoomToSelectionInit.js
+/Users/andrew/data/QCAD4/qcad/scripts/ViewLink.js
 /Users/andrew/data/QCAD4/qcad/scripts/WidgetFactory.js
 /Users/andrew/data/QCAD4/qcad/scripts/Widgets/AutoZoomView/AutoZoomView.js
 /Users/andrew/data/QCAD4/qcad/scripts/Widgets/BlockList/BlockList.js
@@ -1389,6 +1390,8 @@
 /Users/andrew/data/QCAD4/qcad/scripts/File/ImportFile/ImportFile.ui
 /Users/andrew/data/QCAD4/qcad/scripts/File/NewFile/CloseDialog.ui
 /Users/andrew/data/QCAD4/qcad/scripts/File/NewFile/MdiChildEmpty.ui
+/Users/andrew/data/QCAD4/qcad/scripts/File/OpenFile/PreferencesPage.ui
+/Users/andrew/data/QCAD4/qcad/scripts/File/PreferencesPage.ui
 /Users/andrew/data/QCAD4/qcad/scripts/File/PrintPreview/PrintPreview.ui
 /Users/andrew/data/QCAD4/qcad/scripts/File/RecentFiles/PreferencesPage.ui
 /Users/andrew/data/QCAD4/qcad/scripts/File/SaveAs/PreferencesPage.ui

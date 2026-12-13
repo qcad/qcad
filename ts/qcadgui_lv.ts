@@ -34,7 +34,12 @@
 <context>
     <name>RColorCombo</name>
     <message>
-        <location filename="../src/gui/RColorCombo.cpp" line="+162"/>
+        <location filename="../src/gui/RColorCombo.cpp" line="+48"/>
+        <source>Default</source>
+        <translation>Noklusējuma</translation>
+    </message>
+    <message>
+        <location line="+219"/>
         <source>Custom</source>
         <translation>Pielāgots</translation>
     </message>
@@ -44,7 +49,7 @@
     <message>
         <location filename="../src/gui/REventHandler.cpp" line="+211"/>
         <source>Grid</source>
-        <translation>Tīkls</translation>
+        <translation>Režģis</translation>
     </message>
     <message>
         <location line="+3"/>

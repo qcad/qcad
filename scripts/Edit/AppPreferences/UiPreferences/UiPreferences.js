@@ -29,6 +29,20 @@ UiPreferences.getPreferencesCategory = function() {
     return [qsTr("General", "PrefSectionTitle"), qsTr("User Interface")];
 };
 
+UiPreferences.initPreferences = function(pageWidget, calledByPrefDialog, document) {
+    // themes designed for one appearance only (e.g. Classic: light,
+    // Classic Dark: dark) override the appearance chosen here:
+    var groupBox = pageWidget.findChild("Appearance");
+    if (isNull(groupBox) || !isFunction(RSettings.getAppearance)) {
+        return;
+    }
+    var stored = RSettings.getStringValue("Ui/Appearance", "Auto");
+    if (RSettings.getAppearance().toLowerCase()!==stored.toLowerCase()) {
+        groupBox.enabled = false;
+        groupBox.toolTip = qsTr("The appearance is defined by the current theme.");
+    }
+};
+
 UiPreferences.applyPreferences = function(doc, mdiChild) {
     if (!isNull(doc)) {
         // called once per open drawing, appearance is global:

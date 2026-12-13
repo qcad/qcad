@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>Podle vrstvy</translation>
     </message>
@@ -721,7 +721,7 @@
         <translation>ID vrstvy</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>Detekováno kruhové (rekurzivní) odkazování bloku</translation>
     </message>

@@ -24,6 +24,8 @@
 
 #include <QString>
 
+class QMenu;
+
 /**
  * Spoken titles for the native macOS menu items (VoiceOver).
  *
@@ -58,6 +60,20 @@ public:
      * if it carries no key code or undo description.
      */
     static QString getSpokenTitle(const QString& title);
+
+    /**
+     * Declares the given menu as the help menu of the application
+     * (NSApplication.helpMenu). AppKit adds the search field for menu
+     * items to that menu.
+     *
+     * Qt never sets the help menu, so AppKit falls back to looking for a
+     * menu in the menu bar with the title "Help", localized in the
+     * language the application bundle runs in. The bundle is not localized
+     * (no .lproj), the menu titles are translated by Qt: a translated help
+     * menu ("Hilfe", "Aide", ...) is not recognized and has no search
+     * field.
+     */
+    static void setHelpMenu(QMenu* menu);
 };
 
 #endif

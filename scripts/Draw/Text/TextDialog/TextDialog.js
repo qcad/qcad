@@ -57,6 +57,8 @@ function TextDialog(mode) {
     this.actionTextBold = undefined;
     this.actionTextItalic = undefined;
     this.actionTextUnderline = undefined;
+    this.actionTextStrikethrough = undefined;
+    this.actionTextOverline = undefined;
 
     this.actionSubscript = undefined;
     this.actionSuperscript = undefined;
@@ -125,7 +127,7 @@ TextDialog.prototype.show =  function(textDataIn) {
 
     this.actionOk = new QAction(this.dialog);
     this.actionOk.shortcut = new QKeySequence("Ctrl+Return");
-    this.actionOk.triggered.connect(this, this.dialog.accept);
+    this.actionOk.triggered.connect(this.dialog, this.dialog.accept);
     this.dialog.addAction(this.actionOk);
 
     // initialize dialog controls:
@@ -202,6 +204,10 @@ TextDialog.prototype.show =  function(textDataIn) {
 
     this.textEdit.copyAvailable.connect(this.actionCut, this.actionCut.setEnabled);
     this.textEdit.copyAvailable.connect(this.actionCopy, this.actionCopy.setEnabled);
+
+    this.initContextMenu(this.textEdit);
+    this.initContextMenu(this.sourceEdit);
+    this.initSpellCheck();
 
     var cbSimpleText = this.dialog.findChild("SimpleText");
     cbSimpleText.toggled.connect(this, this.simpleTextToggled);
@@ -520,6 +526,353 @@ TextDialog.prototype.show =  function(textDataIn) {
     }
 };
 
+/**
+ * Shows the standard context menu of the given text edit with the QCAD
+ * icons of this dialog instead of the Qt / platform theme icons.
+ */
+TextDialog.prototype.initContextMenu = function(edit) {
+    if (isNull(edit)) {
+        return;
+    }
+
+    var self = this;
+    edit.contextMenuPolicy = Qt.CustomContextMenu;
+    edit.customContextMenuRequested.connect(function(pos) {
+        var menu = edit.createStandardContextMenu();
+        if (isNull(menu)) {
+            return;
+        }
+
+        // object names as set by Qt for the standard actions:
+        var icons = {
+            "edit-undo" : self.actionUndo.icon,
+            "edit-redo" : self.actionRedo.icon,
+            "edit-cut" : self.actionCut.icon,
+            "edit-copy" : self.actionCopy.icon,
+            "edit-paste" : self.actionPaste.icon
+        };
+
+        var actions = menu.actions();
+        var pasteIndex = -1;
+        for (var i=0; i<actions.length; i++) {
+            var icon = icons[actions[i].objectName];
+            if (!isNull(icon)) {
+                actions[i].icon = icon;
+            }
+            if (actions[i].objectName==="edit-paste") {
+                pasteIndex = i;
+            }
+        }
+
+        // rich text edit only: paste clipboard contents without formatting:
+        if (edit===self.textEdit && pasteIndex!==-1) {
+            var actionPastePlain = new QAction(self.actionPaste.icon, qsTr("Paste as Plain Text"), menu);
+            actionPastePlain.objectName = "edit-paste-plain-text";
+            actionPastePlain.setEnabled(!edit.readOnly && !getClipboard().text().isEmpty());
+            actionPastePlain.triggered.connect(function() {
+                var text = getClipboard().text();
+                if (!text.isEmpty()) {
+                    edit.insertPlainText(text);
+                }
+            });
+            if (pasteIndex+1<actions.length) {
+                menu.insertAction(actions[pasteIndex+1], actionPastePlain);
+            }
+            else {
+                menu.addAction(actionPastePlain);
+            }
+        }
+
+        // rich text edit only: spelling suggestions for the word under the
+        // mouse cursor (if the spell checker module is loaded):
+        if (edit===self.textEdit) {
+            self.addSpellCheckActions(menu, edit, pos);
+        }
+
+        menu.exec(QCursor.pos());
+        if (!isDeleted(menu)) {
+            destr(menu);
+        }
+    });
+};
+
+/**
+ * \return True if the spell checker module (qcadspell, QCAD Professional)
+ * is loaded. Without it, this dialog offers no spell checking.
+ */
+TextDialog.hasSpellChecker = function() {
+    return typeof(RSpellHighlighter)!=="undefined" && typeof(RSpellChecker)!=="undefined";
+};
+
+/**
+ * Check spelling as you type: misspelled words in the rich text edit are
+ * underlined with a red wavy line. The underline is not part of the text.
+ * Uses the dictionaries chosen in the spell checker tool (Edit > Spell
+ * Checker) that are installed.
+ */
+TextDialog.prototype.initSpellCheck = function() {
+    if (!TextDialog.hasSpellChecker() || isNull(this.textEdit)) {
+        return;
+    }
+    if (!RSettings.getBoolValue("TextDialog/SpellCheck", true)) {
+        return;
+    }
+    RSpellChecker.activatePreferredDictionaries();
+    RSpellHighlighter.install(this.textEdit);
+};
+
+/**
+ * Adds spelling suggestions and spell checking actions for the word at
+ * the given position to the given context menu of the given text edit.
+ */
+TextDialog.prototype.addSpellCheckActions = function(menu, edit, pos) {
+    if (!TextDialog.hasSpellChecker()) {
+        return;
+    }
+
+    var self = this;
+    var enabled = RSpellHighlighter.isInstalled(edit);
+
+    if (enabled) {
+        // misspelled word at the given position:
+        var range = RSpellHighlighter.getMisspelledRangeAt(edit, pos);
+        var start = -1;
+        var len = 0;
+        if (range.length===2) {
+            start = range[0];
+            len = range[1];
+        }
+
+        if (start!==-1) {
+            var cursor = edit.textCursor();
+            cursor.setPosition(start);
+            cursor.setPosition(start+len, QTextCursor.KeepAnchor);
+            var word = cursor.selectedText();
+
+            // suggestions, actions for the word, separator, standard actions:
+            var actions = menu.actions();
+            var first = actions.length>0 ? actions[0] : undefined;
+            var add = function(action) {
+                if (isNull(first)) {
+                    menu.addAction(action);
+                }
+                else {
+                    menu.insertAction(first, action);
+                }
+                return action;
+            };
+
+            var suggestions = RSpellChecker.suggest(word);
+            if (suggestions.length===0) {
+                var actionNone = add(new QAction(qsTr("No Spelling Suggestions"), menu));
+                actionNone.objectName = "spell-no-suggestions";
+                actionNone.setEnabled(false);
+            }
+            var addSuggestion = function(suggestion) {
+                var a = add(new QAction(suggestion, menu));
+                a.objectName = "spell-suggestion";
+                var font = a.font;
+                font.setBold(true);
+                a.font = font;
+                a.setEnabled(!edit.readOnly);
+                a.triggered.connect(function() {
+                    self.replaceMisspelledWord(edit, start, len, suggestion);
+                });
+            };
+            for (var k=0; k<suggestions.length && k<8; k++) {
+                addSuggestion(suggestions[k]);
+            }
+
+            add(new QAction(menu)).setSeparator(true);
+
+            var actionAdd = add(new QAction(qsTr("Add to Personal Word List"), menu));
+            actionAdd.objectName = "spell-add";
+            actionAdd.triggered.connect(function() {
+                RSpellChecker.addWord(word);
+                RSpellHighlighter.rehighlightAll();
+            });
+
+            var actionIgnore = add(new QAction(qsTr("Ignore All"), menu));
+            actionIgnore.objectName = "spell-ignore-all";
+            actionIgnore.triggered.connect(function() {
+                RSpellChecker.ignoreWord(word);
+                RSpellHighlighter.rehighlightAll();
+            });
+
+            add(new QAction(menu)).setSeparator(true);
+        }
+    }
+
+    menu.addSeparator();
+
+    this.addSpellLanguageMenu(menu, edit);
+
+    var actionToggle = new QAction(qsTr("Check Spelling While Typing"), menu);
+    actionToggle.objectName = "spell-toggle";
+    actionToggle.checkable = true;
+    actionToggle.checked = enabled;
+    actionToggle.triggered.connect(function() {
+        var on = !RSpellHighlighter.isInstalled(edit);
+        RSettings.setValue("TextDialog/SpellCheck", on);
+        if (on) {
+            RSpellChecker.activatePreferredDictionaries();
+            RSpellHighlighter.install(edit);
+        }
+        else {
+            RSpellHighlighter.uninstall(edit);
+        }
+    });
+    menu.addAction(actionToggle);
+};
+
+/**
+ * Adds the sub menu "Spelling Language" to the given context menu of the
+ * given text edit: the languages (dictionaries) used to check the
+ * spelling are checked. Languages that are not installed yet are marked
+ * and are downloaded when they are chosen.
+ */
+TextDialog.prototype.addSpellLanguageMenu = function(menu, edit) {
+    var self = this;
+    var active = RSpellChecker.getActiveDictionaries();
+    var available = RSpellChecker.getAvailableDictionaries();
+
+    // active languages first, then installed ones, then the others:
+    var groups = [[], [], []];
+    for (var i=0; i<available.length; i++) {
+        var code = available[i];
+        if (active.indexOf(code)!==-1) {
+            groups[0].push(code);
+        }
+        else if (RSpellChecker.isInstalled(code)) {
+            groups[1].push(code);
+        }
+        else if (RSpellChecker.isDownloadable(code)) {
+            groups[2].push(code);
+        }
+    }
+
+    var subMenu = new QMenu(qsTr("Spelling Language"), menu);
+    subMenu.objectName = "spell-language-menu";
+
+    var addLanguage = function(code, installed) {
+        var text = RSpellChecker.getDictionaryName(code);
+        if (!installed) {
+            // indicator for languages that are downloaded when chosen:
+            var mb = Math.max(RSpellChecker.getDictionarySize(code) / 1000000.0, 0.1);
+            text += "  \u2193 " + qsTr("Download (%1 MB)").arg(mb.toFixed(1));
+        }
+        // "&" in a name is not a keyboard shortcut:
+        var a = new QAction(text.replace(/&/g, "&&"), subMenu);
+        a.objectName = "spell-language-" + code;
+        a.checkable = true;
+        a.checked = active.indexOf(code)!==-1;
+        if (!installed) {
+            a.toolTip = qsTr("This language is downloaded when it is chosen");
+        }
+        a.triggered.connect(function() {
+            self.toggleSpellLanguage(edit, code);
+        });
+        subMenu.addAction(a);
+    };
+
+    for (var g=0; g<groups.length; g++) {
+        if (g>0 && groups[g].length>0 && !subMenu.isEmpty()) {
+            subMenu.addSeparator();
+        }
+        for (var k=0; k<groups[g].length; k++) {
+            addLanguage(groups[g][k], g<2);
+        }
+    }
+
+    if (subMenu.isEmpty()) {
+        var actionNone = new QAction(qsTr("No Languages Available"), subMenu);
+        actionNone.setEnabled(false);
+        subMenu.addAction(actionNone);
+    }
+
+    var action = menu.addMenu(subMenu);
+    if (!isNull(action)) {
+        action.objectName = "spell-language";
+    }
+};
+
+/**
+ * Switches the given language (dictionary code) on or off for spell
+ * checking. The language is downloaded first if it is not installed.
+ * Switching a language on also switches on check spelling while typing
+ * for the given text edit. The choice is shared with the spell checker
+ * tool (Edit > Spell Checker).
+ */
+TextDialog.prototype.toggleSpellLanguage = function(edit, code) {
+    var codes = RSpellChecker.getActiveDictionaries();
+    var idx = codes.indexOf(code);
+    var switchOn = idx===-1;
+
+    if (!switchOn) {
+        codes.splice(idx, 1);
+    }
+    else {
+        if (!RSpellChecker.isInstalled(code)) {
+            QGuiApplication.setOverrideCursor(new QCursor(Qt.WaitCursor));
+            var ok = RSpellChecker.download(code);
+            QGuiApplication.restoreOverrideCursor();
+            if (!ok) {
+                TextDialog.showSpellLanguageError(
+                    this.dialog,
+                    qsTr("The language '%1' could not be downloaded.").arg(RSpellChecker.getDictionaryName(code))
+                    + "\n" + RSpellChecker.getLastError());
+                return;
+            }
+        }
+        codes.push(code);
+    }
+
+    QGuiApplication.setOverrideCursor(new QCursor(Qt.WaitCursor));
+    var loaded = RSpellChecker.setActiveDictionaries(codes);
+    QGuiApplication.restoreOverrideCursor();
+    if (!loaded) {
+        TextDialog.showSpellLanguageError(this.dialog, RSpellChecker.getLastError());
+    }
+    RSpellChecker.setPreferredDictionaries(RSpellChecker.getActiveDictionaries());
+
+    if (switchOn && !RSpellHighlighter.isInstalled(edit)) {
+        RSettings.setValue("TextDialog/SpellCheck", true);
+        RSpellHighlighter.install(edit);
+    }
+    RSpellHighlighter.rehighlightAll();
+};
+
+/**
+ * Shows the given error message about a spelling language.
+ */
+TextDialog.showSpellLanguageError = function(parent, text) {
+    QMessageBox.warning(parent, qsTr("Spelling Language"), text);
+};
+
+/**
+ * Replaces the given range of the given text edit with the given word
+ * (one undo step). The word keeps the format of the first character of
+ * the replaced range.
+ */
+TextDialog.prototype.replaceMisspelledWord = function(edit, start, len, replacement) {
+    var cursor = edit.textCursor();
+    // format of the first character of the word (the format of a cursor
+    // without selection is that of the character before it):
+    cursor.setPosition(start+1);
+    var format = cursor.charFormat();
+    cursor.beginEditBlock();
+    cursor.setPosition(start);
+    cursor.setPosition(start+len, QTextCursor.KeepAnchor);
+    cursor.insertText(replacement);
+    // apply the format to the inserted word:
+    cursor.setPosition(start);
+    cursor.setPosition(start+replacement.length, QTextCursor.KeepAnchor);
+    cursor.setCharFormat(format);
+    cursor.endEditBlock();
+    cursor.setPosition(start+replacement.length);
+    edit.setTextCursor(cursor);
+};
+
 TextDialog.prototype.setupEditActions = function() {
     var a;
 
@@ -573,6 +926,23 @@ TextDialog.prototype.setupTextActions = function() {
     this.actionTextUnderline.triggered.connect(this, this.textUnderline);
     this.actionTextUnderline.checkable = true;
     this.dialog.findChild("Underline").setDefaultAction(this.actionTextUnderline);
+
+    this.actionTextStrikethrough = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Strikethrough.svg")), qsTr("&Strikethrough"), this.dialog);
+    this.actionTextStrikethrough.shortcut = new QKeySequence("Shift+Ctrl+X");
+    var strikethrough = new QFont();
+    strikethrough.setStrikeOut(true);
+    this.actionTextStrikethrough.font = strikethrough;
+    this.actionTextStrikethrough.triggered.connect(this, this.textStrikethrough);
+    this.actionTextStrikethrough.checkable = true;
+    this.dialog.findChild("Strikethrough").setDefaultAction(this.actionTextStrikethrough);
+
+    this.actionTextOverline = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Overline.svg")), qsTr("&Overline"), this.dialog);
+    var overline = new QFont();
+    overline.setOverline(true);
+    this.actionTextOverline.font = overline;
+    this.actionTextOverline.triggered.connect(this, this.textOverline);
+    this.actionTextOverline.checkable = true;
+    this.dialog.findChild("Overline").setDefaultAction(this.actionTextOverline);
 
     this.actionSubscript = new QAction(new QIcon(autoIconPath(TextDialog.basePath + "/Subscript.svg")), qsTr("&Subscript"), this.dialog);
     this.actionSubscript.shortcut = new QKeySequence("Shift+Ctrl+B");
@@ -831,6 +1201,24 @@ TextDialog.prototype.textUnderline = function() {
 };
 
 /**
+ * Called when user clicks strikethrough button.
+ */
+TextDialog.prototype.textStrikethrough = function() {
+    var fmt = new QTextCharFormat();
+    fmt.setFontStrikeOut(this.actionTextStrikethrough.checked);
+    this.mergeFormatOnWordOrSelection(fmt);
+};
+
+/**
+ * Called when user clicks overline button.
+ */
+TextDialog.prototype.textOverline = function() {
+    var fmt = new QTextCharFormat();
+    fmt.setFontOverline(this.actionTextOverline.checked);
+    this.mergeFormatOnWordOrSelection(fmt);
+};
+
+/**
  * Called when user clicks subscript button.
  */
 TextDialog.prototype.textSubscript = function() {
@@ -984,6 +1372,8 @@ TextDialog.prototype.fontChanged = function(font) {
     this.actionTextBold.setChecked(font.bold());
     this.actionTextItalic.setChecked(font.italic());
     this.actionTextUnderline.setChecked(font.underline());
+    this.actionTextStrikethrough.setChecked(font.strikeOut());
+    this.actionTextOverline.setChecked(font.overline());
 };
 
 /**

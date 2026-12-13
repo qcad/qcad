@@ -44,8 +44,26 @@ PropertyWatcher.prototype.propertyChanged = function(value) {
 
     var typeHint = RS.UnknownType;
 
+    // read-only properties are never changed through the property editor
+    // (controls of read-only properties stay enabled to allow copying the
+    // value, so they can still emit editingFinished, e.g. when Enter is
+    // pressed in a read-only field such as a spline knot value):
+    if (attributes.isReadOnly()) {
+        return;
+    }
+
     // value is a list property (e.g. x coordinate of a vertex of a polyline):
     if (attributes.isList()) {
+        if (isOfType(this.sender, RMathLineEdit)) {
+            // text not edited: don't replace the exact value with the
+            // rounded value that is displayed:
+            if (this.sender.text===this.sender.property("originalText")) {
+                return;
+            }
+            if (!isNull(this.sender.text)) {
+                this.sender.setProperty("originalText", this.sender.text);
+            }
+        }
         var indexControlObjectName =
             PropertyEditorImpl.getIndexControlObjectName(this.propertyType.getPropertyGroupTitle());
         var indexControl = this.propertyEditor.widget.findChild(indexControlObjectName);
@@ -101,7 +119,7 @@ PropertyWatcher.prototype.propertyChanged = function(value) {
 
     // value is number from a math line edit:
     else if (isOfType(this.sender, RMathLineEdit)) {
-        if (this.sender.text===this.sender.originalText) {
+        if (this.sender.text===this.sender.property("originalText")) {
             return;
         }
         if (!isNull(this.sender.text)) {
@@ -119,7 +137,7 @@ PropertyWatcher.prototype.propertyChanged = function(value) {
 
     // value is number from a math combo box:
     else if (isOfType(this.sender, RMathComboBox)) {
-        if (this.sender.currentText===this.sender.originalText) {
+        if (this.sender.currentText===this.sender.property("originalText")) {
             return;
         }
         // note: a combo box has no 'text' property, use currentText:
@@ -170,6 +188,12 @@ IndexWatcher.prototype.indexChanged = function(index) {
     var objectName = PropertyEditorImpl.getControlObjectName(this.propertyType);
     var control = this.propertyEditor.widget.findChild(objectName);
     this.propertyEditor.initNumberControls(objectName, this.propertyType, true, control, index);
+
+    // changing the text of a math line edit resets its text color:
+    // keep read-only values (e.g. spline knots) grayed out:
+    if (this.propertyEditor.getPropertyAttributes(this.propertyType).isReadOnly()) {
+        this.propertyEditor.makeReadOnly(control);
+    }
 
     var indexControlObjectName =
         PropertyEditorImpl.getIndexControlObjectName(this.propertyType.getPropertyGroupTitle());

@@ -35,8 +35,7 @@ ToolBarPreferences.getPreferencesCategory = function() {
  * plugin (e.g. Modern), which implements the button spacing preference.
  */
 ToolBarPreferences.hasStylePlugin = function() {
-    var theme = RSettings.getValue("Theme/ThemeName", undefined);
-    return !isNull(theme) && RPluginLoader.hasPlugin(theme.toUpperCase() + "STYLE");
+    return hasThemeStyle();
 };
 
 ToolBarPreferences.initPreferences = function(pageWidget, calledByPrefDialog, document) {

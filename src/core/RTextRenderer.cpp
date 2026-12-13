@@ -135,8 +135,18 @@ QString RTextRenderer::rxUnderlineStr = "%%[uU]";
 QRegularExpression RTextRenderer::rxUnderline(rxUnderlineStr);
 QString RTextRenderer::escUnderlineStr = "%%u";
 QRegularExpression RTextRenderer::escUnderline(escUnderlineStr);
+// strikethrough toggle in simple text (TEXT, AutoCAD 2015 or later):
+QString RTextRenderer::rxStrikethroughStr = "%%[kK]";
+QRegularExpression RTextRenderer::rxStrikethrough(rxStrikethroughStr);
+QString RTextRenderer::escStrikethroughStr = "%%k";
+QRegularExpression RTextRenderer::escStrikethrough(escStrikethroughStr);
+// overline toggle in simple text (TEXT):
+QString RTextRenderer::rxOverlineStr = "%%[oO]";
+QRegularExpression RTextRenderer::rxOverline(rxOverlineStr);
+QString RTextRenderer::escOverlineStr = "%%o";
+QRegularExpression RTextRenderer::escOverline(escOverlineStr);
 // invalid escape sequence (to replace %%x with "x"):
-QString RTextRenderer::rxNoOpStr = "%%([^uUcCpPdD])";
+QString RTextRenderer::rxNoOpStr = "%%([^uUkKoOcCpPdD])";
 QRegularExpression RTextRenderer::rxNoOp(rxNoOpStr);
 QString RTextRenderer::rxNoOpEndStr = "%%$";
 QRegularExpression RTextRenderer::rxNoOpEnd(rxNoOpEndStr);
@@ -190,10 +200,32 @@ QString rxAllTmp =
     + RTextRenderer::rxPlusMinusStr + "|"
     + RTextRenderer::rxDiameterStr + "|"
     + RTextRenderer::rxUnderlineStr + "|"
+    + RTextRenderer::rxStrikethroughStr + "|"
+    + RTextRenderer::rxOverlineStr + "|"
     + RTextRenderer::rxUnicodeStr + "|"
     + RTextRenderer::rxMifStr + "|"
       // keep at the end as replacing \p first will break \pqc;, etc.
     + RTextRenderer::rxLineFeedStr;
+
+/**
+ * \return CSS style for a span with the given text decorations.
+ * Text decorations in nested spans replace each other, so the complete
+ * state is always set.
+ */
+static QString getTextDecorationStyle(bool underline, bool strikethrough, bool overline) {
+    QStringList l;
+    if (underline) {
+        l.append("underline");
+    }
+    if (strikethrough) {
+        l.append("line-through");
+    }
+    if (overline) {
+        l.append("overline");
+    }
+    QString v = l.isEmpty() ? QString("none") : l.join(" ");
+    return QString("<span style=\"text-decoration:%1;\">").arg(v);
+}
 
 QString RTextRenderer::rxAllStr = "(" + rxAllTmp + ")";
 QString RTextRenderer::rxAllBreakStr = "(" + rxAllTmp + "|" + RTextRenderer::rxOptionalBreakStr + ")";
@@ -242,6 +274,8 @@ void RTextRenderer::renderSimple() {
     bool bold = textData.isBold();
     bool italic = textData.isItalic();
     bool underline = false;
+    bool strikethrough = false;
+    bool overline = false;
     double angle = textData.getAngle();
 
     // degree:
@@ -289,6 +323,8 @@ void RTextRenderer::renderSimple() {
     blockBold.push(bold);
     blockItalic.push(italic);
     blockUnderline.push(underline);
+    blockStrikethrough.push(strikethrough);
+    blockOverline.push(overline);
     useCadFont.push(RFontList::isCadFont(getBlockFont(), getBlockFontFile()));
     openTags.push(QStringList());
 
@@ -300,10 +336,13 @@ void RTextRenderer::renderSimple() {
     double usedHeight = 0.0;
 
     {
-        // handle underlining formats:
+        // handle underlining (%%u), strikethrough (%%k) and overline (%%o) formats:
+        // both are toggles that are switched off at the end of the text:
         bool found = true;
         QList<int> underlineOnOff;
-        QRegularExpression rx(RTextRenderer::rxUnderline);
+        QList<int> strikethroughOnOff;
+        QList<int> overlineOnOff;
+        QRegularExpression rx(RTextRenderer::rxUnderlineStr + "|" + RTextRenderer::rxStrikethroughStr + "|" + RTextRenderer::rxOverlineStr);
 #if QT_VERSION >= 0x050000
         QRegularExpressionMatch match;
         while (found) {
@@ -313,7 +352,16 @@ void RTextRenderer::renderSimple() {
 
             if (i!=-1) {
                 found = true;
-                underlineOnOff.append(i);
+                QChar code = text.at(i+len-1).toLower();
+                if (code==QChar('k')) {
+                    strikethroughOnOff.append(i);
+                }
+                else if (code==QChar('o')) {
+                    overlineOnOff.append(i);
+                }
+                else {
+                    underlineOnOff.append(i);
+                }
                 text.replace(i, len, "");
             }
         }
@@ -325,7 +373,16 @@ void RTextRenderer::renderSimple() {
 
             if (i!=-1) {
                 found = true;
-                underlineOnOff.append(i);
+                QChar code = text.at(i+len-1).toLower();
+                if (code==QChar('k')) {
+                    strikethroughOnOff.append(i);
+                }
+                else if (code==QChar('o')) {
+                    overlineOnOff.append(i);
+                }
+                else {
+                    underlineOnOff.append(i);
+                }
                 text.replace(i, len, "");
             }
         }
@@ -340,6 +397,28 @@ void RTextRenderer::renderSimple() {
             int end = i+1<underlineOnOff.length() ? underlineOnOff[i+1] : maxI + 1;
             fr.length = end - fr.start;
             fr.format = fUnderlined;
+            formats.append(fr);
+        }
+
+        QTextCharFormat fStrikethrough;
+        fStrikethrough.setFontStrikeOut(true);
+        for (int i=0; i<strikethroughOnOff.length(); i+=2) {
+            QTextLayout::FormatRange fr;
+            fr.start = strikethroughOnOff[i];
+            int end = i+1<strikethroughOnOff.length() ? strikethroughOnOff[i+1] : maxI + 1;
+            fr.length = end - fr.start;
+            fr.format = fStrikethrough;
+            formats.append(fr);
+        }
+
+        QTextCharFormat fOverline;
+        fOverline.setFontOverline(true);
+        for (int i=0; i<overlineOnOff.length(); i+=2) {
+            QTextLayout::FormatRange fr;
+            fr.start = overlineOnOff[i];
+            int end = i+1<overlineOnOff.length() ? overlineOnOff[i+1] : maxI + 1;
+            fr.length = end - fr.start;
+            fr.format = fOverline;
             formats.append(fr);
         }
     }
@@ -533,6 +612,10 @@ void RTextRenderer::render() {
     bool bold = textData.isBold();
     bool italic = textData.isItalic();
     bool underline = false;
+    bool strikethrough = false;
+    bool overline = false;
+    // underline / strikethrough / overline state (rich text) outside of the current format block:
+    QStack<QList<bool> > decorationStates;
     double angle = textData.getAngle();
     //RColor color = textData.getColor(true);
 
@@ -632,6 +715,8 @@ void RTextRenderer::render() {
     blockBold.push(bold);
     blockItalic.push(italic);
     blockUnderline.push(underline);
+    blockStrikethrough.push(strikethrough);
+    blockOverline.push(overline);
     useCadFont.push(RFontList::isCadFont(fontName, fontFile));
     openTags.push(QStringList());
 
@@ -739,6 +824,8 @@ void RTextRenderer::render() {
         bool stackedText = false;
         bool fontChange = false;
         bool underlineChange = false;
+        bool strikethroughChange = false;
+        bool overlineChange = false;
         bool colorChange = false;
         bool blockEnd = false;
         bool optionalBreak = false;
@@ -748,7 +835,14 @@ void RTextRenderer::render() {
         if (!formatting.isEmpty()) {
             fontChange = RS::exactMatch(rxFontChangeTtf, formatting) ||
                 RS::exactMatch(rxFontChangeCad, formatting);
-            underlineChange = RS::exactMatch(rxUnderlineChange, formatting);
+            underlineChange = RS::exactMatch(rxUnderlineChange, formatting) ||
+                RS::exactMatch(rxUnderline, formatting);
+            strikethroughChange = RS::exactMatch(rxStrikethroughOn, formatting) ||
+                RS::exactMatch(rxStrikethroughOff, formatting) ||
+                RS::exactMatch(rxStrikethrough, formatting);
+            overlineChange = RS::exactMatch(rxOverlineOn, formatting) ||
+                RS::exactMatch(rxOverlineOff, formatting) ||
+                RS::exactMatch(rxOverline, formatting);
             colorChange = RS::exactMatch(rxColorChangeCustom, formatting) ||
                 RS::exactMatch(rxColorChangeIndex, formatting);
             heightChange = RS::exactMatch(rxHeightChange, formatting);
@@ -780,7 +874,7 @@ void RTextRenderer::render() {
         // reached a new text block that needs to be rendered separately
         // due to line feed, height change, font change, ...:
         if (target==RichText ||
-            lineFeed || paragraphFeed || xFeed || heightChange || underlineChange || stackedText ||
+            lineFeed || paragraphFeed || xFeed || heightChange || underlineChange || strikethroughChange || overlineChange || stackedText ||
             fontChange || colorChange || end ||
             (blockEnd && blockChangedHeightOrFont) ||
             optionalBreak) {
@@ -1376,17 +1470,30 @@ void RTextRenderer::render() {
         // underlined:
         //reg.setPattern(rxUnderline);
         if (RS::exactMatch(rxUnderline, formatting)) {
+            // %%u toggles underlining in MTEXT as well:
+            setBlockUnderline(!getBlockUnderline());
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
             if (target==RichText) {
-                if (!underline) {
-                    richText += QString("<span style=\"text-decoration:underline;\">");
-                    openTags.top().append("span");
-                    underline = true;
-                }
-                else {
-                    richText += QString("<span style=\"text-decoration:none;\">");
-                    openTags.top().append("span");
-                    underline = false;
-                }
+                underline = !underline;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // struck through:
+        if (RS::exactMatch(rxStrikethrough, formatting)) {
+            // %%k toggles strikethrough in MTEXT as well:
+            setBlockStrikethrough(!getBlockStrikethrough());
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                strikethrough = !strikethrough;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
             }
             continue;
         }
@@ -1395,11 +1502,13 @@ void RTextRenderer::render() {
         //reg.setPattern(rxUnderlineOn);
         if (RS::exactMatch(rxUnderlineOn, formatting)) {
             setBlockUnderline(true);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
 
             if (target==RichText) {
-                richText += QString("<span style=\"text-decoration:underline;\">");
-                openTags.top().append("span");
                 underline = true;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
             }
             continue;
         }
@@ -1408,11 +1517,84 @@ void RTextRenderer::render() {
         //reg.setPattern(rxUnderlineOff);
         if (RS::exactMatch(rxUnderlineOff, formatting)) {
             setBlockUnderline(false);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
 
             if (target==RichText) {
-                richText += QString("<span style=\"text-decoration:none;\">");
-                openTags.top().append("span");
                 underline = false;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // overlined:
+        if (RS::exactMatch(rxOverline, formatting)) {
+            // %%o toggles overline in MTEXT as well:
+            setBlockOverline(!getBlockOverline());
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                overline = !overline;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // overline on:
+        if (RS::exactMatch(rxOverlineOn, formatting)) {
+            setBlockOverline(true);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                overline = true;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // overline off:
+        if (RS::exactMatch(rxOverlineOff, formatting)) {
+            setBlockOverline(false);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                overline = false;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // strikethrough on:
+        if (RS::exactMatch(rxStrikethroughOn, formatting)) {
+            setBlockStrikethrough(true);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                strikethrough = true;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
+            }
+            continue;
+        }
+
+        // strikethrough off:
+        if (RS::exactMatch(rxStrikethroughOff, formatting)) {
+            setBlockStrikethrough(false);
+            // make sure the text is rendered before the format block ends:
+            blockChangedHeightOrFont = true;
+
+            if (target==RichText) {
+                strikethrough = false;
+                richText += getTextDecorationStyle(underline, strikethrough, overline);
+                openTags.top().append("span");
             }
             continue;
         }
@@ -1547,6 +1729,9 @@ void RTextRenderer::render() {
             blockBold.push(getBlockBold());
             blockItalic.push(getBlockItalic());
             blockUnderline.push(getBlockUnderline());
+            blockStrikethrough.push(getBlockStrikethrough());
+            blockOverline.push(getBlockOverline());
+            decorationStates.push(QList<bool>() << underline << strikethrough << overline);
             blockHeight.push(getBlockHeight());
             useCadFont.push(getUseCadFont());
             if (target==RichText) {
@@ -1583,6 +1768,19 @@ void RTextRenderer::render() {
             }
             if (!blockUnderline.isEmpty()) {
                 blockUnderline.pop();
+            }
+            if (!blockStrikethrough.isEmpty()) {
+                blockStrikethrough.pop();
+            }
+            if (!blockOverline.isEmpty()) {
+                blockOverline.pop();
+            }
+            // decorations set inside the block end with the block:
+            if (!decorationStates.isEmpty()) {
+                QList<bool> state = decorationStates.pop();
+                underline = state.at(0);
+                strikethrough = state.at(1);
+                overline = state.at(2);
             }
             if (!blockHeight.isEmpty()) {
                 blockHeight.pop();
@@ -1864,6 +2062,8 @@ QList<RPainterPath> RTextRenderer::getPainterPathsForBlockTtf(
     font.setBold(getBlockBold());
     font.setItalic(getBlockItalic());
     font.setUnderline(getBlockUnderline());
+    font.setStrikeOut(getBlockStrikethrough());
+    font.setOverline(getBlockOverline());
 
     // bounding boxes for 1.0 height font:
     QRectF boxA = getCharacterRect(font, 'A');
@@ -2043,6 +2243,8 @@ QList<RPainterPath> RTextRenderer::getPainterPathsForBlockCad(
     QMap<int, double> indexToCursorStart;
     QMap<int, double> indexToCursorEnd;
     QList<int> underlinedIndices;
+    QList<int> strikethroughIndices;
+    QList<int> overlineIndices;
 
     RPainterPath ppBlock;
     preparePathColor(ppBlock, currentColor);
@@ -2075,12 +2277,20 @@ QList<RPainterPath> RTextRenderer::getPainterPathsForBlockCad(
                     currentColor = color;
                     // forced break in underline due to color change:
                     underlinedIndices.append(-1);
+                    strikethroughIndices.append(-1);
+                    overlineIndices.append(-1);
                 }
             }
 
             if (format.start<=i && format.start+format.length>i) {
                 if (format.format.underlineStyle()==QTextCharFormat::SingleUnderline) {
                     underlinedIndices.append(i);
+                }
+                if (format.format.fontStrikeOut()) {
+                    strikethroughIndices.append(i);
+                }
+                if (format.format.fontOverline()) {
+                    overlineIndices.append(i);
                 }
             }
         }
@@ -2123,40 +2333,67 @@ QList<RPainterPath> RTextRenderer::getPainterPathsForBlockCad(
         underlinedIndices.append(-1);
     }
 
+    // whole block is struck through:
+    if (getBlockStrikethrough()) {
+        strikethroughIndices.clear();
+        for (int i=0; i<blockText.length(); i++) {
+            strikethroughIndices.append(i);
+        }
+    }
+
+    if (!strikethroughIndices.isEmpty()) {
+        strikethroughIndices.append(-1);
+    }
+
+    // whole block is overlined:
+    if (getBlockOverline()) {
+        overlineIndices.clear();
+        for (int i=0; i<blockText.length(); i++) {
+            overlineIndices.append(i);
+        }
+    }
+
+    if (!overlineIndices.isEmpty()) {
+        overlineIndices.append(-1);
+    }
+
     //qDebug() << "underlines: " << underlinedIndices;
 
-    RLine line;
-    int lastIndex = -1;
-    for (int i=0; i<underlinedIndices.length(); i++) {
-        int idx = underlinedIndices[i];
+    // add lines for underlined (y=-0.1), struck through (y=0.5) and
+    // overlined (y=1.1) characters:
+    for (int pass=0; pass<3; pass++) {
+        const QList<int>& indices = (pass==0 ? underlinedIndices : (pass==1 ? strikethroughIndices : overlineIndices));
+        double y = (pass==0 ? -0.1 : (pass==1 ? 0.5 : 1.1));
 
-        bool prevUnderlined = lastIndex!=-1 && lastIndex==idx-1;
-        lastIndex = idx;
+        RLine line;
+        int lastIndex = -1;
+        for (int i=0; i<indices.length(); i++) {
+            int idx = indices[i];
 
-        if (!prevUnderlined) {
-            if (line.isValid()) {
-                //qDebug() << "underline: " << line;
-                RPainterPath path;
-                path.moveTo(line.getStartPoint());
-                path.lineTo(line.getEndPoint());
-                path.addOriginalShape(line.clone());
-                preparePathTransform(path, 0.0, 1.0);
-                ppBlock.addPath(path);
-                line = RLine();
+            bool prevMarked = lastIndex!=-1 && lastIndex==idx-1;
+            lastIndex = idx;
+
+            if (!prevMarked) {
+                if (line.isValid()) {
+                    RPainterPath path;
+                    path.moveTo(line.getStartPoint());
+                    path.lineTo(line.getEndPoint());
+                    path.addOriginalShape(line.clone());
+                    preparePathTransform(path, 0.0, 1.0);
+                    ppBlock.addPath(path);
+                    line = RLine();
+                }
+                if (idx!=-1) {
+                    line.setStartPoint(RVector(indexToCursorStart[idx], y));
+                    line.setEndPoint(RVector(indexToCursorEnd[idx], y));
+                }
             }
-            if (idx!=-1) {
-                line.setStartPoint(RVector(indexToCursorStart[idx], -0.1));
-                line.setEndPoint(RVector(indexToCursorEnd[idx], -0.1));
-                //prevUnderlined = true;
+            else {
+                if (idx!=-1) {
+                    line.setEndPoint(RVector(indexToCursorEnd[idx], y));
+                }
             }
         }
-        else {
-            if (idx!=-1) {
-                line.setEndPoint(RVector(indexToCursorEnd[idx], -0.1));
-            }
-        }
-        //qDebug() << "line: " << line;
-        //qDebug() << "cxfScale: " << cxfScale;
     }
 
     ret.append(ppBlock);
@@ -2176,6 +2413,8 @@ QList<RPainterPath> RTextRenderer::getPainterPathsForBlockCad(
     RTextLayout tl(ret, currentColor);
     QFont font1 = getBlockFont();
     font1.setUnderline(getBlockUnderline());
+    font1.setStrikeOut(getBlockStrikethrough());
+    font1.setOverline(getBlockOverline());
     tl.layout = QSharedPointer<QTextLayout>(new QTextLayout(blockText, font1));
     tl.height = getBlockHeight();
     textLayouts.append(tl);
@@ -2231,6 +2470,8 @@ QRectF RTextRenderer::getCharacterRect(const QFont& font, const QChar& ch) const
     QFont font1(font);
     font1.setPointSizeF(100.0);
     font1.setUnderline(false);
+    font1.setStrikeOut(false);
+    font1.setOverline(false);
 
     QTextLayout layout;
     layout.setFont(font1);

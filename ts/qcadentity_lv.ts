@@ -406,7 +406,7 @@
         <location filename="../src/entity/RHatchEntity.cpp" line="-19"/>
         <location line="+1"/>
         <source>Origin</source>
-        <translation>Izcelsme</translation>
+        <translation>Sākumpunkts</translation>
     </message>
     <message>
         <location line="+2"/>

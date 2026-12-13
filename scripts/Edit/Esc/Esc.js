@@ -28,6 +28,9 @@ Esc.prototype = new Edit();
 Esc.prototype.beginEvent = function() {
     Edit.prototype.beginEvent.call(this);
 
+    // remove highlighting of locations linked from the command line history:
+    ViewLink.clear(this.getDocumentInterface());
+
     var returnFocus = false;
 
     var appWin = EAction.getMainWindow();

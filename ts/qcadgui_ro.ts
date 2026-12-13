@@ -34,7 +34,12 @@
 <context>
     <name>RColorCombo</name>
     <message>
-        <location filename="../src/gui/RColorCombo.cpp" line="+162"/>
+        <location filename="../src/gui/RColorCombo.cpp" line="+48"/>
+        <source>Default</source>
+        <translation>Implicit</translation>
+    </message>
+    <message>
+        <location line="+219"/>
         <source>Custom</source>
         <translation>Personalizat</translation>
     </message>

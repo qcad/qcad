@@ -67,13 +67,7 @@ HatchFromSelection.prototype.beginEvent = function() {
     var hatchData = HatchFromSelection.createHatchData(doc, selectedIds);
 
     if (isNull(hatchData)) {
-        this.updatePreview();
-        di.keepPreview();
-        EAction.handleUserWarning(
-                    qsTr("Loop not closed at point %1/%2.")
-                    .arg(isNull(HatchFromSelection.connectionPoint) ? "?" : HatchFromSelection.connectionPoint.x)
-                    .arg(isNull(HatchFromSelection.connectionPoint) ? "?" : HatchFromSelection.connectionPoint.y),
-                    true);
+        HatchFromSelection.reportOpenLoop(di);
         this.terminate();
         return;
     }
@@ -98,23 +92,22 @@ HatchFromSelection.prototype.beginEvent = function() {
     this.terminate();
 };
 
-HatchFromSelection.prototype.getAuxPreview = function() {
-    if (!isValidVector(HatchFromSelection.errorPoint)) {
-        return undefined;
+/**
+ * Reports the point at which the last loop could not be closed
+ * (HatchFromSelection.errorPoint, see createHatchData): the point is
+ * highlighted in the graphics views and shown in the command line history
+ * as link which highlights the point again (see ViewLink).
+ */
+HatchFromSelection.reportOpenLoop = function(di) {
+    var pos = HatchFromSelection.errorPoint;
+    if (!isValidVector(pos)) {
+        pos = HatchFromSelection.connectionPoint;
     }
 
-    var ret = [];
-
-    var view = EAction.getGraphicsView();
-    if (isNull(view)) {
-        return undefined;
-    }
-
-    var radius = view.mapDistanceFromView(10.0);
-
-    ret.push(new RCircle(HatchFromSelection.errorPoint, radius));
-
-    return ret;
+    ViewLink.highlightPosition(pos, di);
+    EAction.handleUserWarning(
+        ViewLink.message(qsTr("Loop not closed at point %1."), ViewLink.position(pos, undefined, di)),
+        false);
 };
 
 /**
@@ -320,6 +313,8 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
         hatchData.addBoundary(shape);
     }
     var currentShape = shape;
+    var firstShape = shape;
+    var shapeCount = 1;
     var loopStartPoint = shape.getStartPoint();
 
     // find connected entities:
@@ -371,6 +366,7 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
                     hatchData.addBoundary(shape);
                 }
                 currentShape = shape;
+                shapeCount++;
                 done2 = false;
                 //qDebug("Hatch: next loop shape: ", shape, epConnects ? " (reversed)" : "");
                 break;
@@ -386,6 +382,20 @@ HatchFromSelection.traverse = function(hatchData, candidates, index, traversed) 
         hatchData.cancelLoop();
         //qDebug("start does not connect to end by: ", HatchFromSelection.connectionPoint.getDistanceTo(loopStartPoint));
         return false;
+    }
+
+    if (shapeCount===1) {
+        // loop of one single open shape: the end point is within the
+        // tolerance of its own start point.
+        // a line or a shape shorter than the tolerance (stray, tiny
+        // leftover) does not enclose an area: safe to ignore.
+        // such degenerate loops cannot be stored in DXF / DWG files.
+        if (isLineShape(firstShape) ||
+            (isFunction(firstShape.getLength) && firstShape.getLength()<=HatchFromSelection.tolerance)) {
+
+            hatchData.cancelLoop();
+            return true;
+        }
     }
 
     return true;

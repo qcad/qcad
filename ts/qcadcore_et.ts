@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>Kihi järgi</translation>
     </message>
@@ -325,7 +325,7 @@
         <translation>Väline viide</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>Avastatud ringikujuline (rekursiivne) plokiviitamine:</translation>
     </message>
@@ -590,13 +590,13 @@
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Right</source>
-        <translation>Õigus</translation>
+        <translation>Parempoolne</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Ülemine</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -790,7 +790,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Alignment</source>
-        <translation>Kohandamine</translation>
+        <translation>Joondus</translation>
     </message>
     <message>
         <location line="-1"/>

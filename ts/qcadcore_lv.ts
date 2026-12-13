@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>Pēc slāņa</translation>
     </message>
@@ -260,7 +260,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Origin</source>
-        <translation>Izcelsme</translation>
+        <translation>Sākumpunkts</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -325,7 +325,7 @@
         <translation>Ārējā atsauce</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>Atklāta cirkulāra (rekursīva) bloka atsauce:</translation>
     </message>
@@ -590,13 +590,13 @@
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Right</source>
-        <translation>Tiesības</translation>
+        <translation>Labā</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../src/core/RLayout.cpp" line="+1"/>
         <source>Top</source>
-        <translation>Top</translation>
+        <translation>Augša</translation>
     </message>
     <message>
         <location line="+2"/>

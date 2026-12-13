@@ -38,7 +38,7 @@
         <item>
          <widget class="QLineEdit" name="Path">
           <property name="SettingsGroup" stdset="0">
-           <string>OpenFile</string>
+           <string notr="true">OpenFile</string>
           </property>
          </widget>
         </item>
@@ -48,7 +48,7 @@
            <string>Choose Folder</string>
           </property>
           <property name="SettingsGroup" stdset="0">
-           <string>OpenFile</string>
+           <string notr="true">OpenFile</string>
           </property>
          </widget>
         </item>
@@ -63,7 +63,7 @@
          <string>Always use this folder</string>
         </property>
         <property name="SettingsGroup" stdset="0">
-         <string>OpenFile</string>
+         <string notr="true">OpenFile</string>
         </property>
        </widget>
       </item>

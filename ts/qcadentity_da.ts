@@ -465,7 +465,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Text Position</source>
-        <translation>Tekst Position</translation>
+        <translation>Tekstposition</translation>
     </message>
     <message>
         <location line="+3"/>

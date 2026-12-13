@@ -206,7 +206,7 @@
     <message>
         <location line="+65"/>
         <source>Hatch Patterns</source>
-        <translation>Štrichuotės šablonai</translation>
+        <translation>Brūkšniavimo šablonai</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -226,7 +226,7 @@
     <message>
         <location line="+6"/>
         <source>Icons</source>
-        <translation>Ikonos</translation>
+        <translation>Piktogramos</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -290,7 +290,7 @@
         <translation>Brėžinio nuostatos</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Taikyti nuostatas</translation>
     </message>
@@ -1222,7 +1222,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location line="+6"/>
         <source>Prevent white on white / black on black export</source>
-        <translation>Užkirskite kelią baltai baltai / juodai juodai eksportui</translation>
+        <translation>Neleisti eksportuoti balto ant balto / juodo ant juodo</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1571,7 +1571,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location filename="../scripts/Widgets/CadToolBar/PreferencesPage.ui" line="+20"/>
         <source>Icon size:</source>
-        <translation>Ikonos dydis:</translation>
+        <translation>Piktogramos dydis:</translation>
     </message>
     <message>
         <location line="+71"/>
@@ -1609,7 +1609,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location line="+4"/>
         <source>Icon View</source>
-        <translation>Ikonos vaizdas</translation>
+        <translation>Piktogramų rodinys</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -1626,7 +1626,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location filename="../scripts/Widgets/CadToolMatrix/PreferencesPage.ui" line="+17"/>
         <source>Icon size:</source>
-        <translation>Ikonos dydis:</translation>
+        <translation>Piktogramos dydis:</translation>
     </message>
     <message>
         <location line="+96"/>
@@ -1673,12 +1673,12 @@ Ar norite jį atkurti?</translation>
     <message>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdatesInit.js" line="+6"/>
         <source>Check for &amp;Updates...</source>
-        <translation>Patikrinkite, ar yra atnaujinimų...</translation>
+        <translation>Tikrinti, ar yra &amp;atnaujinimų...</translation>
     </message>
     <message>
         <location filename="../scripts/Help/CheckForUpdates/CheckForUpdatesDialog.ui" line="+53"/>
         <source>Automatically check for updates</source>
-        <translation>Automatiškai tikrinkite, ar yra atnaujinimų</translation>
+        <translation>Automatiškai tikrinti, ar yra atnaujinimų</translation>
     </message>
 </context>
 <context>
@@ -2188,7 +2188,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location line="+6"/>
         <source>Full color</source>
-        <translation>Visas spalvotas</translation>
+        <translation>Visos spalvos</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -2242,7 +2242,7 @@ Ar norite jį atkurti?</translation>
         <translation>Komandų, parinkčių ir pranešimų istorija</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Netinkama reikšmė:</translation>
     </message>
@@ -2345,7 +2345,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location filename="../scripts/View/CommandLineFocus/CommandLineFocusInit.js" line="+2"/>
         <source>&amp;Focus on Command Line</source>
-        <translation>Dėmesys komandinei eilutei</translation>
+        <translation>&amp;Fokusuoti komandinę eilutę</translation>
     </message>
 </context>
 <context>
@@ -2620,7 +2620,7 @@ Ar norite jį atkurti?</translation>
         <translation>Perkelti objektą į norimą vietą</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Perkelti atskaitos tašką</translation>
     </message>
@@ -2635,7 +2635,7 @@ Ar norite jį atkurti?</translation>
         <translation>Perkelti objektą</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Redaguoti bloką &quot;%1&quot;&lt;br&gt;Kai baigsite, pasirinkite &lt;i&gt;Blokas &gt; Grįžti į pagrindinį brėžinį&lt;/i&gt;</translation>
     </message>
@@ -3129,7 +3129,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location line="+10"/>
         <source>Don&apos;t show this warning again</source>
-        <translation>Daugiau nerodykite šio įspėjimo</translation>
+        <translation>Daugiau nerodyti šio įspėjimo</translation>
     </message>
 </context>
 <context>
@@ -3200,7 +3200,7 @@ Ar norite jį atkurti?</translation>
     <message>
         <location line="+8"/>
         <source>Keep proportions</source>
-        <translation>Išlaikykite proporcijas</translation>
+        <translation>Išlaikyti proporcijas</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -4292,7 +4292,7 @@ jau yra sąraše.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Atgal</translation>
     </message>
@@ -5274,7 +5274,7 @@ jau yra sąraše.</translation>
         <translation>Failas</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Formatas:</translation>
@@ -5883,7 +5883,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+7"/>
         <source>Highlight (and raise) images within range</source>
-        <translation>Išryškinkite (ir pakelkite) vaizdus, esančius diapazone</translation>
+        <translation>Išryškinti (ir iškelti) vaizdus diapazone</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5898,7 +5898,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="-109"/>
         <source>Highlight entity within range</source>
-        <translation>Išryškinkite objektą, esantį diapazone</translation>
+        <translation>Išryškinti objektą diapazone</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/AppPreferences/GraphicsViewPreferences/GridPreferences/PreferencesPage.ui" line="+34"/>
@@ -5968,7 +5968,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+3"/>
         <source>Use system cursors</source>
-        <translation>Naudokite sistemos žymeklius</translation>
+        <translation>Naudoti sistemos žymeklius</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -5998,7 +5998,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+29"/>
         <source>Prevent white on white / black on black display</source>
-        <translation>Užkirskite kelią baltai baltai / juodai juodai rodomam vaizdui</translation>
+        <translation>Neleisti rodyti balto ant balto / juodo ant juodo</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -6048,12 +6048,12 @@ jau yra sąraše.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rodymui eilėje laikomi kadrai:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kadrų skaičius, kurį RHI grafikos vaizdas gali laikyti eilėje rodymui (macOS). 2 kadrai: vaizdas seka pelę su mažesne delsa. 3 kadrai: mažiau praleistų kadrų, jei vaizdo plokštė yra lėta, palyginti su brėžinio sudėtingumu.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6063,7 +6063,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+7"/>
         <source>Use full resolution for Retina / high resolution display</source>
-        <translation>Naudokite visą skiriamąją gebą &quot;Retina&quot; / didelės skiriamosios gebos ekranui</translation>
+        <translation>Naudoti visą skyrą „Retina“ / didelės skyros ekrane</translation>
     </message>
     <message>
         <location line="+596"/>
@@ -6414,7 +6414,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="-330"/>
         <source>Limit zoom and scroll to prevent overflows</source>
-        <translation>Apribokite priartinimą ir slinkimą, kad išvengtumėte perpildymo</translation>
+        <translation>Riboti mastelio keitimą ir slinkimą, kad būtų išvengta perpildymo</translation>
     </message>
     <message>
         <location line="+444"/>
@@ -6434,12 +6434,12 @@ jau yra sąraše.</translation>
     <message>
         <location line="+7"/>
         <source>Touch panning speed:</source>
-        <translation>Lietimo panoramavimo greitis:</translation>
+        <translation>Slinkimo lietimu greitis:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Panning threshold (px):</source>
-        <translation>Panoramavimo slenkstis (px):</translation>
+        <translation>Slinkimo slenkstis (px):</translation>
     </message>
     <message>
         <location line="+327"/>
@@ -6473,12 +6473,12 @@ jau yra sąraše.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (mažesnė delsa)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (sklandžiau esant didelei apkrovai)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6594,12 +6594,12 @@ jau yra sąraše.</translation>
         <translation>Nepasirinkta jokia riba.</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Kilpa neužsidaro taške %1/%2.</translation>
+        <location line="+53"/>
+        <source>Loop not closed at point %1.</source>
+        <translation>Kilpa neužsidaro taške %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
         <translation>Kiekvienas ribos elementas turi būti linija, lankas, apskritimas, elipsės lankas, elipsė, polilinija arba splainas. Rasta:</translation>
     </message>
@@ -6721,7 +6721,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+23"/>
         <source>Keep proportions</source>
-        <translation>Išlaikykite proporcijas</translation>
+        <translation>Išlaikyti proporcijas</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8234,7 +8234,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/LanguagePreferences/PreferencesPage.ui" line="+20"/>
         <source>Language of user interface:</source>
-        <translation>Vartotojo sąsajos kalba:</translation>
+        <translation>Naudotojo sąsajos kalba:</translation>
     </message>
 </context>
 <context>
@@ -8577,7 +8577,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+18"/>
         <source>Use fixed length for line</source>
-        <translation>Naudokite fiksuotą linijos ilgį</translation>
+        <translation>Naudoti fiksuotą linijos ilgį</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8587,7 +8587,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+24"/>
         <source>Use fixed angle for line</source>
-        <translation>Naudokite fiksuotą kampą linijai</translation>
+        <translation>Naudoti fiksuotą linijos kampą</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9260,7 +9260,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Modify/Mirror/PreferencesPage.ui" line="+17"/>
         <source>Use dialog for tool options</source>
-        <translation>Naudokite dialogo langą įrankio parinktims</translation>
+        <translation>Naudoti dialogo langą įrankio parinktims</translation>
     </message>
 </context>
 <context>
@@ -9283,7 +9283,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -9626,7 +9626,7 @@ jau yra sąraše.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Atidaromas brėžinys:</translation>
     </message>
@@ -9676,7 +9676,7 @@ jau yra sąraše.</translation>
         <translation>Formatas:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Be pavadinimo %1</translation>
     </message>
@@ -9782,11 +9782,21 @@ jau yra sąraše.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Atidaryti</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Failų atidarymo aplankas</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Importo filtrų nerasta. Nutraukiama...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Atidaryti brėžinį</translation>
     </message>
@@ -10635,7 +10645,7 @@ jau yra sąraše.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10697,7 +10707,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+205"/>
         <source>Use auto measurement</source>
-        <translation>Naudokite automatinį matavimą</translation>
+        <translation>Naudoti automatinį matavimą</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -11066,7 +11076,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Modify/Rotate/PreferencesPage.ui" line="+17"/>
         <source>Use dialog for tool options</source>
-        <translation>Naudokite dialogo langą įrankio parinktims</translation>
+        <translation>Naudoti dialogo langą įrankio parinktims</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Rotate/Rotate.ui" line="+17"/>
@@ -11147,7 +11157,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11195,7 +11205,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11390,18 +11400,20 @@ jau yra sąraše.</translation>
 <context>
     <name>SaveAs</name>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Failas</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Atidaryti / išsaugoti</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Išsaugoti</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Eksporto filtrų nerasta. Nutraukiama...</translation>
     </message>
@@ -11416,7 +11428,7 @@ jau yra sąraše.</translation>
         <translation>Išsaugoti kaip...</translation>
     </message>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Failų dialogo langas</translation>
     </message>
@@ -11424,6 +11436,31 @@ jau yra sąraše.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Naudoti sistemos failo dialogo langą</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Aplankas</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Failų atidarymo aplankas:</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Choose Folder</source>
+        <translation>Pasirinkite aplanką</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Jei nepažymėta, paskutinis failui atidaryti naudotas aplankas įsimenamas automatiškai</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Visada naudoti šį aplanką</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11441,7 +11478,7 @@ jau yra sąraše.</translation>
         <translation>DXF/DWG eilučių atkodavimas kaip UTF-8 (eksperimentinis)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Įrašymas</translation>
     </message>
@@ -11463,7 +11500,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+14"/>
         <source>(empty for username)</source>
-        <translation>(tuščias vartotojo vardas)</translation>
+        <translation>(jei tuščia, naudojamas naudotojo vardas)</translation>
     </message>
 </context>
 <context>
@@ -11507,7 +11544,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Modify/Scale/PreferencesPage.ui" line="+17"/>
         <source>Use dialog for tool options</source>
-        <translation>Naudokite dialogo langą įrankio parinktims</translation>
+        <translation>Naudoti dialogo langą įrankio parinktims</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Scale/Scale.ui" line="+17"/>
@@ -11576,7 +11613,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -12045,7 +12082,7 @@ jau yra sąraše.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Bent du taškai yra vienodi.</translation>
@@ -12650,12 +12687,12 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPoints.js" line="+60"/>
         <source>First control point</source>
-        <translation>Pirmasis kontrolės taškas</translation>
+        <translation>Pirmasis valdymo taškas</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Next control point</source>
-        <translation>Kitas kontrolinis taškas</translation>
+        <translation>Kitas valdymo taškas</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPointsInit.js" line="+2"/>
@@ -12665,7 +12702,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+3"/>
         <source>Draw spline from control points</source>
-        <translation>Brėžti splainą iš kontrolinių taškų</translation>
+        <translation>Brėžti splainą iš valdymo taškų</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Spline/SplineControlPoints/SplineControlPoints.ui" line="+23"/>
@@ -12943,7 +12980,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+10"/>
         <source>Use reduced selection of fonts:</source>
-        <translation>Naudokite mažesnį šriftų pasirinkimą:</translation>
+        <translation>Naudoti sumažintą šriftų pasirinkimą:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -13057,12 +13094,63 @@ jau yra sąraše.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
         <source>Default value:</source>
         <translation>Numatytoji reikšmė:</translation>
     </message>
     <message>
-        <location line="+275"/>
+        <location line="+312"/>
+        <source>Paste as Plain Text</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
+        <source>No Spelling Suggestions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Add to Personal Word List</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Ignore All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Check Spelling While Typing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <location line="+95"/>
+        <source>Spelling Language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-87"/>
+        <source>Download (%1 MB)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>This language is downloaded when it is chosen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>No Languages Available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+34"/>
+        <source>The language &apos;%1&apos; could not be downloaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+57"/>
         <source>&amp;Undo</source>
         <translation>&amp;Atšaukti</translation>
     </message>
@@ -13089,20 +13177,30 @@ jau yra sąraše.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Paryškinta</translation>
+        <translation>Pa&amp;ryškinta</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursyvu</translation>
+        <translation>&amp;Kursyvu</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Underline</source>
-        <translation>Pabraukti</translation>
+        <translation>Pa&amp;braukti</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Perbraukti</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Linija viršuje</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>&amp;Apatinis indeksas</translation>
     </message>
@@ -13122,12 +13220,12 @@ jau yra sąraše.</translation>
         <translation>Specialieji simboliai...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Kiti...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Laipsnis</translation>
     </message>
@@ -13279,7 +13377,7 @@ jau yra sąraše.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Įterpti simbolį...</translation>
     </message>
@@ -13416,9 +13514,24 @@ jau yra sąraše.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
-        <translation>Vartotojo sąsajos tema:</translation>
+        <translation>Naudotojo sąsajos tema:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Rodo mygtukus, įvesties laukus, sąrašus ir kitus valdiklius operacinės sistemos, o ne numatytosios temos stiliumi</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Naudoti operacinės sistemos valdiklius</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Spalvos</translation>
     </message>
 </context>
 <context>
@@ -13433,6 +13546,121 @@ jau yra sąraše.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Lango fonas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Įrankių juostos ir būsenos juosta</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Sąrašai ir įvesties laukai</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Kas antra eilutė</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Tekstas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Antrinis tekstas ir piktogramos</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Būsenos juostos tekstas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Užuominos, vienetai ir spartieji klavišai</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Neaktyvus tekstas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Skiriamosios linijos</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Rėmeliai</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Akcentas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Akcentas (užvedus)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Akcentas (paspaudus)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Pasirinkimas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Pasirinkimo rėmelis</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Paryškinimas užvedus</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Paryškinimas paspaudus</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Paaiškinimo fonas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Paaiškinimo tekstas</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Šviesus režimas:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Tamsus režimas:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Parinkti pasirinktinę spalvą</translation>
     </message>
 </context>
 <context>
@@ -13512,7 +13740,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/ToolBarPreferences/PreferencesPage.ui" line="+19"/>
         <source>Icon size:</source>
-        <translation>Ikonos dydis:</translation>
+        <translation>Piktogramos dydis:</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -13567,7 +13795,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/View/ToolMatrixFocus/ToolMatrixFocusInit.js" line="+2"/>
         <source>&amp;Focus on Tool Matrix</source>
-        <translation>Dėmesys įrankių matricai</translation>
+        <translation>&amp;Fokusuoti įrankių matricą</translation>
     </message>
 </context>
 <context>
@@ -13627,7 +13855,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Modify/Translate/PreferencesPage.ui" line="+17"/>
         <source>Use dialog for tool options</source>
-        <translation>Naudokite dialogo langą įrankio parinktims</translation>
+        <translation>Naudoti dialogo langą įrankio parinktims</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Translate/Translate.ui" line="+17"/>
@@ -13665,7 +13893,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -13725,7 +13953,7 @@ jau yra sąraše.</translation>
     <message>
         <location filename="../scripts/Modify/TranslateRotate/PreferencesPage.ui" line="+17"/>
         <source>Use dialog for tool options</source>
-        <translation>Naudokite dialogo langą įrankio parinktims</translation>
+        <translation>Naudoti dialogo langą įrankio parinktims</translation>
     </message>
 </context>
 <context>
@@ -13748,7 +13976,7 @@ jau yra sąraše.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Keep original</source>
-        <translation>Išlaikykite originalą</translation>
+        <translation>Išlaikyti originalą</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -13863,26 +14091,6 @@ jau yra sąraše.</translation>
         <source>Light</source>
         <translation>Šviesi</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Šie nustatymai daro įtaką &quot;QCAD&quot; naudotojo sąsajos raiškai ir masteliui. Šias nuostatas galima koreguoti, jei kyla problemų su &quot;QCAD&quot; naudotojo sąsaja, pavyzdžiui, labai didelės arba labai mažos piktogramos ar teksto etiketės.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatinis ekrano mastelio koeficientas</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Įjungti didelio DPI mastelio keitimą</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Mastelio koeficientas:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13895,7 +14103,12 @@ jau yra sąraše.</translation>
     <message>
         <location line="+0"/>
         <source>User Interface</source>
-        <translation>Vartotojo sąsaja</translation>
+        <translation>Naudotojo sąsaja</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Išvaizdą nustato dabartinė tema.</translation>
     </message>
 </context>
 <context>
@@ -14188,7 +14401,7 @@ jau yra sąraše.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Atkurti numatytąsias nuostatas</translation>
     </message>
@@ -14842,12 +15055,12 @@ jau yra sąraše.</translation>
     <message>
         <location line="+2"/>
         <source>Angular Dimensions (2 Lines)</source>
-        <translation>Kampiniai matmenys (2 eilutės)</translation>
+        <translation>Kampiniai matmenys (2 linijos)</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Angular Dimension (2 Lines)</source>
-        <translation>Kampinis matmuo (2 eilutės)</translation>
+        <translation>Kampinis matmuo (2 linijos)</translation>
     </message>
     <message>
         <location line="+2"/>

@@ -1,0 +1,26 @@
+/*
+Classic Dark theme
+
+Native controls of the operating system, always in dark mode.
+
+IconPostfix:inverse
+Appearance:dark
+*/
+
+/*
+Tool buttons in tool bars: no border unless checked (pressed in), as in
+QCAD versions before 27.
+The transparent border keeps unchecked buttons at the same size as checked
+ones, so nothing moves when a button is checked / unchecked.
+Buttons of the CAD tool bar are not direct children of a tool bar and keep
+their borders.
+*/
+QToolBar > QToolButton {
+  border: 1px solid transparent;
+}
+
+QToolBar > QToolButton:checked {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background-color: #555555;
+}

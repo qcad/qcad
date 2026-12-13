@@ -290,7 +290,7 @@
         <translation>Tegningspreferanser</translation>
     </message>
     <message>
-        <location line="+407"/>
+        <location line="+412"/>
         <source>Apply preferences</source>
         <translation>Bruk preferanser</translation>
     </message>
@@ -2116,7 +2116,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Window/CloseAll/CloseAllInit.js" line="+2"/>
         <source>&amp;Close All</source>
-        <translation>Lukk Alle</translation>
+        <translation>&amp;Lukk alle</translation>
     </message>
 </context>
 <context>
@@ -2240,7 +2240,7 @@ Do you wish to recover it?</source>
         <translation>Historikk over kommandoer, alternativer og meldinger</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+227"/>
         <source>Invalid value:</source>
         <translation>Ugyldig verdi:</translation>
     </message>
@@ -2618,7 +2618,7 @@ Do you wish to recover it?</source>
         <translation>Flytt entiteten til ønsket sted</translation>
     </message>
     <message>
-        <location line="+416"/>
+        <location line="+434"/>
         <source>Move Reference Point</source>
         <translation>Flytt referansepunkt</translation>
     </message>
@@ -2633,7 +2633,7 @@ Do you wish to recover it?</source>
         <translation>Flytt entitet</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+129"/>
         <source>Editing block &quot;%1&quot;&lt;br&gt;Choose &lt;i&gt;Block &gt; Return to Main Drawing&lt;/i&gt; when done</source>
         <translation>Redigerer blokk &quot;%1&quot;&lt;br&gt;Velg &lt;i&gt;Blokk &gt; Gå tilbake til hovedtegningen&lt;/i&gt; når du er ferdig</translation>
     </message>
@@ -3177,7 +3177,7 @@ Do you wish to recover it?</source>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/DimensionSettings/PreferencesPage.ui" line="+29"/>
         <source>Dimension Style</source>
-        <translation>Dimensjon Stil</translation>
+        <translation>Dimensjonsstil</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3267,7 +3267,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+13"/>
         <source>Number Format</source>
-        <translation>Nummer Format</translation>
+        <translation>Tallformat</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -4288,7 +4288,7 @@ er allerede i listen.</translation>
 <context>
     <name>EAction</name>
     <message>
-        <location filename="../scripts/EAction.js" line="+64"/>
+        <location filename="../scripts/EAction.js" line="+65"/>
         <source>Back</source>
         <translation>Tilbake</translation>
     </message>
@@ -4618,7 +4618,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+7"/>
         <source>Start parameter</source>
-        <translation>Start parameter</translation>
+        <translation>Startparameter</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4875,7 +4875,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/DrawExamples/ExDrawColors/ExDrawColors.js" line="+66"/>
         <source>Draw &amp;Colors</source>
-        <translation>Tegne farger</translation>
+        <translation>Tegn &amp;farger</translation>
     </message>
 </context>
 <context>
@@ -5134,7 +5134,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+67"/>
         <source>&amp;Transaction Listener</source>
-        <translation>Transaksjon Lytter</translation>
+        <translation>&amp;Transaksjonslytter</translation>
     </message>
 </context>
 <context>
@@ -5269,7 +5269,7 @@ er allerede i listen.</translation>
         <translation>Fil</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+115"/>
         <location line="+76"/>
         <source>Format:</source>
         <translation>Format:</translation>
@@ -5557,17 +5557,17 @@ er allerede i listen.</translation>
     <message>
         <location line="+3"/>
         <source>FlexPainter Beta 0.42e © CVH 2020 </source>
-        <translation>FlexPainter Beta 0.42e © CVH 2020</translation>
+        <translation>FlexPainter Beta 0.42e © CVH 2020 </translation>
     </message>
     <message>
         <location line="+272"/>
         <source>Document Units.</source>
-        <translation>Dokument enheter.</translation>
+        <translation>Dokumentenheter.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>#Undefined#</source>
-        <translation>#Udefinert</translation>
+        <translation>#Udefinert#</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -6043,12 +6043,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+28"/>
         <source>Frames queued for display:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilder i kø for visning:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Number of frames the RHI graphics view can queue for display (macOS). 2 frames: the view follows the mouse with less delay. 3 frames: fewer dropped frames if the graphics card is slow compared to the drawing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Antall bilder RHI-grafikkvisningen kan legge i kø for visning (macOS). 2 bilder: visningen følger musen med mindre forsinkelse. 3 bilder: færre tapte bilder hvis grafikkortet er tregt i forhold til tegningen.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6378,7 +6378,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+12"/>
         <source>Zoom box border:</source>
-        <translation>Zoom boksens kant:</translation>
+        <translation>Zoomboksens kant:</translation>
     </message>
 </context>
 <context>
@@ -6468,12 +6468,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+32"/>
         <source>2 (lower latency)</source>
-        <translation type="unfinished"></translation>
+        <translation>2 (lavere forsinkelse)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 (smoother under heavy load)</source>
-        <translation type="unfinished"></translation>
+        <translation>3 (jevnere ved høy belastning)</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -6586,17 +6586,17 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelection.js" line="+56"/>
         <source>No boundary selected.</source>
-        <translation>Ingen grense valgt.</translation>
+        <translation>Ingen avgrensning valgt.</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <source>Loop not closed at point %1/%2.</source>
-        <translation>Sløyfe ikke lukket ved punkt %1/%2.</translation>
+        <location line="+53"/>
+        <source>Loop not closed at point %1.</source>
+        <translation>Sløyfe ikke lukket ved punkt %1.</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+53"/>
         <source>Each boundary entity must be a line, arc, circle, ellipse arc, ellipse, polyline or spline. Found:</source>
-        <translation>Hver grenseenhet må være en linje, bue, sirkel, ellipsebue, ellipse, polylinje eller spline. Funnet:</translation>
+        <translation>Hver avgrensningsenhet må være en linje, bue, sirkel, ellipsebue, ellipse, polylinje eller spline. Funnet:</translation>
     </message>
     <message>
         <location filename="../scripts/Draw/Hatch/HatchFromSelection/HatchFromSelectionInit.js" line="+2"/>
@@ -6606,7 +6606,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+4"/>
         <source>Create hatch or solid fill from selected boundary</source>
-        <translation>Opprett skravering eller solid fyll fra valgt grense</translation>
+        <translation>Opprett skravering eller solid fyll fra valgt avgrensning</translation>
     </message>
 </context>
 <context>
@@ -8172,7 +8172,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Edit/AppPreferences/KeyboardPreferences/PreferencesPage.ui" line="+17"/>
         <source>Shortcut timeout:</source>
-        <translation>Snarvei timeout:</translation>
+        <translation>Snarvei-timeout:</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -9198,7 +9198,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Widgets/MenuBar/PreferencesPage.ui" line="+17"/>
         <source>Use native menu bar</source>
-        <translation>Bruk egen menylinje</translation>
+        <translation>Bruk operativsystemets menylinje</translation>
     </message>
 </context>
 <context>
@@ -9621,7 +9621,7 @@ er allerede i listen.</translation>
 <context>
     <name>NewFile</name>
     <message>
-        <location filename="../scripts/File/NewFile/NewFile.js" line="+191"/>
+        <location filename="../scripts/File/NewFile/NewFile.js" line="+229"/>
         <source>Opening drawing:</source>
         <translation>Åpner tegning:</translation>
     </message>
@@ -9671,7 +9671,7 @@ er allerede i listen.</translation>
         <translation>Format:</translation>
     </message>
     <message>
-        <location line="+152"/>
+        <location line="+177"/>
         <source>Untitled %1</source>
         <translation>Uten tittel %1</translation>
     </message>
@@ -9775,11 +9775,21 @@ er allerede i listen.</translation>
     <name>OpenFile</name>
     <message>
         <location filename="../scripts/File/OpenFile/OpenFile.js" line="+47"/>
+        <source>Open</source>
+        <translation>Åpne</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Folder for Opening Files</source>
+        <translation>Mappe for åpning av filer</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>No import filters have been found. Aborting...</source>
         <translation>Det er ikke funnet noen importfiltre. Avbryt...</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+27"/>
         <source>Open Drawing</source>
         <translation>Åpne tegning</translation>
     </message>
@@ -9831,7 +9841,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Edit/DrawingPreferences/PageSettings/PreferencesPage.ui" line="+116"/>
         <source>Page Orientation</source>
-        <translation>Side Orientering</translation>
+        <translation>Sideorientering</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9939,7 +9949,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/View/Zoom/PanZoom/PanZoomInit.js" line="+2"/>
         <source>&amp;Pan Zoom</source>
-        <translation>Pan Zoom</translation>
+        <translation>&amp;Panorering og zoom</translation>
     </message>
 </context>
 <context>
@@ -10509,7 +10519,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/File/PrintPreview/PrintPreview.ui" line="+17"/>
         <source>Close Print Preview</source>
-        <translation>Lukk Utskriftsforhåndsvisning</translation>
+        <translation>Lukk utskriftsforhåndsvisning</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -10678,7 +10688,7 @@ er allerede i listen.</translation>
         <translation>Desimaler / presisjon for viste egenskapsverdier:</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+235"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+259"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10871,7 +10881,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+10"/>
         <source>Open &amp;Recent</source>
-        <translation>Åpne Nylig</translation>
+        <translation>Åpne &amp;nylige</translation>
     </message>
 </context>
 <context>
@@ -10991,7 +11001,7 @@ er allerede i listen.</translation>
     <message>
         <location filename="../scripts/Snap/RestrictOff/RestrictOffInit.js" line="+2"/>
         <source>Restrictions &amp;Off</source>
-        <translation>Restriksjoner Av</translation>
+        <translation>Restriksjoner &amp;av</translation>
     </message>
 </context>
 <context>
@@ -11383,7 +11393,7 @@ er allerede i listen.</translation>
 <context>
     <name>SaveAs</name>
     <message>
-        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
+        <location filename="../scripts/File/PreferencesPage.ui" line="+21"/>
         <source>File Dialog</source>
         <translation>Fil-dialogboksen</translation>
     </message>
@@ -11391,6 +11401,31 @@ er allerede i listen.</translation>
         <location line="+6"/>
         <source>Use system file dialog</source>
         <translation>Bruk systemets fildialog</translation>
+    </message>
+    <message>
+        <location filename="../scripts/File/OpenFile/PreferencesPage.ui" line="+23"/>
+        <source>Folder</source>
+        <translation>Mappe</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Folder for opening files:</source>
+        <translation>Mappe for åpning av filer:</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Choose Folder</source>
+        <translation>Velg mappe</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>If unchecked, the folder last used to open a file is stored automatically</source>
+        <translation>Hvis det ikke er krysset av, lagres mappen som sist ble brukt til å åpne en fil, automatisk</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Always use this folder</source>
+        <translation>Bruk alltid denne mappen</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11408,7 +11443,7 @@ er allerede i listen.</translation>
         <translation>Dekode strenger i DXF/DWG som UTF-8 (eksperimentell)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../scripts/File/SaveAs/PreferencesPage.ui" line="+17"/>
         <source>Saving</source>
         <translation>Lagrer</translation>
     </message>
@@ -11433,18 +11468,20 @@ er allerede i listen.</translation>
         <translation>(tomt for brukernavn)</translation>
     </message>
     <message>
+        <location filename="../scripts/File/File.js" line="-170"/>
+        <location filename="../scripts/File/OpenFile/OpenFile.js" line="-115"/>
         <location filename="../scripts/File/SaveAs/SaveAs.js" line="+38"/>
         <source>File</source>
         <comment>PrefSectionTitle</comment>
         <translation>Fil</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <source>Open/Save</source>
-        <translation>Åpne/Lagre</translation>
+        <location filename="../scripts/File/SaveAs/SaveAs.js" line="+0"/>
+        <source>Save</source>
+        <translation>Lagre</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>No export filters have been found. Aborting...</source>
         <translation>Ingen eksportfiltre er funnet. Avbryt...</translation>
     </message>
@@ -12035,7 +12072,7 @@ er allerede i listen.</translation>
 <context>
     <name>ShapeAlgorithms</name>
     <message>
-        <location filename="../scripts/ShapeAlgorithms.js" line="+1649"/>
+        <location filename="../scripts/ShapeAlgorithms.js" line="+1650"/>
         <location line="+29"/>
         <source>At least two points are identical.</source>
         <translation>Minst to punkter er identiske.</translation>
@@ -13047,12 +13084,63 @@ er allerede i listen.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+251"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
         <source>Default value:</source>
         <translation>Standardverdi:</translation>
     </message>
     <message>
-        <location line="+275"/>
+        <location line="+312"/>
+        <source>Paste as Plain Text</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
+        <source>No Spelling Suggestions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Add to Personal Word List</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Ignore All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Check Spelling While Typing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <location line="+95"/>
+        <source>Spelling Language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-87"/>
+        <source>Download (%1 MB)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>This language is downloaded when it is chosen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>No Languages Available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+34"/>
+        <source>The language &apos;%1&apos; could not be downloaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+57"/>
         <source>&amp;Undo</source>
         <translation>Angre</translation>
     </message>
@@ -13079,12 +13167,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+8"/>
         <source>&amp;Bold</source>
-        <translation>Fet</translation>
+        <translation>&amp;Fet</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&amp;Italic</source>
-        <translation>Kursiv</translation>
+        <translation>Kurs&amp;iv</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -13093,6 +13181,16 @@ er allerede i listen.</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>&amp;Strikethrough</source>
+        <translation>&amp;Gjennomstreket</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>&amp;Overline</source>
+        <translation>&amp;Overstreket</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>&amp;Subscript</source>
         <translation>Senket skrift</translation>
     </message>
@@ -13112,12 +13210,12 @@ er allerede i listen.</translation>
         <translation>Spesielle tegn...</translation>
     </message>
     <message>
-        <location line="+349"/>
+        <location line="+367"/>
         <source>Others...</source>
         <translation>Andre...</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <source>Degree</source>
         <translation>Grad</translation>
     </message>
@@ -13269,7 +13367,7 @@ er allerede i listen.</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+67"/>
         <source>Insert Symbol...</source>
         <translation>Sett inn symbol...</translation>
     </message>
@@ -13301,7 +13399,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+39"/>
         <source>Text Geometry</source>
-        <translation>Tekst Geometri</translation>
+        <translation>Tekstgeometri</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13361,17 +13459,17 @@ er allerede i listen.</translation>
     <message>
         <location line="+29"/>
         <source>Base Left</source>
-        <translation>Base Venstre</translation>
+        <translation>Grunnlinje til venstre</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Base Center</source>
-        <translation>Basesenter</translation>
+        <translation>Grunnlinje i midten</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Base Right</source>
-        <translation>Base Right</translation>
+        <translation>Grunnlinje til høyre</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -13406,9 +13504,24 @@ er allerede i listen.</translation>
 <context>
     <name>Theme</name>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+20"/>
+        <location filename="../scripts/Edit/AppPreferences/ThemePreferences/PreferencesPage.ui" line="+29"/>
         <source>User interface theme:</source>
         <translation>Tema for brukergrensesnitt:</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Shows buttons, input fields, lists and other controls in the style of the operating system instead of the style of the default theme</source>
+        <translation>Viser knapper, inndatafelt, lister og andre kontroller i operativsystemets stil i stedet for stilen til standardtemaet</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Use native controls of the operating system</source>
+        <translation>Bruk operativsystemets egne kontroller</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Colors</source>
+        <translation>Farger</translation>
     </message>
 </context>
 <context>
@@ -13423,6 +13536,121 @@ er allerede i listen.</translation>
         <location line="+0"/>
         <source>Theme</source>
         <translation>Tema</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Window background</source>
+        <translation>Vindusbakgrunn</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Toolbars and status bar</source>
+        <translation>Verktøylinjer og statuslinje</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Lists and input fields</source>
+        <translation>Lister og inndatafelt</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Alternating rows</source>
+        <translation>Vekslende rader</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Text</source>
+        <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Secondary text and icons</source>
+        <translation>Sekundær tekst og ikoner</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Status bar text</source>
+        <translation>Tekst i statuslinjen</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hints, units and shortcuts</source>
+        <translation>Hint, måleenheter og snarveier</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Disabled text</source>
+        <translation>Deaktivert tekst</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Separator lines</source>
+        <translation>Skillelinjer</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Borders</source>
+        <translation>Kantlinjer</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent</source>
+        <translation>Aksent</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (hover)</source>
+        <translation>Aksent (under pekeren)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Accent (pressed)</source>
+        <translation>Aksent (ved trykk)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection</source>
+        <translation>Utvalg</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Selection border</source>
+        <translation>Kantlinje for utvalg</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hover highlight</source>
+        <translation>Fremheving under pekeren</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Pressed highlight</source>
+        <translation>Fremheving ved trykk</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip background</source>
+        <translation>Bakgrunn for verktøytips</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Tooltip text</source>
+        <translation>Tekst i verktøytips</translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Light Mode:</source>
+        <translation>Lys modus:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Dark Mode:</source>
+        <translation>Mørk modus:</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Choose custom color</source>
+        <translation>Velg egendefinert farge</translation>
     </message>
 </context>
 <context>
@@ -13853,26 +14081,6 @@ er allerede i listen.</translation>
         <source>Light</source>
         <translation>Lyst</translation>
     </message>
-    <message>
-        <location line="+17"/>
-        <source>These settings affect the resolution and scale of the QCAD user interface. These preferences can be adjusted if there are problems with the user interface of QCAD, such as very large or very small icons or text labels.</source>
-        <translation>Disse innstillingene påvirker oppløsningen og skalaen til QCAD-brukergrensesnittet. Disse innstillingene kan justeres hvis det er problemer med brukergrensesnittet til QCAD, for eksempel veldig store eller veldig små ikoner eller tekstetiketter.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>Auto screen scale factor</source>
-        <translation>Automatisk skaleringsfaktor for skjerm</translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <source>Enable high DPI scaling</source>
-        <translation>Aktiver høy DPI-skalering</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Scale factor:</source>
-        <translation>Skalafaktor:</translation>
-    </message>
 </context>
 <context>
     <name>UiPreferences</name>
@@ -13886,6 +14094,11 @@ er allerede i listen.</translation>
         <location line="+0"/>
         <source>User Interface</source>
         <translation>Brukergrensesnitt</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>The appearance is defined by the current theme.</source>
+        <translation>Utseendet bestemmes av det gjeldende temaet.</translation>
     </message>
 </context>
 <context>
@@ -14178,7 +14391,7 @@ er allerede i listen.</translation>
 <context>
     <name>WidgetFactory</name>
     <message>
-        <location filename="../scripts/WidgetFactory.js" line="+1233"/>
+        <location filename="../scripts/WidgetFactory.js" line="+1246"/>
         <source>Restore defaults</source>
         <translation>Gjenopprett standardinnstillinger</translation>
     </message>
@@ -14712,12 +14925,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+2"/>
         <source>Dimension Styles</source>
-        <translation>Dimensjon Stiler</translation>
+        <translation>Dimensjonsstiler</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Dimension Style</source>
-        <translation>Dimensjon Stil</translation>
+        <translation>Dimensjonsstil</translation>
     </message>
     <message>
         <location line="+3"/>

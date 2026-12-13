@@ -55,6 +55,9 @@ public slots:
     void chosenFontChanged(const QFont& font);
     void sizeChanged(int index);
 
+private slots:
+    void sizeTextChanged(const QString& text);
+
 protected:
     void resizeEvent(QResizeEvent* event);
 

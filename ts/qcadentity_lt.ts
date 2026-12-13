@@ -905,7 +905,7 @@
         <location line="+1"/>
         <location line="+1"/>
         <source>Control Point</source>
-        <translation>Kontrolės taškas</translation>
+        <translation>Valdymo taškas</translation>
     </message>
     <message>
         <location line="+1"/>

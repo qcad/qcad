@@ -112,7 +112,7 @@
 <context>
     <name>RColor</name>
     <message>
-        <location filename="../src/core/RColor.cpp" line="+340"/>
+        <location filename="../src/core/RColor.cpp" line="+341"/>
         <source>By Layer</source>
         <translation>按图层</translation>
     </message>
@@ -416,7 +416,7 @@
     <message>
         <location line="+1"/>
         <source>Draw Order</source>
-        <translation>描画顺序</translation>
+        <translation>绘制顺序</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -721,7 +721,7 @@
         <translation>最大范围</translation>
     </message>
     <message>
-        <location filename="../src/core/RBlockReferenceData.cpp" line="+948"/>
+        <location filename="../src/core/RBlockReferenceData.cpp" line="+966"/>
         <source>Circular (recursive) block referencing detected:</source>
         <translation>检测到循环（递归）块参照：</translation>
     </message>

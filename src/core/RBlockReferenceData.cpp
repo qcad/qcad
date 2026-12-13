@@ -781,6 +781,17 @@ QList<QSharedPointer<RShape> > RBlockReferenceData::getShapes(const RBox& queryB
         return ret;
     }
 
+    // special visibility case (same rule as in RBlockReferenceEntity::exportEntity):
+    // entities on layer 0 are not shown if the block reference that defines their
+    // appearance is on a layer that is off: this is the innermost block reference
+    // that is not itself on layer 0 or else the top level block reference:
+    static bool layer0ContentsOff = false;
+    bool layer0ContentsOffPrev = layer0ContentsOff;
+    RObject::Id layer0Id = document->getLayer0Id();
+    if (recursionDepth==1 || getLayerId()!=layer0Id) {
+        layer0ContentsOff = document->isLayerOff(getLayerId());
+    }
+
     bool isArray = (columnCount!=1 || rowCount!=1);
     bool isUniform = RMath::fuzzyCompare(scaleFactors.x, scaleFactors.y) || RMath::fuzzyCompare(scaleFactors.x, -scaleFactors.y);
 
@@ -815,6 +826,7 @@ QList<QSharedPointer<RShape> > RBlockReferenceData::getShapes(const RBox& queryB
         for (int row=0; row<rowCount; row++) {
             for (it = ids.begin(); it != ids.end(); it++) {
                 if (RMouseEvent::hasMouseMoved()) {
+                    layer0ContentsOff = layer0ContentsOffPrev;
                     recursionDepth--;
                     return QList<QSharedPointer<RShape> >();
                 }
@@ -825,6 +837,11 @@ QList<QSharedPointer<RShape> > RBlockReferenceData::getShapes(const RBox& queryB
                 }
 
                 RS::EntityType t = entity->getType();
+
+                // entity on layer 0 in block reference that is off is not visible:
+                if (layer0ContentsOff && entity->getLayerId()==layer0Id && !entity->isOfType(RS::EntityBlockRef)) {
+                    continue;
+                }
 
                 // ignore attribute definitions since they are not rendered in the
                 // context of a block reference:
@@ -867,6 +884,7 @@ QList<QSharedPointer<RShape> > RBlockReferenceData::getShapes(const RBox& queryB
         }
     }
 
+    layer0ContentsOff = layer0ContentsOffPrev;
     recursionDepth--;
 
     return ret;

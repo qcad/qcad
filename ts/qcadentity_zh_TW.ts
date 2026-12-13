@@ -982,7 +982,7 @@
     <message>
         <location filename="../src/entity/RWipeoutEntity.cpp" line="+2"/>
         <source>Frame</source>
-        <translation>框架</translation>
+        <translation>外框</translation>
     </message>
     <message>
         <location filename="../src/entity/RPolyMeshEntity.cpp" line="+64"/>
