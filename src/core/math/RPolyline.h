@@ -31,6 +31,7 @@
 #include "RVector.h"
 
 class RBox;
+class RExporter;
 class RLine;
 
 #ifndef RDEFAULT_MIN1
@@ -222,6 +223,15 @@ public:
 
     virtual QList<QSharedPointer<RShape> > getExploded(int segments = RDEFAULT_MIN1) const;
     QList<RPolyline> getOutline() const;
+
+    /**
+     * \nonscriptable
+     */
+    void exportThickPolyline(RExporter& exporter) const;
+    /**
+     * \nonscriptable
+     */
+    bool exportThickPolylineWithPattern(RExporter& exporter, bool polylineGen = true, double offset = RNANDOUBLE) const;
     QList<QPair<RPolyline, RPolyline> > getLeftRightOutline() const;
     QList<RPolyline> getLeftOutline() const {
         QList<QPair<RPolyline, RPolyline> > lr = getLeftRightOutline();

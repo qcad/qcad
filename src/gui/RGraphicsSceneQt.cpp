@@ -385,6 +385,10 @@ void RGraphicsSceneQt::exportArc(const RArc& arc, double offset) {
 
 void RGraphicsSceneQt::exportThickPolyline(const RPolyline& polyline) {
     if (RPolyline::hasProxy()) {
+        // may be called repeatedly for the same polyline (once per dash
+        // of a line type pattern): start with a fresh path:
+        beginPath();
+
         QList<RPolyline> pls  = polyline.getOutline();
 
         RPainterPath pp;

@@ -1529,6 +1529,16 @@ void RExporter::exportEllipse(const REllipse& ellipse, double offset) {
  * \param polylineGen True: use pattern along whole polyline, False: pattern per segment.
  */
 void RExporter::exportPolyline(const RPolyline& polyline, bool polylineGen, double offset) {
+    if (polyline.hasWidths()) {
+        // polyline with segment widths:
+        // thick dashes if a line type pattern applies, solid otherwise:
+        // (implemented by polyline proxy, if available):
+        if (!polyline.exportThickPolylineWithPattern(*this, polylineGen, offset)) {
+            exportThickPolyline(polyline);
+        }
+        return;
+    }
+
     RLinetypePattern p = getLinetypePattern();
 
     bool continuous = getEntity()==NULL || isPatternContinuous(p);
@@ -1541,7 +1551,6 @@ void RExporter::exportPolyline(const RPolyline& polyline, bool polylineGen, doub
         }
     }
 
-    // if polyline has individual segment widths, polylineGen has no effect:
     if (!continuous && polylineGen && !polyline.hasWidths()) {
         // pattern along whole polyline:
         exportExplodable(polyline, offset);
@@ -1741,9 +1750,7 @@ void RExporter::exportEndTransform() {
 }
 
 void RExporter::exportThickPolyline(const RPolyline& polyline) {
-    RPolyline pl = polyline;
-    pl.stripWidths();
-    exportPolyline(pl);
+    polyline.exportThickPolyline(*this);
 }
 
 double RExporter::getLineTypePatternScale(const RLinetypePattern& p) const {

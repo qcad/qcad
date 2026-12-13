@@ -75,6 +75,21 @@ public:
     virtual bool simplify(RPolyline& polyline, double tolerance) = 0;
     virtual QList<RPolyline> splitAtSegmentTypeChange(const RPolyline& polyline) = 0;
     virtual bool insertVerticesAtSelfIntersections(RPolyline& polyline) = 0;
+
+    /**
+     * Exports the given polyline with segment widths to the given
+     * exporter, without line type pattern.
+     */
+    virtual void exportThickPolyline(RExporter& exporter, const RPolyline& polyline) = 0;
+
+    /**
+     * Exports the given polyline with segment widths to the given exporter,
+     * with the current line type pattern of the exporter (thick dashes,
+     * shapes and texts of complex line types).
+     *
+     * \return False if no pattern applies and nothing was exported.
+     */
+    virtual bool exportThickPolylineWithPattern(RExporter& exporter, const RPolyline& polyline, bool polylineGen, double offset) = 0;
 };
 
 #endif
