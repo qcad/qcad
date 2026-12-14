@@ -16,6 +16,8 @@
  * You should have received a copy of the GNU General Public License
  * along with QCAD.
  */
+#include "RTextStyle.h"
+#include "RTextBasedEntity.h"
 #include <QSet>
 
 #include "RAttributeDefinitionEntity.h"
@@ -192,6 +194,8 @@ void RClipboardOperation::copy(RDocument& src, RDocument& dest,
                 QSharedPointer<RLinetype> destLinetype = copyEntityLinetype(*attDef, src, dest, overwriteLinetypes, transaction);
                 att->setLinetypeId(destLinetype->getId());
 
+                att->setTextStyleId(copyTextStyle(attDef->getTextStyleId(), src, dest, transaction));
+
                 transaction.addObject(att, false);
                 attributeIds.insert(att->getId());
             }
@@ -212,6 +216,7 @@ void RClipboardOperation::copy(RDocument& src, RDocument& dest,
     if (!hasBlock || overwriteBlocks || preview) {
         copiedLayers.clear();
         copiedLinetypes.clear();
+        copiedTextStyles.clear();
         copiedBlocks.clear();
 
         int counter = 0;
@@ -568,6 +573,12 @@ void RClipboardOperation::copyEntity(
 
     destEntity->setLinetypeId(destLinetype->getId());
 
+    // text styles travel with text entities by name, custom texts stay custom:
+    QSharedPointer<RTextBasedEntity> destText = destEntity.dynamicCast<RTextBasedEntity>();
+    if (!destText.isNull()) {
+        destText->setTextStyleId(copyTextStyle(destText->getTextStyleId(), src, dest, transaction));
+    }
+
     if (toModelSpaceBlock) {
         // copy to clipboard (always copy to model space block of clipboard):
         destEntity->setBlockId(dest.getModelSpaceBlockId());
@@ -595,6 +606,48 @@ void RClipboardOperation::copyEntity(
     }
 
     transaction.addObject(destEntity, false, true);
+}
+
+/**
+ * Copies the text style with the given ID from src to dest if dest has no
+ * text style with the same name. An existing style of dest is never
+ * overwritten: the copied entity then references the existing style of
+ * dest and keeps its own property values.
+ *
+ * \return ID of the text style in dest or RObject::INVALID_ID for custom
+ * texts (no text style).
+ */
+RObject::Id RClipboardOperation::copyTextStyle(
+        RObject::Id textStyleId,
+        RDocument& src, RDocument& dest,
+        RTransaction& transaction) {
+
+    if (textStyleId==RObject::INVALID_ID) {
+        return RObject::INVALID_ID;
+    }
+
+    QSharedPointer<RTextStyle> srcStyle = src.queryTextStyleDirect(textStyleId);
+    if (srcStyle.isNull() || srcStyle->isUndone()) {
+        return RObject::INVALID_ID;
+    }
+
+    QString key = srcStyle->getName().toLower();
+    if (copiedTextStyles.contains(key)) {
+        return copiedTextStyles.value(key);
+    }
+
+    RObject::Id ret = dest.getTextStyleId(srcStyle->getName());
+    if (ret==RObject::INVALID_ID) {
+        QSharedPointer<RTextStyle> destStyle = srcStyle->cloneToTextStyle();
+        destStyle->setDocument(&dest);
+        dest.getStorage().setObjectId(*destStyle.data(), RObject::INVALID_ID);
+        dest.getStorage().setObjectHandle(*destStyle.data(), RObject::INVALID_HANDLE);
+        transaction.addObject(destStyle);
+        ret = destStyle->getId();
+    }
+
+    copiedTextStyles.insert(key, ret);
+    return ret;
 }
 
 QSharedPointer<RBlock> RClipboardOperation::copyEntityBlock(

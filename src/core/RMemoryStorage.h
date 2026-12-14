@@ -34,6 +34,7 @@ class RDocumentVariables;
 class REntity;
 class RLayer;
 class RLayerState;
+class RTextStyle;
 class RLayout;
 class RLinetype;
 class RLinetypePattern;
@@ -73,6 +74,7 @@ public:
     virtual QSet<RObject::Id> queryAllUcs();
     virtual QSet<RObject::Id> queryAllLayers(bool undone = false);
     virtual QSet<RObject::Id> queryAllLayerStates(bool undone = false) const;
+    virtual QSet<RObject::Id> queryAllTextStyles(bool undone = false) const;
     virtual QSet<RObject::Id> queryAllBlocks(bool undone = false);
     virtual QSet<RObject::Id> queryAllLayoutBlocks(bool includeModelSpace = false, bool undone = false) const;
     virtual QSet<RObject::Id> queryAllLayouts(bool undone);
@@ -107,6 +109,9 @@ public:
     virtual QSharedPointer<RLayer> queryLayer(const QString& layerName) const;
     virtual QSharedPointer<RLayerState> queryLayerState(RObject::Id layerStateId) const;
     virtual QSharedPointer<RLayerState> queryLayerState(const QString& layerStateName) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyle(RObject::Id textStyleId) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyleDirect(RObject::Id textStyleId) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyle(const QString& textStyleName) const;
     virtual QSharedPointer<RLayout> queryLayout(RObject::Id layoutId) const;
     virtual QSharedPointer<RLayout> queryLayout(const QString& layoutName) const;
     virtual QSharedPointer<RBlock> queryBlock(RObject::Id blockId) const;

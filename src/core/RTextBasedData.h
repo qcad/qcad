@@ -43,6 +43,7 @@ class RMath;
 class RObject;
 class RPainterPath;
 class RPainterPathSource;
+class RTextStyle;
 class RPolyline;
 class RRefPoint;
 class RShape;
@@ -195,6 +196,30 @@ public:
     QString getFontFile() const {
         return fontFile;
     }
+
+    /**
+     * \return ID of the text style this text references or
+     * RObject::INVALID_ID if this is a custom text that uses no text style.
+     */
+    RObject::Id getTextStyleId() const {
+        return textStyleId;
+    }
+
+    /**
+     * Sets the text style reference without changing any other property
+     * of this text. Use RObject::INVALID_ID for a custom text (no text style).
+     *
+     * \see applyTextStyle
+     */
+    void setTextStyleId(RObject::Id id) {
+        textStyleId = id;
+    }
+
+    QString getTextStyleName() const;
+
+    void applyTextStyle(const RTextStyle& style);
+    bool updateFromTextStyle(const RTextStyle& oldStyle, const RTextStyle& newStyle);
+    bool matchesTextStyle(const RTextStyle& style, bool checkWidthFactor = false) const;
 
     void setFontFile(const QString& fontFile) {
         this->fontFile = fontFile;
@@ -447,6 +472,7 @@ protected:
     double angle;
     double xScale;
     TextFlags flags;
+    RObject::Id textStyleId;
 
     mutable double height;
     mutable double width;

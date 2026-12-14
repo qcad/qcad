@@ -41,6 +41,7 @@ RPropertyTypeId RAttributeEntity::PropertyPositionZ;
 RPropertyTypeId RAttributeEntity::PropertyText;
 RPropertyTypeId RAttributeEntity::PropertyPlainText;
 RPropertyTypeId RAttributeEntity::PropertyTag;
+RPropertyTypeId RAttributeEntity::PropertyTextStyle;
 RPropertyTypeId RAttributeEntity::PropertyFontName;
 RPropertyTypeId RAttributeEntity::PropertyHeight;
 RPropertyTypeId RAttributeEntity::PropertyWidth;
@@ -85,6 +86,7 @@ void RAttributeEntity::init() {
     RAttributeEntity::PropertyPositionZ.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyPositionZ);
     RAttributeEntity::PropertyText.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyText);
     RAttributeEntity::PropertyPlainText.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyPlainText);
+    RAttributeEntity::PropertyTextStyle.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyTextStyle);
     RAttributeEntity::PropertyFontName.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyFontName);
     RAttributeEntity::PropertyHeight.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyHeight);
     RAttributeEntity::PropertyWidth.generateId(RAttributeEntity::getRtti(), RTextBasedEntity::PropertyWidth);

@@ -35,6 +35,7 @@
 #include "RMouseEvent.h"
 #include "RSettings.h"
 #include "RSpatialIndexSimple.h"
+#include "RTextStyle.h"
 #include "RStorage.h"
 #include "RUcs.h"
 #include "RUnit.h"
@@ -362,6 +363,9 @@ void RDocument::init(bool beforeLoad) {
 
         docVars->setDimensionFont(RSettings::getStringValue("DimensionSettings/DimensionFont", "Standard"));
 
+        // current text style:
+        docVars->setKnownVariable(RS::TEXTSTYLE, RTextStyle::getStandardName());
+
         // make sure by default, text and arrows are inside / outside:
         docVars->setKnownVariable(RS::DIMATFIT, 0);
 
@@ -377,6 +381,14 @@ void RDocument::init(bool beforeLoad) {
 
     QSharedPointer<RDimStyle> dimStyle = QSharedPointer<RDimStyle>(new RDimStyle(this));
     transaction.addObject(dimStyle);
+
+    // add default text style if not already added (RLinkedStorage):
+    if (!storageIsLinked && queryTextStyle(RTextStyle::getStandardName()).isNull()) {
+        QSharedPointer<RTextStyle> textStyle(new RTextStyle(this, RTextStyle::getStandardName()));
+        textStyle->setFontName("Standard");
+        textStyle->setProtected(true);
+        transaction.addObject(textStyle);
+    }
 
     transaction.end();
     resetTransactionStack();
@@ -2696,6 +2708,85 @@ QSharedPointer<RLayer> RDocument::queryLayerDirect(RLayer::Id layerId) const {
  */
 QSharedPointer<RLayer> RDocument::queryLayer(const QString& layerName) const {
     return storage.queryLayer(layerName);
+}
+
+/**
+ * \copydoc RStorage::queryAllTextStyles
+ */
+QSet<RObject::Id> RDocument::queryAllTextStyles() const {
+    return storage.queryAllTextStyles();
+}
+
+/**
+ * \copydoc RStorage::queryTextStyleEntities
+ */
+QSet<RObject::Id> RDocument::queryTextStyleEntities(RObject::Id textStyleId) const {
+    return storage.queryTextStyleEntities(textStyleId);
+}
+
+/**
+ * Queries the text style with the given ID.
+ *
+ * \return Pointer to the text style or NULL.
+ */
+QSharedPointer<RTextStyle> RDocument::queryTextStyle(RObject::Id textStyleId) const {
+    return storage.queryTextStyle(textStyleId);
+}
+
+/**
+ * Queries the text style with the given ID direct (no cloning).
+ *
+ * \return Pointer to the text style or NULL.
+ */
+QSharedPointer<RTextStyle> RDocument::queryTextStyleDirect(RObject::Id textStyleId) const {
+    return storage.queryTextStyleDirect(textStyleId);
+}
+
+/**
+ * Queries the text style with the given name (case insensitive).
+ *
+ * \return Pointer to the text style or NULL.
+ */
+QSharedPointer<RTextStyle> RDocument::queryTextStyle(const QString& textStyleName) const {
+    return storage.queryTextStyle(textStyleName);
+}
+
+QString RDocument::getTextStyleName(RObject::Id textStyleId) const {
+    return storage.getTextStyleName(textStyleId);
+}
+
+QSet<QString> RDocument::getTextStyleNames() const {
+    return storage.getTextStyleNames();
+}
+
+RObject::Id RDocument::getTextStyleId(const QString& textStyleName) const {
+    return storage.getTextStyleId(textStyleName);
+}
+
+bool RDocument::hasTextStyle(const QString& textStyleName) const {
+    return storage.hasTextStyle(textStyleName);
+}
+
+/**
+ * \copydoc RStorage::setCurrentTextStyle
+ */
+void RDocument::setCurrentTextStyle(RObject::Id textStyleId, RTransaction* transaction) {
+    storage.setCurrentTextStyle(textStyleId, transaction);
+}
+
+void RDocument::setCurrentTextStyle(const QString& textStyleName, RTransaction* transaction) {
+    storage.setCurrentTextStyle(textStyleName, transaction);
+}
+
+/**
+ * \copydoc RStorage::getCurrentTextStyleId
+ */
+RObject::Id RDocument::getCurrentTextStyleId() const {
+    return storage.getCurrentTextStyleId();
+}
+
+QString RDocument::getCurrentTextStyleName() const {
+    return storage.getCurrentTextStyleName();
 }
 
 /**

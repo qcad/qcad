@@ -38,6 +38,7 @@ RPropertyTypeId RTextEntity::PropertyPositionY;
 RPropertyTypeId RTextEntity::PropertyPositionZ;
 RPropertyTypeId RTextEntity::PropertyText;
 RPropertyTypeId RTextEntity::PropertyPlainText;
+RPropertyTypeId RTextEntity::PropertyTextStyle;
 RPropertyTypeId RTextEntity::PropertyFontName;
 RPropertyTypeId RTextEntity::PropertyHeight;
 RPropertyTypeId RTextEntity::PropertyWidth;
@@ -80,6 +81,7 @@ void RTextEntity::init() {
     RTextEntity::PropertyPositionZ.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyPositionZ);
     RTextEntity::PropertyText.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyText);
     RTextEntity::PropertyPlainText.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyPlainText);
+    RTextEntity::PropertyTextStyle.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyTextStyle);
     RTextEntity::PropertyFontName.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyFontName);
     RTextEntity::PropertyHeight.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyHeight);
     RTextEntity::PropertyWidth.generateId(RTextEntity::getRtti(), RTextBasedEntity::PropertyWidth);

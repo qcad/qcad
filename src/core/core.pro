@@ -35,6 +35,7 @@ SOURCES += \
     RInputEvent.cpp \
     RLayer.cpp \
     RLayerState.cpp \
+    RTextStyle.cpp \
     RLayout.cpp \
     RLinetype.cpp \
     RLinetypeList.cpp \
@@ -180,6 +181,7 @@ HEADERS = \
     RInputEvent.h \
     RLayer.h \
     RLayerState.h \
+    RTextStyle.h \
     RLayout.h \
     RLayerListener.h \
     RLinetype.h \

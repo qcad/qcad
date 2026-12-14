@@ -237,6 +237,12 @@ public:
             RTransaction& transaction
             );
 
+    RObject::Id copyTextStyle(
+            RObject::Id textStyleId,
+            RDocument& src, RDocument& dest,
+            RTransaction& transaction
+            );
+
     void setCopyEmptyBlocks(bool on) {
         copyEmptyBlocks = on;
     }
@@ -278,6 +284,7 @@ public:
 private:
     QMap<QString, QSharedPointer<RLayer> > copiedLayers;
     QMap<QString, QSharedPointer<RLinetype> > copiedLinetypes;
+    QMap<QString, RObject::Id> copiedTextStyles;
     QMap<QString, QSharedPointer<RBlock> > copiedBlocks;
     QSet<RObject::Id> copiedBlockContents;
     bool copyEmptyBlocks;

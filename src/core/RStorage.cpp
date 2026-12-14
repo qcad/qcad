@@ -23,6 +23,8 @@
 #include "RDimStyle.h"
 #include "REntity.h"
 #include "RLayerState.h"
+#include "RTextStyle.h"
+#include "RTextBasedEntity.h"
 #include "RModifiedListener.h"
 #include "RS.h"
 #include "RSettings.h"
@@ -300,6 +302,97 @@ bool RStorage::hasLayerStates() const {
 bool RStorage::hasLayerState(const QString& layerStateName) const {
     QStringList sl = RS::toList<QString>(getLayerStateNames());
     return sl.contains(layerStateName, Qt::CaseInsensitive);
+}
+
+QString RStorage::getTextStyleName(RObject::Id textStyleId) const {
+    QSharedPointer<RTextStyle> s = queryTextStyleDirect(textStyleId);
+    if (s.isNull()) {
+        return QString();
+    }
+    return s->getName();
+}
+
+QSet<QString> RStorage::getTextStyleNames() const {
+    QSet<QString> ret;
+    QSet<RObject::Id> ids = queryAllTextStyles();
+    QSet<RObject::Id>::const_iterator it;
+    for (it = ids.constBegin(); it != ids.constEnd(); ++it) {
+        QSharedPointer<RTextStyle> s = queryTextStyleDirect(*it);
+        if (!s.isNull()) {
+            ret.insert(s->getName());
+        }
+    }
+    return ret;
+}
+
+RObject::Id RStorage::getTextStyleId(const QString& textStyleName) const {
+    QSharedPointer<RTextStyle> s = queryTextStyle(textStyleName);
+    if (s.isNull()) {
+        return RObject::INVALID_ID;
+    }
+    return s->getId();
+}
+
+bool RStorage::hasTextStyle(const QString& textStyleName) const {
+    return getTextStyleId(textStyleName)!=RObject::INVALID_ID;
+}
+
+/**
+ * Sets the current text style ($TEXTSTYLE).
+ */
+void RStorage::setCurrentTextStyle(RObject::Id textStyleId, RTransaction* transaction) {
+    QString n = getTextStyleName(textStyleId);
+    if (n.isEmpty()) {
+        return;
+    }
+    setKnownVariable(RS::TEXTSTYLE, n, transaction);
+}
+
+void RStorage::setCurrentTextStyle(const QString& textStyleName, RTransaction* transaction) {
+    setCurrentTextStyle(getTextStyleId(textStyleName), transaction);
+}
+
+/**
+ * \return ID of the current text style ($TEXTSTYLE). Falls back to the
+ * style "Standard" if the current style does not exist.
+ */
+RObject::Id RStorage::getCurrentTextStyleId() const {
+    RObject::Id ret = RObject::INVALID_ID;
+    QString n = getKnownVariable(RS::TEXTSTYLE).toString();
+    if (!n.isEmpty()) {
+        ret = getTextStyleId(n);
+    }
+    if (ret==RObject::INVALID_ID) {
+        ret = getTextStyleId(RTextStyle::getStandardName());
+    }
+    return ret;
+}
+
+QString RStorage::getCurrentTextStyleName() const {
+    return getTextStyleName(getCurrentTextStyleId());
+}
+
+QSet<RObject::Id> RStorage::queryTextStyleEntities(RObject::Id textStyleId) {
+    QSet<RObject::Id> ret;
+    if (textStyleId==RObject::INVALID_ID) {
+        return ret;
+    }
+    QSet<RObject::Id> ids = queryAllEntities(false, true);
+    QSet<RObject::Id>::const_iterator it;
+    for (it = ids.constBegin(); it != ids.constEnd(); ++it) {
+        QSharedPointer<REntity> e = queryEntityDirect(*it);
+        if (e.isNull()) {
+            continue;
+        }
+        QSharedPointer<RTextBasedEntity> t = e.dynamicCast<RTextBasedEntity>();
+        if (t.isNull()) {
+            continue;
+        }
+        if (t->getTextStyleId()==textStyleId) {
+            ret.insert(*it);
+        }
+    }
+    return ret;
 }
 
 bool RStorage::hasLayout(const QString& layoutName) const {

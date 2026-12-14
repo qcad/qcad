@@ -18,6 +18,8 @@
  */
 #include "RTextBasedEntity.h"
 #include "RExporter.h"
+#include "RDocument.h"
+#include "RTextStyle.h"
 
 RPropertyTypeId RTextBasedEntity::PropertyCustom;
 RPropertyTypeId RTextBasedEntity::PropertyHandle;
@@ -37,6 +39,7 @@ RPropertyTypeId RTextBasedEntity::PropertyPositionY;
 RPropertyTypeId RTextBasedEntity::PropertyPositionZ;
 RPropertyTypeId RTextBasedEntity::PropertyText;
 RPropertyTypeId RTextBasedEntity::PropertyPlainText;
+RPropertyTypeId RTextBasedEntity::PropertyTextStyle;
 RPropertyTypeId RTextBasedEntity::PropertyFontName;
 RPropertyTypeId RTextBasedEntity::PropertyHeight;
 RPropertyTypeId RTextBasedEntity::PropertyWidth;
@@ -77,6 +80,7 @@ void RTextBasedEntity::init() {
     RTextBasedEntity::PropertyPositionZ.generateId(RTextBasedEntity::getRtti(), QT_TRANSLATE_NOOP("REntity", "Text Position"), QT_TRANSLATE_NOOP("REntity", "Z"), false, RPropertyAttributes::Geometry);
     RTextBasedEntity::PropertyText.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Text"));
     RTextBasedEntity::PropertyPlainText.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Plain Text"));
+    RTextBasedEntity::PropertyTextStyle.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Style"));
     RTextBasedEntity::PropertyFontName.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Font Name"));
     RTextBasedEntity::PropertyHeight.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Text Height"), false, RPropertyAttributes::Geometry);
     RTextBasedEntity::PropertyWidth.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Text Width"), false, RPropertyAttributes::Geometry);
@@ -100,6 +104,44 @@ bool RTextBasedEntity::setProperty(RPropertyTypeId propertyTypeId,
     ret = ret || RObject::setMember(getData().alignmentPoint.y, value, PropertyPositionY == propertyTypeId);
     ret = ret || RObject::setMember(getData().alignmentPoint.z, value, PropertyPositionZ == propertyTypeId);
     ret = ret || RObject::setMember(getData().text, value, PropertyText == propertyTypeId);
+    if (PropertyTextStyle == propertyTypeId) {
+        // assign text style or "Custom" (no text style):
+        RDocument* doc = getDocument();
+        RObject::Id id = RObject::INVALID_ID;
+        bool ok = true;
+        bool byName = true;
+        if (RS::getMetaType(value) == RS::String) {
+            QString n = value.toString();
+            if (!n.isEmpty() && n!=getCustomTextStyleLabel() && n.compare("Custom", Qt::CaseInsensitive)!=0) {
+                if (doc!=NULL) {
+                    id = doc->getTextStyleId(n);
+                }
+                if (id==RObject::INVALID_ID) {
+                    // style does not exist:
+                    ok = false;
+                }
+            }
+        }
+        else {
+            // ID: sets the reference only and never changes other values.
+            // This is what undo / redo replay, where the values of the
+            // entity are restored by their own properties:
+            id = value.toInt(&ok);
+            byName = false;
+        }
+        if (ok) {
+            getData().setTextStyleId(id);
+            if (byName && id!=RObject::INVALID_ID && doc!=NULL) {
+                // assigning a style copies the style values to the entity,
+                // assigning "Custom" leaves all values unchanged:
+                QSharedPointer<RTextStyle> style = doc->queryTextStyleDirect(id);
+                if (!style.isNull()) {
+                    getData().applyTextStyle(*style);
+                }
+            }
+            ret = true;
+        }
+    }
     ret = ret || RObject::setMember(getData().fontName, value, PropertyFontName == propertyTypeId);
     ret = ret || RObject::setMember(getData().textHeight, value, PropertyHeight == propertyTypeId);
     ret = ret || RObject::setMember(getData().textWidth, value, PropertyWidth == propertyTypeId);
@@ -165,6 +207,27 @@ QPair<QVariant, RPropertyAttributes> RTextBasedEntity::getProperty(
         return qMakePair(QVariant(getData().text), RPropertyAttributes(RPropertyAttributes::RichText|RPropertyAttributes::Label));
     } else if (humanReadable && propertyTypeId == PropertyPlainText) {
         return qMakePair(QVariant(getData().getPlainText()), RPropertyAttributes(RPropertyAttributes::Label|RPropertyAttributes::ReadOnly));
+    } else if (propertyTypeId == PropertyTextStyle) {
+        if (humanReadable) {
+            RPropertyAttributes attr;
+            const RDocument* doc = getDocument();
+            if (!noAttributes && doc!=NULL) {
+                QStringList list = RS::sortAlphanumerical(RS::toList<QString>(doc->getTextStyleNames()));
+                list.prepend(getCustomTextStyleLabel());
+                attr.setChoices(list);
+            }
+            attr.setAffectsOtherProperties(true);
+            QString n = getData().getTextStyleName();
+            if (n.isEmpty()) {
+                n = getCustomTextStyleLabel();
+            }
+            return qMakePair(QVariant(n), attr);
+        }
+        else {
+            // assigning a text style changes other properties, which
+            // have to be recorded for undo / redo:
+            return qMakePair(QVariant(getData().getTextStyleId()), RPropertyAttributes(RPropertyAttributes::AffectsOtherProperties));
+        }
     } else if (propertyTypeId == PropertyFontName) {
         return qMakePair(QVariant(getData().fontName), RPropertyAttributes(RPropertyAttributes::Style));
     } else if (propertyTypeId == PropertyHeight) {

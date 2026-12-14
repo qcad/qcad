@@ -58,6 +58,7 @@ public:
     static RPropertyTypeId PropertyPositionZ;
     static RPropertyTypeId PropertyText;
     static RPropertyTypeId PropertyPlainText;
+    static RPropertyTypeId PropertyTextStyle;
     static RPropertyTypeId PropertyFontName;
     static RPropertyTypeId PropertyHeight;
     static RPropertyTypeId PropertyWidth;
@@ -113,6 +114,41 @@ public:
 
     virtual RTextBasedData& getTextData() {
         return getData();
+    }
+
+    /**
+     * \return Label shown for custom texts (texts without text style)
+     * in place of a text style name.
+     */
+    static QString getCustomTextStyleLabel() {
+        return tr("Custom");
+    }
+
+    RObject::Id getTextStyleId() const {
+        return getData().getTextStyleId();
+    }
+
+    /**
+     * Sets the text style reference only. Does not change other properties.
+     */
+    void setTextStyleId(RObject::Id id) {
+        getData().setTextStyleId(id);
+    }
+
+    QString getTextStyleName() const {
+        return getData().getTextStyleName();
+    }
+
+    void applyTextStyle(const RTextStyle& style) {
+        getData().applyTextStyle(style);
+    }
+
+    bool updateFromTextStyle(const RTextStyle& oldStyle, const RTextStyle& newStyle) {
+        return getData().updateFromTextStyle(oldStyle, newStyle);
+    }
+
+    bool matchesTextStyle(const RTextStyle& style, bool checkWidthFactor = false) const {
+        return getData().matchesTextStyle(style, checkWidthFactor);
     }
 
     bool isBold() const {

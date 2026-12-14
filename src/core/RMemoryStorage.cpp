@@ -24,6 +24,7 @@
 #include "RDimStyle.h"
 #include "RLayer.h"
 #include "RLayerState.h"
+#include "RTextStyle.h"
 #include "RLayout.h"
 #include "RSettings.h"
 #include "RS.h"
@@ -362,6 +363,22 @@ QSet<RLayerState::Id> RMemoryStorage::queryAllLayerStates(bool undone) const {
         QSharedPointer<RLayerState> l = *it;
         if (!l.isNull() && (undone || !l->isUndone())) {
             result.insert(l->getId());
+        }
+    }
+    return result;
+}
+
+QSet<RObject::Id> RMemoryStorage::queryAllTextStyles(bool undone) const {
+    QSet<RObject::Id> result;
+    if (!typeObjectMap.contains(RS::ObjectTextStyle)) {
+        return result;
+    }
+    const QHash<RObject::Id, QSharedPointer<RObject> >& map = typeObjectMap[RS::ObjectTextStyle];
+    QHash<RObject::Id, QSharedPointer<RObject> >::const_iterator it;
+    for (it = map.constBegin(); it != map.constEnd(); ++it) {
+        QSharedPointer<RObject> s = *it;
+        if (!s.isNull() && (undone || !s->isUndone())) {
+            result.insert(s->getId());
         }
     }
     return result;
@@ -1083,6 +1100,36 @@ QSharedPointer<RLayer> RMemoryStorage::queryLayer(const QString& layerName) cons
 //    return QSharedPointer<RLayer>();
 }
 
+QSharedPointer<RTextStyle> RMemoryStorage::queryTextStyleDirect(RObject::Id textStyleId) const {
+    if (textStyleId==RObject::INVALID_ID || !objectMap.contains(textStyleId)) {
+        return QSharedPointer<RTextStyle>();
+    }
+    return objectMap[textStyleId].dynamicCast<RTextStyle>();
+}
+
+QSharedPointer<RTextStyle> RMemoryStorage::queryTextStyle(RObject::Id textStyleId) const {
+    QSharedPointer<RTextStyle> s = queryTextStyleDirect(textStyleId);
+    if (s.isNull()) {
+        return QSharedPointer<RTextStyle>();
+    }
+    return s->clone().dynamicCast<RTextStyle>();
+}
+
+QSharedPointer<RTextStyle> RMemoryStorage::queryTextStyle(const QString& textStyleName) const {
+    if (!typeObjectMap.contains(RS::ObjectTextStyle)) {
+        return QSharedPointer<RTextStyle>();
+    }
+    const QHash<RObject::Id, QSharedPointer<RObject> >& map = typeObjectMap[RS::ObjectTextStyle];
+    QHash<RObject::Id, QSharedPointer<RObject> >::const_iterator it;
+    for (it = map.constBegin(); it != map.constEnd(); ++it) {
+        QSharedPointer<RTextStyle> s = (*it).dynamicCast<RTextStyle>();
+        if (!s.isNull() && !s->isUndone() && s->getName().compare(textStyleName, Qt::CaseInsensitive)==0) {
+            return s->clone().dynamicCast<RTextStyle>();
+        }
+    }
+    return QSharedPointer<RTextStyle>();
+}
+
 QSharedPointer<RLayerState> RMemoryStorage::queryLayerStateDirect(RLayerState::Id layerStateId) const {
     if (!layerStateMap.contains(layerStateId)) {
         return QSharedPointer<RLayerState>();
@@ -1754,6 +1801,27 @@ bool RMemoryStorage::saveObject(QSharedPointer<RObject> object, bool checkBlockR
                 if (!existingLayerState.isNull()) {
                     if (existingLayerState->isProtected()) {
                         layerState->setProtected(true);
+                    }
+                }
+            }
+        }
+    }
+
+    // never allow two text styles with identical names, update text style instead:
+    if (object->getType()==RS::ObjectTextStyle) {
+        QSharedPointer<RTextStyle> textStyle = object.dynamicCast<RTextStyle>();
+        if (!textStyle.isNull()) {
+            RObject::Id id = getTextStyleId(textStyle->getName());
+            if (id != RObject::INVALID_ID && id != textStyle->getId()) {
+                setObjectId(*textStyle, id);
+
+                if (overwrite!=NULL) *overwrite = true;
+
+                // never unprotect an existing protected text style (Standard):
+                QSharedPointer<RTextStyle> existingTextStyle = queryTextStyleDirect(id);
+                if (!existingTextStyle.isNull()) {
+                    if (existingTextStyle->isProtected()) {
+                        textStyle->setProtected(true);
                     }
                 }
             }

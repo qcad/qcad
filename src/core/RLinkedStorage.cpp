@@ -17,6 +17,7 @@
  * along with QCAD.
  */
 #include "RLinkedStorage.h"
+#include "RTextStyle.h"
 #include "RBlock.h"
 #include "RDocumentVariables.h"
 
@@ -319,6 +320,35 @@ QSharedPointer<RLayerState> RLinkedStorage::queryLayerState(const QString& layer
     QSharedPointer<RLayerState> ret = RMemoryStorage::queryLayerState(layerStateName);
     if (ret.isNull()) {
         ret = backStorage->queryLayerState(layerStateName);
+    }
+    return ret;
+}
+
+QSet<RObject::Id> RLinkedStorage::queryAllTextStyles(bool undone) const {
+    return RMemoryStorage::queryAllTextStyles(undone)
+            .unite(backStorage->queryAllTextStyles(undone));
+}
+
+QSharedPointer<RTextStyle> RLinkedStorage::queryTextStyleDirect(RObject::Id textStyleId) const {
+    QSharedPointer<RTextStyle> ret = RMemoryStorage::queryTextStyleDirect(textStyleId);
+    if (ret.isNull()) {
+        ret = backStorage->queryTextStyleDirect(textStyleId);
+    }
+    return ret;
+}
+
+QSharedPointer<RTextStyle> RLinkedStorage::queryTextStyle(RObject::Id textStyleId) const {
+    QSharedPointer<RTextStyle> ret = RMemoryStorage::queryTextStyle(textStyleId);
+    if (ret.isNull()) {
+        ret = backStorage->queryTextStyle(textStyleId);
+    }
+    return ret;
+}
+
+QSharedPointer<RTextStyle> RLinkedStorage::queryTextStyle(const QString& textStyleName) const {
+    QSharedPointer<RTextStyle> ret = RMemoryStorage::queryTextStyle(textStyleName);
+    if (ret.isNull()) {
+        ret = backStorage->queryTextStyle(textStyleName);
     }
     return ret;
 }

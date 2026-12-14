@@ -60,6 +60,7 @@ public:
     static RPropertyTypeId PropertyPositionZ;
     static RPropertyTypeId PropertyText;
     static RPropertyTypeId PropertyPlainText;
+    static RPropertyTypeId PropertyTextStyle;
     static RPropertyTypeId PropertyFontName;
     static RPropertyTypeId PropertyHeight;
     static RPropertyTypeId PropertyWidth;

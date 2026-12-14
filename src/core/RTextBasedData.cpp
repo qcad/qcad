@@ -29,6 +29,8 @@
 #include "RPolyline.h"
 #include "RRefPoint.h"
 #include "RTextRenderer.h"
+#include "RTextStyle.h"
+#include "RMath.h"
 #include "RUnit.h"
 
 RTextProxy* RTextBasedData::textProxy = NULL;
@@ -45,6 +47,7 @@ RTextBasedData::RTextBasedData(RDocument *document)
    fontName("standard"),
    angle(0.0),
    xScale(1.0),
+   textStyleId(RObject::INVALID_ID),
    height(RNANDOUBLE), width(RNANDOUBLE), dirty(true), gotDraft(false) {
 }
 
@@ -98,6 +101,7 @@ RTextBasedData::RTextBasedData(const RVector& position,
       fontName(fontName),
       angle(angle),
       xScale(1.0),
+      textStyleId(RObject::INVALID_ID),
       height(RNANDOUBLE), width(RNANDOUBLE),
       dirty(true), gotDraft(false) {
 
@@ -649,6 +653,118 @@ void RTextBasedData::setFontName(const QString& fontName) {
     // reset fontFile if font name changed:
     this->fontFile = "";
     update();
+}
+
+/**
+ * \return Name of the text style of this text or an empty string if this
+ * is a custom text (no text style, or the style does not exist anymore).
+ */
+QString RTextBasedData::getTextStyleName() const {
+    if (document==NULL || textStyleId==RObject::INVALID_ID) {
+        return QString();
+    }
+    QSharedPointer<RTextStyle> s = document->queryTextStyleDirect(textStyleId);
+    if (s.isNull() || s->isUndone()) {
+        return QString();
+    }
+    return s->getName();
+}
+
+/**
+ * Copies the values of the given text style to this text: font, bold,
+ * italic, width factor, the height if the style fixes it and for simple
+ * texts backward and upside down.
+ * This does not set the text style reference (see setTextStyleId).
+ */
+void RTextBasedData::applyTextStyle(const RTextStyle& style) {
+    fontName = style.getFontName();
+    fontFile = style.getFontFile();
+    setFlag(Bold, style.isBold());
+    setFlag(Italic, style.isItalic());
+    if (style.getWidthFactor()>0.0) {
+        xScale = style.getWidthFactor();
+    }
+    if (style.hasFixedTextHeight()) {
+        textHeight = style.getTextHeight();
+    }
+    if (isSimple()) {
+        setFlag(Backward, style.isBackward());
+        setFlag(UpsideDown, style.isUpsideDown());
+    }
+    update();
+}
+
+/**
+ * Called when the text style of this text was changed from \c oldStyle to
+ * \c newStyle. Every value of this text that is equal to the value
+ * of the old style is changed to the value of the new style. Values
+ * that deviate from the old style are kept.
+ *
+ * \return True if this text was changed.
+ */
+bool RTextBasedData::updateFromTextStyle(const RTextStyle& oldStyle, const RTextStyle& newStyle) {
+    bool ret = false;
+
+    if (oldStyle.getFontName().compare(newStyle.getFontName(), Qt::CaseInsensitive)!=0 ||
+        oldStyle.getFontFile()!=newStyle.getFontFile()) {
+        if (fontName.compare(oldStyle.getFontName(), Qt::CaseInsensitive)==0) {
+            fontName = newStyle.getFontName();
+            fontFile = newStyle.getFontFile();
+            ret = true;
+        }
+    }
+    if (oldStyle.isBold()!=newStyle.isBold() && isBold()==oldStyle.isBold()) {
+        setFlag(Bold, newStyle.isBold());
+        ret = true;
+    }
+    if (oldStyle.isItalic()!=newStyle.isItalic() && isItalic()==oldStyle.isItalic()) {
+        setFlag(Italic, newStyle.isItalic());
+        ret = true;
+    }
+    if (!RMath::fuzzyCompare(oldStyle.getWidthFactor(), newStyle.getWidthFactor()) &&
+        RMath::fuzzyCompare(xScale, oldStyle.getWidthFactor()) && newStyle.getWidthFactor()>0.0) {
+        xScale = newStyle.getWidthFactor();
+        ret = true;
+    }
+    if (oldStyle.hasFixedTextHeight() && newStyle.hasFixedTextHeight() &&
+        !RMath::fuzzyCompare(oldStyle.getTextHeight(), newStyle.getTextHeight()) &&
+        RMath::fuzzyCompare(textHeight, oldStyle.getTextHeight())) {
+        textHeight = newStyle.getTextHeight();
+        ret = true;
+    }
+    if (isSimple()) {
+        if (oldStyle.isBackward()!=newStyle.isBackward() && getFlag(Backward)==oldStyle.isBackward()) {
+            setFlag(Backward, newStyle.isBackward());
+            ret = true;
+        }
+        if (oldStyle.isUpsideDown()!=newStyle.isUpsideDown() && getFlag(UpsideDown)==oldStyle.isUpsideDown()) {
+            setFlag(UpsideDown, newStyle.isUpsideDown());
+            ret = true;
+        }
+    }
+
+    if (ret) {
+        update();
+    }
+    return ret;
+}
+
+/**
+ * \return True if font, bold and italic (and optionally the width factor)
+ * of this text are those of the given text style. These are the values
+ * that can only be expressed through the style record in DXF/DWG.
+ */
+bool RTextBasedData::matchesTextStyle(const RTextStyle& style, bool checkWidthFactor) const {
+    if (fontName.compare(style.getFontName(), Qt::CaseInsensitive)!=0) {
+        return false;
+    }
+    if (isBold()!=style.isBold() || isItalic()!=style.isItalic()) {
+        return false;
+    }
+    if (checkWidthFactor && !RMath::fuzzyCompare(xScale, style.getWidthFactor())) {
+        return false;
+    }
+    return true;
 }
 
 void RTextBasedData::update(bool layout) const {

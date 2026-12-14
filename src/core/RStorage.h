@@ -42,6 +42,7 @@ class RDocumentVariables;
 class REntity;
 class RLayer;
 class RLayerState;
+class RTextStyle;
 class RLayout;
 class RModifiedListener;
 class RTransaction;
@@ -151,6 +152,11 @@ public:
      * \return A set of all layer state IDs of the document.
      */
     virtual QSet<RObject::Id> queryAllLayerStates(bool undone = false) const = 0;
+
+    /**
+     * \return A set of all text style IDs of the document.
+     */
+    virtual QSet<RObject::Id> queryAllTextStyles(bool undone = false) const = 0;
 
     /**
      * \return A set of all block IDs of the document.
@@ -340,6 +346,24 @@ public:
      */
     virtual QSharedPointer<RLayerState> queryLayerState(const QString& layerStateName) const = 0;
 
+    /**
+     * \return A pointer to the text style with the given \c textStyleId
+     *      or NULL if no such text style exists.
+     */
+    virtual QSharedPointer<RTextStyle> queryTextStyle(RObject::Id textStyleId) const = 0;
+
+    virtual QSharedPointer<RTextStyle> queryTextStyleDirect(RObject::Id textStyleId) const = 0;
+
+    /**
+     * \return A pointer to the text style with the given \c textStyleName
+     *      (case insensitive) or NULL if no such text style exists.
+     */
+    virtual QSharedPointer<RTextStyle> queryTextStyle(const QString& textStyleName) const = 0;
+
+    virtual QSharedPointer<RTextStyle> queryTextStyleDirect(const QString& textStyleName) const {
+        return queryTextStyleDirect(getTextStyleId(textStyleName));
+    }
+
 
     /**
      * \return A pointer to the layout with the given \c layoutId
@@ -488,6 +512,22 @@ public:
     virtual RObject::Id getLayerStateId(const QString& layerStateName) const = 0;
     virtual bool hasLayerStates() const;
     virtual bool hasLayerState(const QString& layerStateName) const;
+
+    virtual QString getTextStyleName(RObject::Id textStyleId) const;
+    virtual QSet<QString> getTextStyleNames() const;
+    virtual RObject::Id getTextStyleId(const QString& textStyleName) const;
+    virtual bool hasTextStyle(const QString& textStyleName) const;
+
+    void setCurrentTextStyle(RObject::Id textStyleId, RTransaction* transaction=NULL);
+    void setCurrentTextStyle(const QString& textStyleName, RTransaction* transaction=NULL);
+    virtual RObject::Id getCurrentTextStyleId() const;
+    virtual QString getCurrentTextStyleName() const;
+
+    /**
+     * \return IDs of all text based entities (texts, attributes,
+     * attribute definitions, in all blocks) that reference the given text style.
+     */
+    virtual QSet<RObject::Id> queryTextStyleEntities(RObject::Id textStyleId);
 
     virtual QString getLayoutName(RObject::Id layoutId) const = 0;
     virtual QSet<QString> getLayoutNames(const QString& rxStr = RDEFAULT_QSTRING) const = 0;

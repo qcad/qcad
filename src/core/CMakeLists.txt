@@ -78,6 +78,7 @@ add_library(qcadcore SHARED
     RLayerProxy.h
     RLayerListener.h
     RLayerState.cpp RLayerState.h
+    RTextStyle.cpp RTextStyle.h
     RLayout.cpp RLayout.h
     RLinetype.cpp RLinetype.h
     RLinetypeList.cpp RLinetypeList.h

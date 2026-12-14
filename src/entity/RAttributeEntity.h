@@ -59,6 +59,7 @@ public:
     static RPropertyTypeId PropertyAngle;
     static RPropertyTypeId PropertyXScale;
     static RPropertyTypeId PropertyBold;
+    static RPropertyTypeId PropertyTextStyle;
     static RPropertyTypeId PropertyFontName;
     static RPropertyTypeId PropertyHAlign;
     static RPropertyTypeId PropertyHeight;

@@ -33,6 +33,7 @@ class RDocumentVariables;
 class REntity;
 class RLayer;
 class RLayerState;
+class RTextStyle;
 class RLayout;
 class RLinetype;
 class RLinetypePattern;
@@ -117,6 +118,10 @@ public:
     virtual QSharedPointer<RLayerState> queryLayerStateDirect(RObject::Id layerStateId) const;
     virtual QSharedPointer<RLayerState> queryLayerState(RObject::Id layerStateId) const;
     virtual QSharedPointer<RLayerState> queryLayerState(const QString& layerStateName) const;
+    virtual QSet<RObject::Id> queryAllTextStyles(bool undone = false) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyle(RObject::Id textStyleId) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyleDirect(RObject::Id textStyleId) const;
+    virtual QSharedPointer<RTextStyle> queryTextStyle(const QString& textStyleName) const;
 
     virtual QSharedPointer<RLayout> queryLayoutDirect(RObject::Id layoutId) const;
     virtual QSharedPointer<RLayout> queryLayout(RObject::Id layoutId) const;

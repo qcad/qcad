@@ -72,6 +72,7 @@
 #include "RImageEntity.h"
 #include "RLayer.h"
 #include "RLayerState.h"
+#include "RTextStyle.h"
 #include "RLayout.h"
 #include "RLeaderEntity.h"
 #include "RLineEntity.h"
@@ -557,6 +558,7 @@ int main(int argc, char *argv[]) {
     RUcs::init();
     RLayer::init();
     RLayerState::init();
+    RTextStyle::init();
     RLayout::init();
     RLinetype::init();
     RBlock::init();
