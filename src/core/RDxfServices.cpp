@@ -2305,6 +2305,18 @@ void RDxfServices::autoFixLinetypePattern(RLinetypePattern& pattern) {
     }
 }
 
+/**
+ * \return True if the given document was loaded from a file written by a
+ * QCAD version that did not support text styles. Such files contain
+ * generated text style records ("textstyleN", "QCADDimTextStyle", see
+ * RTextStyle::isAutoStyleName) which are not marked as generated.
+ */
+bool RDxfServices::hasLegacyAutoTextStyles(const RDocument& doc) {
+    int fileQCADVersion = getFileQCADVersion(doc);
+    // 27.1.1.0 is the last version without text style support:
+    return fileQCADVersion>0 && fileQCADVersion<=27010100;
+}
+
 int RDxfServices::getFileQCADVersion(const RDocument& doc) {
     QString fileVersionStr = doc.getVariable("QCADVersion", "").toString();
     // version strings may have 1 to 4 components (e.g. "27", "27.1", "3.33.0", "3.33.0.1"):

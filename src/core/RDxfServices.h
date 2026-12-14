@@ -165,6 +165,7 @@ public:
     static void autoFixLinetypePattern(RLinetypePattern& pattern);
 
     static int getFileQCADVersion(const RDocument& doc);
+    static bool hasLegacyAutoTextStyles(const RDocument& doc);
 
     static void initAci();
     static int getAci(const RColor& col);
