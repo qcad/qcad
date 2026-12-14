@@ -1290,7 +1290,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+109"/>
         <source>Cannot edit block while editing a block in-place</source>
-        <translation>在原地编辑块时不能编辑块</translation>
+        <translation>就地编辑块时无法编辑其他块</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1334,12 +1334,16 @@ Do you wish to recover it?</source>
     <message>
         <location line="+11"/>
         <source>Block &quot;%1&quot; already exists&lt;br&gt;and will be overwritten.</source>
+<<<<<<< HEAD
+        <translation>块“%1”已经存在&lt;br&gt;并将被覆盖。</translation>
+=======
         <translation>块&quot;%1&quot;已经存在&lt;br&gt;并将被覆盖。</translation>
+>>>>>>> fb4e752a0caf09af9efd1853f69ca25744ffcf84
     </message>
     <message>
         <location line="+5"/>
         <source>Block already exists.</source>
-        <translation>块名已经存在。</translation>
+        <translation>块已经存在。</translation>
     </message>
     <message>
         <location filename="../scripts/Block/BlockDialog.ui" line="+17"/>
@@ -7332,7 +7336,11 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>(De-)Activate a transaction listener for binding changes applied to 2D Centroid markers</source>
+<<<<<<< HEAD
+        <translation>启用或停用事务监听器，用于绑定应用于二维质心标记的更改</translation>
+=======
         <translation>（取消）激活应用于二维中心点标记的绑定更改的事务监听器</translation>
+>>>>>>> fb4e752a0caf09af9efd1853f69ca25744ffcf84
     </message>
 </context>
 <context>
@@ -7837,7 +7845,7 @@ is already in the list.</source>
     <message>
         <location line="+22"/>
         <source>Rotate block&lt;br&gt;by this angle</source>
-        <translation>根据角度旋转块</translation>
+        <translation>按此角度&lt;br&gt;旋转块</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -7867,12 +7875,12 @@ is already in the list.</source>
     <message>
         <location line="+24"/>
         <source>Flip block&lt;br&gt;horizontally</source>
-        <translation>水平翻转块</translation>
+        <translation>水平&lt;br&gt;翻转块</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Flip block&lt;br&gt;vertically</source>
-        <translation>垂直翻转块</translation>
+        <translation>垂直&lt;br&gt;翻转块</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -9360,7 +9368,7 @@ is already in the list.</source>
     <message>
         <location line="+4"/>
         <source>&amp;Draw</source>
-        <translation>绘图(&amp;D)</translation>
+        <translation>绘制(&amp;D)</translation>
     </message>
 </context>
 <context>

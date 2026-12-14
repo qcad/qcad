@@ -7040,7 +7040,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+3"/>
         <source>Entity</source>
-        <translation>Enhet</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -13389,7 +13389,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+17"/>
         <source>Prompt:</source>
-        <translation>Prompt:</translation>
+        <translation>Ledetekst:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -14935,12 +14935,12 @@ er allerede i listen.</translation>
     <message>
         <location line="+3"/>
         <source>Entities</source>
-        <translation>Enheter</translation>
+        <translation>Objekter</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Entity</source>
-        <translation>Enhet</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -14995,7 +14995,7 @@ er allerede i listen.</translation>
     <message>
         <location line="+2"/>
         <source>Attribute Definitions</source>
-        <translation>Definisjoner av attributter</translation>
+        <translation>Attributtdefinisjoner</translation>
     </message>
     <message>
         <location line="+0"/>
