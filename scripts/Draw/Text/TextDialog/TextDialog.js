@@ -449,10 +449,12 @@ TextDialog.prototype.show =  function(textDataIn) {
             comboMainFont.currentText = mainFontName;
         }
 
-        // last text was created with a text style: use the current text
-        // style of the document, otherwise the remembered settings ("Custom"):
-        if (RSettings.getBoolValue("TextDialog/UseTextStyle", false)===true && !isNull(this.document)) {
-            this.activateStyle(comboMainStyle, this.document.getCurrentTextStyleId());
+        // restore the text style used for the last text, if the document
+        // has a text style of that name. Otherwise the remembered settings
+        // are used ("Custom"):
+        var lastStyleName = RSettings.getStringValue("TextDialog/MainStyle", "");
+        if (lastStyleName.length!==0 && !isNull(this.document) && this.document.hasTextStyle(lastStyleName)) {
+            this.activateStyle(comboMainStyle, this.document.getTextStyleId(lastStyleName));
             this.mainStyleActivated(comboMainStyle.currentIndex);
         }
 
@@ -634,7 +636,12 @@ TextDialog.prototype.show =  function(textDataIn) {
     RSettings.setValue("TextDialog/HAlignment", textDataOut.getHAlign());
     RSettings.setValue("TextDialog/MainFont", textDataOut.getFontName());
     if (res && isNull(textDataIn)) {
-        RSettings.setValue("TextDialog/UseTextStyle", textStyleId!==RObject.INVALID_ID);
+        // name of the text style used or empty for "Custom":
+        var usedStyleName = "";
+        if (textStyleId!==RObject.INVALID_ID && !isNull(this.document)) {
+            usedStyleName = this.document.getTextStyleName(textStyleId);
+        }
+        RSettings.setValue("TextDialog/MainStyle", usedStyleName);
     }
 
     destrDialog(this.dialog);
