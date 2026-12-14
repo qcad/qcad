@@ -25,6 +25,10 @@ include("scripts/Draw/Dimension/Dimension.js");
  * The first entity is a line or arc. If the first entity is a line,
  * a second entity has to be chosen which is also a line.
  * If using max angle, this action creates a 3 point angular dimension.
+ * If the two lines are collinear (angle of 180 degrees), there is no
+ * intersection point and the user is asked for the center of the
+ * dimension arc instead. In this case, a 3 point angular dimension is
+ * created.
  * \ingroup ecma_draw_dimension
  */
 function DimAngular(guiAction) {
@@ -40,6 +44,8 @@ function DimAngular(guiAction) {
     this.firstShape = undefined;
     this.secondEntity = undefined;
     this.secondShape = undefined;
+    // center of dimension arc, only used if the two lines are collinear:
+    this.center = RVector.invalid;
     this.useMaxAngle = false;
     this.setUiOptions(["../Dimension.ui", "DimAngular.ui"]);
 }
@@ -49,7 +55,8 @@ DimAngular.prototype = new Dimension();
 DimAngular.State = {
     SettingFirstEntity : 0,
     SettingSecondEntity : 1,
-    SettingDimPos : 2
+    SettingDimPos : 2,
+    SettingCenter : 3
 };
 
 DimAngular.prototype.beginEvent = function() {
@@ -76,6 +83,7 @@ DimAngular.prototype.setState = function(state) {
         this.firstShape = undefined;
         this.secondEntity = undefined;
         this.secondShape = undefined;
+        this.center = RVector.invalid;
         this.dimArcPosition = RVector.invalid;
         var trFirstEntity = qsTr("Arc or first of two lines");
         this.setLeftMouseTip(trFirstEntity);
@@ -90,6 +98,7 @@ DimAngular.prototype.setState = function(state) {
 //        this.data2L.setDimArcPosition(RVector.invalid);
         this.secondEntity = undefined;
         this.secondShape = undefined;
+        this.center = RVector.invalid;
         this.dimArcPosition = RVector.invalid;
         var trSecondEntity = qsTr("Second line");
         this.setLeftMouseTip(trSecondEntity);
@@ -97,8 +106,20 @@ DimAngular.prototype.setState = function(state) {
         this.setRightMouseTip(EAction.trBack);
         break;
 
+    case DimAngular.State.SettingCenter:
+        // collinear lines: no intersection point, ask for center:
+        this.getDocumentInterface().setClickMode(RAction.PickCoordinate);
+        this.center = RVector.invalid;
+        this.dimArcPosition = RVector.invalid;
+        var trCenter = qsTr("Center of dimension arc");
+        this.setCommandPrompt(trCenter);
+        this.setLeftMouseTip(trCenter);
+        this.setRightMouseTip(EAction.trBack);
+        break;
+
     case DimAngular.State.SettingDimPos:
         this.getDocumentInterface().setClickMode(RAction.PickCoordinate);
+        this.dimArcPosition = RVector.invalid;
         //this.data2L.setDefinitionPoint(RVector.invalid);
         var trDimPos = qsTr("Dimension arc location");
         this.setCommandPrompt(trDimPos);
@@ -120,9 +141,16 @@ DimAngular.prototype.escapeEvent = function() {
         this.setState(DimAngular.State.SettingFirstEntity);
         break;
 
+    case DimAngular.State.SettingCenter:
+        this.setState(DimAngular.State.SettingSecondEntity);
+        break;
+
     case DimAngular.State.SettingDimPos:
         if (isArcShape(this.firstShape)) {
             this.setState(DimAngular.State.SettingFirstEntity);
+        }
+        else if (this.isCollinear()) {
+            this.setState(DimAngular.State.SettingCenter);
         }
         else {
             this.setState(DimAngular.State.SettingSecondEntity);
@@ -197,7 +225,14 @@ DimAngular.prototype.pickEntity = function(event, preview) {
                 this.updatePreview();
             }
             else {
-                this.setState(DimAngular.State.SettingDimPos);
+                if (this.isCollinear()) {
+                    // lines are collinear (180 degrees),
+                    // there is no intersection point, ask for center:
+                    this.setState(DimAngular.State.SettingCenter);
+                }
+                else {
+                    this.setState(DimAngular.State.SettingDimPos);
+                }
             }
         }
         else {
@@ -214,6 +249,21 @@ DimAngular.prototype.pickCoordinate = function(event, preview) {
     var di = this.getDocumentInterface();
 
     switch (this.state) {
+    case DimAngular.State.SettingCenter:
+        var c = this.getCenterOnLine(event.getModelPosition());
+        if (!isValidVector(c)) {
+            break;
+        }
+        if (preview) {
+            this.updatePreview();
+        }
+        else {
+            this.center = c;
+            di.setRelativeZero(c);
+            this.setState(DimAngular.State.SettingDimPos);
+        }
+        break;
+
     case DimAngular.State.SettingDimPos:
         this.dimArcPosition = event.getModelPosition();
         if (preview) {
@@ -231,6 +281,108 @@ DimAngular.prototype.pickCoordinate = function(event, preview) {
     }
 };
 
+/**
+ * \return RLine shape for the given line based shape (line, xline, ray).
+ */
+DimAngular.getLineShape = function(shape) {
+    if (isXLineShape(shape) || isRayShape(shape)) {
+        return shape.getLineShape();
+    }
+    return shape;
+};
+
+/**
+ * \return True if the two chosen shapes are lines which are collinear.
+ * Such lines have no intersection point but can be dimensioned (180 degrees)
+ * if the user provides the center of the dimension arc.
+ */
+DimAngular.prototype.isCollinear = function() {
+    if (!isLineBasedShape(this.firstShape) || !isLineBasedShape(this.secondShape)) {
+        return false;
+    }
+
+    var l1 = DimAngular.getLineShape(this.firstShape);
+    var l2 = DimAngular.getLineShape(this.secondShape);
+
+    if (l1.getLength()<RS.PointTolerance || l2.getLength()<RS.PointTolerance) {
+        return false;
+    }
+
+    if (!l1.isParallel(l2)) {
+        return false;
+    }
+
+    return l1.getDistanceTo(l2.getStartPoint(), false) < RS.PointTolerance &&
+           l1.getDistanceTo(l2.getEndPoint(), false) < RS.PointTolerance;
+};
+
+/**
+ * \return The given position projected onto the (infinite) line on which
+ * the two collinear lines are located. The center of the dimension arc is
+ * always on that line, so the dimensioned angle is exactly 180 degrees.
+ */
+DimAngular.prototype.getCenterOnLine = function(pos) {
+    if (!isLineBasedShape(this.firstShape) || !isValidVector(pos)) {
+        return RVector.invalid;
+    }
+    var l1 = DimAngular.getLineShape(this.firstShape);
+    return l1.getClosestPointOnShape(pos, false);
+};
+
+/**
+ * \return Array with the two extension line end points for collinear lines
+ * and the given center. The points are on opposite sides of the center.
+ */
+DimAngular.prototype.getCollinearExtensionPoints = function(center) {
+    var l1 = DimAngular.getLineShape(this.firstShape);
+    var dir = RVector.createPolar(1.0, l1.getAngle());
+
+    // signed distance from center along the common line:
+    var getT = function(p) {
+        return RVector.getDotProduct(p.operator_subtract(center), dir);
+    };
+
+    var c1 = [this.firstShape.getStartPoint(), this.firstShape.getEndPoint()];
+    var c2 = [this.secondShape.getStartPoint(), this.secondShape.getEndPoint()];
+
+    // find end points of first and second line on opposite sides of the
+    // center, preferring the end points farthest away from the center:
+    var best = undefined;
+    var bestDist = -1.0;
+    var i, k;
+    for (i=0; i<c1.length; i++) {
+        var t1 = getT(c1[i]);
+        for (k=0; k<c2.length; k++) {
+            var t2 = getT(c2[k]);
+            if (t1*t2<0.0 && Math.abs(t1)>RS.PointTolerance && Math.abs(t2)>RS.PointTolerance) {
+                if (Math.abs(t1)+Math.abs(t2)>bestDist) {
+                    bestDist = Math.abs(t1)+Math.abs(t2);
+                    best = [c1[i], c2[k]];
+                }
+            }
+        }
+    }
+
+    if (!isNull(best)) {
+        return best;
+    }
+
+    // both lines are on the same side of the center:
+    // use the end point farthest from the center and the same point,
+    // mirrored at the center:
+    var all = c1.concat(c2);
+    var p = undefined;
+    for (i=0; i<all.length; i++) {
+        if (isNull(p) || center.getDistanceTo(all[i])>center.getDistanceTo(p)) {
+            p = all[i];
+        }
+    }
+    if (center.getDistanceTo(p)<RS.PointTolerance) {
+        return undefined;
+    }
+    return [p, center.operator_multiply(2.0).operator_subtract(p)];
+};
+
 DimAngular.prototype.getEntity = function(preview) {
     if (!isLineBasedShape(this.firstShape) && !isArcShape(this.firstShape)) {
         return undefined;
@@ -242,7 +394,35 @@ DimAngular.prototype.getEntity = function(preview) {
 
     var di = this.getDocumentInterface();
 
-    if (isLineBasedShape(this.firstShape)) {
+    // 3 point angular dimension (center, two points):
+    var use3P = this.useMaxAngle;
+
+    if (isLineBasedShape(this.firstShape) && this.isCollinear()) {
+        // collinear lines (180 degrees): no intersection point,
+        // center of dimension arc is chosen by the user:
+        if (!isValidVector(this.center)) {
+            return undefined;
+        }
+
+        var points = this.getCollinearExtensionPoints(this.center);
+        if (isNull(points)) {
+            return undefined;
+        }
+
+        // lines without intersection cannot be represented as
+        // angular dimension from two lines:
+        use3P = true;
+        this.data3P = new RDimAngular3PData(this.data, RVector.invalid, RVector.invalid, RVector.invalid);
+        this.data3P.setDimArcPosition(this.dimArcPosition);
+        this.data3P.setCenter(this.center);
+        this.data3P.setExtensionLine1End(points[0]);
+        this.data3P.setExtensionLine2End(points[1]);
+
+        if (!preview) {
+            di.setRelativeZero(this.center);
+        }
+    }
+    else if (isLineBasedShape(this.firstShape)) {
         var intersections = this.firstShape.getIntersectionPoints(getPtr(this.secondShape), false);
 
         if (intersections.length!==1) {
@@ -324,7 +504,7 @@ DimAngular.prototype.getEntity = function(preview) {
 
     var doc = this.getDocument();
     var entity;
-    if (this.useMaxAngle) {
+    if (use3P) {
         if (isNull(this.data3P) || !this.data3P.isValid()) {
             return undefined;
         }
