@@ -161,14 +161,21 @@
       <string>Orientation</string>
      </property>
      <layout class="QGridLayout" name="gridLayoutOrientation">
-      <item row="0" column="0">
+      <item row="0" column="0" colspan="2">
        <widget class="QCheckBox" name="Backwards">
         <property name="text">
          <string>Backwards</string>
         </property>
        </widget>
       </item>
-      <item row="0" column="1">
+      <item row="1" column="0" colspan="2">
+       <widget class="QCheckBox" name="UpsideDown">
+        <property name="text">
+         <string>Upside down</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
        <widget class="QLabel" name="WidthFactorLabel">
         <property name="text">
          <string>Width factor:</string>
@@ -178,17 +185,10 @@
         </property>
        </widget>
       </item>
-      <item row="0" column="2">
+      <item row="2" column="1">
        <widget class="RMathLineEdit" name="WidthFactor">
         <property name="text">
          <string notr="true">1</string>
-        </property>
-       </widget>
-      </item>
-      <item row="1" column="0">
-       <widget class="QCheckBox" name="UpsideDown">
-        <property name="text">
-         <string>Upside down</string>
         </property>
        </widget>
       </item>
@@ -226,9 +226,9 @@
   <tabstop>Font</tabstop>
   <tabstop>Format</tabstop>
   <tabstop>Height</tabstop>
-  <tabstop>WidthFactor</tabstop>
   <tabstop>Backwards</tabstop>
   <tabstop>UpsideDown</tabstop>
+  <tabstop>WidthFactor</tabstop>
  </tabstops>
  <resources/>
  <connections/>
