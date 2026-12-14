@@ -39,7 +39,8 @@ TextStyleSettings.getPreferencesCategory = function(appPreferences) {
  * \return Model with the text styles of the given document:
  * { styles: [ { id, name, fontName, bold, italic, textHeight, widthFactor,
  *               backward, upsideDown, removed, reassignTo }, ... ],
- *   current: name of the current text style }
+ *   current: name of the current text style ($TEXTSTYLE). It is kept
+ *   as it is in the drawing and only changes if that style is removed. }
  */
 TextStyleSettings.loadModel = function(document) {
     var model = { styles: [], current: document.getCurrentTextStyleName() };
@@ -384,16 +385,6 @@ TextStyleSettings.applyModel = function(document, model, transaction) {
     }
 };
 
-/**
- * \return Label for the given style in the style combo box.
- */
-TextStyleSettings.getStyleLabel = function(model, style) {
-    if (model.current.toLowerCase()===style.name.toLowerCase()) {
-        return qsTr("%1 (current)").arg(style.name);
-    }
-    return style.name;
-};
-
 TextStyleSettings.isCadFont = function(fontName) {
     return RFontList.isCadFont(fontName, "");
 };
@@ -449,17 +440,15 @@ TextStyleSettings.styleToWidgets = function(pageWidget, style) {
     widgets["UpsideDown"].checked = style.upsideDown;
 
     var standard = RTextStyle.isStandardName(style.name);
-    var current = pageWidget.model.current.toLowerCase()===style.name.toLowerCase();
     widgets["Rename"].enabled = !standard;
     widgets["Delete"].enabled = !standard;
-    widgets["Activate"].enabled = !current;
 
     pageWidget.updating = false;
 };
 
 /**
  * Fills the style combo box from the model and shows the style with the
- * given name (or the current style).
+ * given name (or the style Standard).
  */
 TextStyleSettings.updateStyleCombo = function(pageWidget, name) {
     var widgets = getWidgets(pageWidget);
@@ -467,9 +456,6 @@ TextStyleSettings.updateStyleCombo = function(pageWidget, name) {
     var combo = widgets["StyleName"];
 
     var style = TextStyleSettings.findStyle(model, name);
-    if (isNull(style)) {
-        style = TextStyleSettings.findStyle(model, model.current);
-    }
     if (isNull(style)) {
         style = TextStyleSettings.findStyle(model, RTextStyle.getStandardName());
     }
@@ -485,7 +471,7 @@ TextStyleSettings.updateStyleCombo = function(pageWidget, name) {
         if (s===style) {
             index = combo.count;
         }
-        combo.addItem(TextStyleSettings.getStyleLabel(model, s), s.name);
+        combo.addItem(s.name, s.name);
     }
     combo.currentIndex = index;
     pageWidget.updating = false;
@@ -530,8 +516,7 @@ TextStyleSettings.askForName = function(pageWidget, title, name, style) {
 TextStyleSettings.askForReassignment = function(pageWidget, document, style) {
     var model = pageWidget.model;
     var count = TextStyleSettings.countEntities(document, model, style);
-    var current = model.current.toLowerCase()===style.name.toLowerCase();
-    if (count===0 && !current) {
+    if (count===0) {
         return { reassignTo: undefined };
     }
 
@@ -541,9 +526,6 @@ TextStyleSettings.askForReassignment = function(pageWidget, document, style) {
     dialog.setLayout(layout);
 
     var msg = qsTr("The text style \"%1\" is used by %2 text(s).").arg(style.name).arg(count);
-    if (current) {
-        msg += "\n" + qsTr("It is the current text style.");
-    }
     msg += "\n\n" + qsTr("The texts keep their appearance and are assigned to:");
     var label = new QLabel(msg, dialog);
     label.wordWrap = true;
@@ -599,7 +581,7 @@ TextStyleSettings.initPreferences = function(pageWidget, calledByPrefDialog, doc
     pageWidget.model = TextStyleSettings.loadModel(document);
     pageWidget.shownStyle = undefined;
     pageWidget.updating = false;
-    TextStyleSettings.updateStyleCombo(pageWidget, pageWidget.model.current);
+    TextStyleSettings.updateStyleCombo(pageWidget, RTextStyle.getStandardName());
 
     var changed = function() {
         if (pageWidget.updating===true) {
@@ -670,16 +652,6 @@ TextStyleSettings.initPreferences = function(pageWidget, calledByPrefDialog, doc
         }
         pageWidget.setProperty("hasChanged", true);
         TextStyleSettings.updateStyleCombo(pageWidget, ret.reassignTo);
-    });
-
-    widgets["Activate"].clicked.connect(function() {
-        var style = pageWidget.shownStyle;
-        if (isNull(style)) {
-            return;
-        }
-        pageWidget.model.current = style.name;
-        pageWidget.setProperty("hasChanged", true);
-        TextStyleSettings.updateStyleCombo(pageWidget, style.name);
     });
 };
 

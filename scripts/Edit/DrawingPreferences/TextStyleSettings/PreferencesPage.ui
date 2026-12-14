@@ -50,19 +50,6 @@
       </widget>
      </item>
      <item row="0" column="3">
-      <widget class="QPushButton" name="Activate">
-       <property name="toolTip">
-        <string>Make this style the current text style</string>
-       </property>
-       <property name="text">
-        <string>Activate</string>
-       </property>
-       <property name="autoDefault">
-        <bool>false</bool>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="2">
       <widget class="QPushButton" name="Rename">
        <property name="text">
         <string>Rename...</string>
@@ -72,7 +59,7 @@
        </property>
       </widget>
      </item>
-     <item row="1" column="3">
+     <item row="0" column="4">
       <widget class="QPushButton" name="Delete">
        <property name="text">
         <string>Delete</string>
@@ -220,7 +207,6 @@
  <tabstops>
   <tabstop>StyleName</tabstop>
   <tabstop>New</tabstop>
-  <tabstop>Activate</tabstop>
   <tabstop>Rename</tabstop>
   <tabstop>Delete</tabstop>
   <tabstop>Font</tabstop>
