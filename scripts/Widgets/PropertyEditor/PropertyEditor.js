@@ -1308,10 +1308,8 @@ PropertyEditorImpl.prototype.initControls = function(propertyTypeId, onlyChanges
     // Text style: combo box with "Custom" (no text style, text with its own
     // formatting) and the names of all text styles of the drawing:
     else if (propertyTypeId.getId()===RTextBasedEntity.PropertyTextStyle.getId()) {
-        if (!hasTextStyleSupport()) {
-            // text styles are not available: property is not shown
-            return undefined;
-        }
+        // note: without QCAD Professional, this property is invisible
+        // (RTextBasedEntity::getProperty) and not shown at all.
         var textStyleNames = [ RTextBasedEntity.getCustomTextStyleLabel() ];
         var tsDoc = EAction.getDocument();
         if (!isNull(tsDoc)) {

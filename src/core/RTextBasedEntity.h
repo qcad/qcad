@@ -93,6 +93,10 @@ public:
     /**
      * \nonscriptable
      */
+    static bool hasTextStyleSupport();
+    /**
+     * \nonscriptable
+     */
     RPropertyAttributes getTextStyleValueAttributes(RPropertyAttributes attr) const;
     /**
      * \nonscriptable

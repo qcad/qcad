@@ -20,6 +20,9 @@
 #include "RExporter.h"
 #include "RDocument.h"
 #include "RTextStyle.h"
+#include "RPluginLoader.h"
+
+#include <QFileInfo>
 
 RPropertyTypeId RTextBasedEntity::PropertyCustom;
 RPropertyTypeId RTextBasedEntity::PropertyHandle;
@@ -93,6 +96,27 @@ void RTextBasedEntity::init() {
     RTextBasedEntity::PropertyVAlign.generateId(RTextBasedEntity::getRtti(), QT_TRANSLATE_NOOP("REntity", "Alignment"), QT_TRANSLATE_NOOP("REntity", "Vertical"));
     RTextBasedEntity::PropertyBackward.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Backward"));
     RTextBasedEntity::PropertyUpsideDown.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Upside Down"));
+}
+
+/**
+ * \return True if text styles and the x-scale of texts are offered in the
+ * user interface. These are features of QCAD Professional: without its
+ * script plugin, the properties "Style" and "X Scale" of texts are marked
+ * as invisible. They are still part of the data model, of import and
+ * of export.
+ */
+bool RTextBasedEntity::hasTextStyleSupport() {
+    static int cached = -1;
+    if (cached!=-1) {
+        return cached==1;
+    }
+    // same check as hasPlugin("PROTOOLS") in scripts/library.js:
+    bool ret = RPluginLoader::hasPlugin("PROTOOLS") || QFileInfo("scripts/Pro").exists();
+    if (RPluginLoader::countPlugins()>0) {
+        // plugins are loaded, result is final:
+        cached = ret ? 1 : 0;
+    }
+    return ret;
 }
 
 /**
@@ -284,6 +308,9 @@ QPair<QVariant, RPropertyAttributes> RTextBasedEntity::getProperty(
                 attr.setChoices(list);
             }
             attr.setAffectsOtherProperties(true);
+            if (!hasTextStyleSupport()) {
+                attr.setInvisible(true);
+            }
             QString n = getData().getTextStyleName();
             if (n.isEmpty()) {
                 n = getCustomTextStyleLabel();
@@ -304,7 +331,11 @@ QPair<QVariant, RPropertyAttributes> RTextBasedEntity::getProperty(
     } else if (propertyTypeId == PropertyAngle) {
         return qMakePair(QVariant(getData().angle), RPropertyAttributes(RPropertyAttributes::Angle));
     } else if (propertyTypeId == PropertyXScale) {
-        return qMakePair(QVariant(getData().xScale), getTextStyleValueAttributes(RPropertyAttributes(RPropertyAttributes::UnitLess)));
+        RPropertyAttributes attr(RPropertyAttributes::UnitLess);
+        if (!hasTextStyleSupport()) {
+            attr.setInvisible(true);
+        }
+        return qMakePair(QVariant(getData().xScale), getTextStyleValueAttributes(attr));
     } else if (propertyTypeId == PropertyBold) {
         return qMakePair(QVariant(getData().isBold()), getTextStyleValueAttributes(RPropertyAttributes()));
     } else if (propertyTypeId == PropertyItalic) {
