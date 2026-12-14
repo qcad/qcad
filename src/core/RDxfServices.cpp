@@ -20,6 +20,7 @@
 #include <QTemporaryFile>
 
 #include "RDocument.h"
+#include "RSettings.h"
 #include "RDxfServices.h"
 #include "REllipse.h"
 #include "RLinetypeListImperial.h"
@@ -2306,15 +2307,32 @@ void RDxfServices::autoFixLinetypePattern(RLinetypePattern& pattern) {
 }
 
 /**
+ * Marks the given document as written by a QCAD version that supports text
+ * styles. Called by the exporters together with updating the variable
+ * "QCADVersion".
+ */
+void RDxfServices::setTextStyleSupportVariable(RDocument& doc) {
+    doc.setVariable("QCADTextStyles", RSettings::getVersionString());
+}
+
+/**
  * \return True if the given document was loaded from a file written by a
  * QCAD version that did not support text styles. Such files contain
  * generated text style records ("textstyleN", "QCADDimTextStyle", see
  * RTextStyle::isAutoStyleName) which are not marked as generated.
+ *
+ * Versions with text style support write the variable "QCADTextStyles" with
+ * the same value as "QCADVersion". Versions without text style support
+ * keep that variable when they save the file but update "QCADVersion".
  */
 bool RDxfServices::hasLegacyAutoTextStyles(const RDocument& doc) {
-    int fileQCADVersion = getFileQCADVersion(doc);
-    // 27.1.1.0 is the last version without text style support:
-    return fileQCADVersion>0 && fileQCADVersion<=27010100;
+    if (getFileQCADVersion(doc)<=0) {
+        // not written by QCAD:
+        return false;
+    }
+    QString fileVersionStr = doc.getVariable("QCADVersion", "").toString();
+    QString textStylesStr = doc.getVariable("QCADTextStyles", "").toString();
+    return textStylesStr.isEmpty() || textStylesStr!=fileVersionStr;
 }
 
 int RDxfServices::getFileQCADVersion(const RDocument& doc) {
