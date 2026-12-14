@@ -53,6 +53,19 @@
             </property>
            </widget>
           </item>
+          <item>
+           <widget class="QToolButton" name="MainStyleAdd">
+            <property name="toolTip">
+             <string>New text style from the current settings</string>
+            </property>
+            <property name="text">
+             <string notr="true">+</string>
+            </property>
+            <property name="autoRaise">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
          </layout>
         </item>
         <item>

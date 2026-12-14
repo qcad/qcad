@@ -91,6 +91,8 @@ function TextDialog(mode) {
 
 TextDialog.prototype = {};
 TextDialog.basePath = includeBasePath;
+// text style preferences and dialog of QCAD Professional:
+TextDialog.textStyleSettingsPath = "scripts/Pro/Edit/DrawingPreferences/TextStyleSettings";
 
 TextDialog.Mode = {
     Text : 0,
@@ -186,6 +188,43 @@ TextDialog.prototype.mainStyleActivated = function(index) {
     }
     this.dialog.findChild("MainXScale").setValue(textStyle.getWidthFactor());
     this.mainStyleUpdateEnabled = enabled;
+};
+
+/**
+ * Called when the user clicks the button to add a text style: shows a dialog
+ * to create a new text style, preset with the main font settings of this
+ * dialog. The new text style is added to the drawing and chosen for the
+ * text.
+ */
+TextDialog.prototype.addMainStyle = function() {
+    if (!hasTextStyleSupport() || isNull(this.document)) {
+        return;
+    }
+
+    // text style dialog of QCAD Professional:
+    include(TextDialog.textStyleSettingsPath + "/TextStyleSettings.js");
+    if (typeof(TextStyleSettings)==="undefined" || !isFunction(TextStyleSettings.createTextStyle)) {
+        return;
+    }
+
+    var defaults = {
+        fontName: this.dialog.findChild("MainFont").currentText,
+        bold: this.dialog.findChild("MainBold").checked,
+        italic: this.dialog.findChild("MainItalic").checked,
+        textHeight: this.dialog.findChild("MainHeight").getValue(),
+        widthFactor: this.dialog.findChild("MainXScale").getValue()
+    };
+
+    var textStyleId = TextStyleSettings.createTextStyle(this.dialog, this.document, defaults);
+    if (textStyleId===RObject.INVALID_ID) {
+        return;
+    }
+
+    // list the new text style, choose it and show its values:
+    var comboMainStyle = this.dialog.findChild("MainStyle");
+    this.initStyleComboBox(comboMainStyle);
+    this.activateStyle(comboMainStyle, textStyleId);
+    this.mainStyleActivated(comboMainStyle.currentIndex);
 };
 
 /**
@@ -290,9 +329,18 @@ TextDialog.prototype.show =  function(textDataIn) {
     // are custom texts, existing texts keep their style unless their font,
     // format, height or x-scale is changed:
     var textStyleSupport = hasTextStyleSupport();
+    var buttonMainStyleAdd = this.dialog.findChild("MainStyleAdd");
     if (!textStyleSupport) {
         comboMainStyle.hide();
         this.dialog.findChild("MainStyleLabel").hide();
+        buttonMainStyleAdd.hide();
+    }
+    else {
+        var addIcon = autoIconPath(TextDialog.textStyleSettingsPath + "/AddTextStyle.svg");
+        if (!isNull(addIcon) && addIcon.length!==0 && new QFileInfo(addIcon).exists()) {
+            buttonMainStyleAdd.icon = new QIcon(addIcon);
+        }
+        buttonMainStyleAdd.clicked.connect(this, this.addMainStyle);
     }
     comboMainStyle["activated(int)"].connect(this, this.mainStyleActivated);
 
