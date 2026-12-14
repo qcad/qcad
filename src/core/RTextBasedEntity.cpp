@@ -95,6 +95,69 @@ void RTextBasedEntity::init() {
     RTextBasedEntity::PropertyUpsideDown.generateId(RTextBasedEntity::getRtti(), "", QT_TRANSLATE_NOOP("REntity", "Upside Down"));
 }
 
+/**
+ * \return The given attributes for a property whose value is defined by the
+ * text style of this text. If this text has a text style, changing such a
+ * property can turn the text into a custom text, which has to be recorded
+ * for undo / redo.
+ */
+RPropertyAttributes RTextBasedEntity::getTextStyleValueAttributes(RPropertyAttributes attr) const {
+    if (getData().getTextStyleId()!=RObject::INVALID_ID) {
+        attr.setAffectsOtherProperties(true);
+    }
+    return attr;
+}
+
+/**
+ * Called after the given property has been set. Turns this text into a
+ * custom text (no text style) if the property is defined by the text style
+ * of this text and its value is now different from that of the text style.
+ *
+ * Does nothing while auto updates are blocked (undo / redo, import), where
+ * the text style reference is set explicitly.
+ */
+void RTextBasedEntity::updateTextStyleReference(RPropertyTypeId propertyTypeId) {
+    RTextBasedData& d = getData();
+    if (d.getTextStyleId()==RObject::INVALID_ID || d.getAutoUpdatesBlocked()) {
+        return;
+    }
+    const RDocument* doc = getDocument();
+    if (doc==NULL) {
+        return;
+    }
+    QSharedPointer<RTextStyle> style = doc->queryTextStyleDirect(d.getTextStyleId());
+    if (style.isNull()) {
+        return;
+    }
+
+    bool deviates = false;
+    if (propertyTypeId == PropertyFontName) {
+        deviates = d.getFontName().compare(style->getFontName(), Qt::CaseInsensitive)!=0;
+    }
+    else if (propertyTypeId == PropertyBold) {
+        deviates = d.isBold()!=style->isBold();
+    }
+    else if (propertyTypeId == PropertyItalic) {
+        deviates = d.isItalic()!=style->isItalic();
+    }
+    else if (propertyTypeId == PropertyXScale) {
+        deviates = !RMath::fuzzyCompare(d.getXScale(), style->getWidthFactor());
+    }
+    else if (propertyTypeId == PropertyHeight) {
+        deviates = style->hasFixedTextHeight() && !RMath::fuzzyCompare(d.getTextHeight(), style->getTextHeight());
+    }
+    else if (propertyTypeId == PropertyBackward) {
+        deviates = d.isSimple() && d.isBackward()!=style->isBackward();
+    }
+    else if (propertyTypeId == PropertyUpsideDown) {
+        deviates = d.isSimple() && d.isUpsideDown()!=style->isUpsideDown();
+    }
+
+    if (deviates) {
+        d.setTextStyleId(RObject::INVALID_ID);
+    }
+}
+
 bool RTextBasedEntity::setProperty(RPropertyTypeId propertyTypeId,
         const QVariant& value, RTransaction* transaction) {
     bool ret = REntity::setProperty(propertyTypeId, value, transaction);
@@ -189,6 +252,10 @@ bool RTextBasedEntity::setProperty(RPropertyTypeId propertyTypeId,
     if (ret) {
         getData().update();
     }
+    if (ret) {
+        updateTextStyleReference(propertyTypeId);
+    }
+
     return ret;
 }
 
@@ -229,19 +296,19 @@ QPair<QVariant, RPropertyAttributes> RTextBasedEntity::getProperty(
             return qMakePair(QVariant(getData().getTextStyleId()), RPropertyAttributes(RPropertyAttributes::AffectsOtherProperties));
         }
     } else if (propertyTypeId == PropertyFontName) {
-        return qMakePair(QVariant(getData().fontName), RPropertyAttributes(RPropertyAttributes::Style));
+        return qMakePair(QVariant(getData().fontName), getTextStyleValueAttributes(RPropertyAttributes(RPropertyAttributes::Style)));
     } else if (propertyTypeId == PropertyHeight) {
-        return qMakePair(QVariant(getData().textHeight), RPropertyAttributes());
+        return qMakePair(QVariant(getData().textHeight), getTextStyleValueAttributes(RPropertyAttributes()));
     } else if (propertyTypeId == PropertyWidth) {
         return qMakePair(QVariant(getData().textWidth), RPropertyAttributes());
     } else if (propertyTypeId == PropertyAngle) {
         return qMakePair(QVariant(getData().angle), RPropertyAttributes(RPropertyAttributes::Angle));
     } else if (propertyTypeId == PropertyXScale) {
-        return qMakePair(QVariant(getData().xScale), RPropertyAttributes(RPropertyAttributes::UnitLess));
+        return qMakePair(QVariant(getData().xScale), getTextStyleValueAttributes(RPropertyAttributes(RPropertyAttributes::UnitLess)));
     } else if (propertyTypeId == PropertyBold) {
-        return qMakePair(QVariant(getData().isBold()), RPropertyAttributes());
+        return qMakePair(QVariant(getData().isBold()), getTextStyleValueAttributes(RPropertyAttributes()));
     } else if (propertyTypeId == PropertyItalic) {
-        return qMakePair(QVariant(getData().isItalic()), RPropertyAttributes());
+        return qMakePair(QVariant(getData().isItalic()), getTextStyleValueAttributes(RPropertyAttributes()));
     } else if (propertyTypeId == PropertyLineSpacingFactor) {
         return qMakePair(QVariant(getData().lineSpacingFactor), RPropertyAttributes(RPropertyAttributes::UnitLess));
     } else if (propertyTypeId == PropertyHAlign) {
@@ -251,9 +318,9 @@ QPair<QVariant, RPropertyAttributes> RTextBasedEntity::getProperty(
 //        return qMakePair(QVariant(getData().verticalAlignment), RPropertyAttributes(RPropertyAttributes::AffectsOtherProperties));
         return qMakePair(QVariant(getData().verticalAlignment), RPropertyAttributes());
     } else if (propertyTypeId == PropertyBackward) {
-        return qMakePair(QVariant(getData().isBackward()), RPropertyAttributes(isSimple() ? RPropertyAttributes::NoOptions : RPropertyAttributes::Invisible));
+        return qMakePair(QVariant(getData().isBackward()), getTextStyleValueAttributes(RPropertyAttributes(isSimple() ? RPropertyAttributes::NoOptions : RPropertyAttributes::Invisible)));
     } else if (propertyTypeId == PropertyUpsideDown) {
-        return qMakePair(QVariant(getData().isUpsideDown()), RPropertyAttributes(isSimple() ? RPropertyAttributes::NoOptions : RPropertyAttributes::Invisible));
+        return qMakePair(QVariant(getData().isUpsideDown()), getTextStyleValueAttributes(RPropertyAttributes(isSimple() ? RPropertyAttributes::NoOptions : RPropertyAttributes::Invisible)));
     }
 
     return REntity::getProperty(propertyTypeId, humanReadable, noAttributes, showOnRequest);

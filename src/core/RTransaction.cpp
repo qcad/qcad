@@ -890,8 +890,10 @@ bool RTransaction::addObject(QSharedPointer<RObject> object,
                     break;
                 }
                 // properties that change the values of other properties when
-                // set (e.g. the text style of a text):
-                if (newProperty.second.affectsOtherProperties()) {
+                // set (e.g. the text style of a text, or the font of a text
+                // with a text style, which turns it into a custom text):
+                if (newProperty.second.affectsOtherProperties() ||
+                    oldObject->getProperty(pid).second.affectsOtherProperties()) {
                     all = true;
                     break;
                 }

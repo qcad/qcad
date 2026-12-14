@@ -90,6 +90,15 @@ public:
         return getData().getRotatedBoundingBox();
     }
 
+    /**
+     * \nonscriptable
+     */
+    RPropertyAttributes getTextStyleValueAttributes(RPropertyAttributes attr) const;
+    /**
+     * \nonscriptable
+     */
+    void updateTextStyleReference(RPropertyTypeId propertyTypeId);
+
     virtual bool setProperty(RPropertyTypeId propertyTypeId, const QVariant& value,
         RTransaction* transaction=NULL);
     virtual QPair<QVariant, RPropertyAttributes> getProperty(

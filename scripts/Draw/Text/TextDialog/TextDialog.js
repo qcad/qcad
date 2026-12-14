@@ -175,11 +175,47 @@ TextDialog.prototype.mainStyleActivated = function(index) {
         return;
     }
 
+    // don't switch to "Custom" while the values are filled in:
+    var enabled = this.mainStyleUpdateEnabled;
+    this.mainStyleUpdateEnabled = false;
     activateFont(this.dialog.findChild("MainFont"), textStyle.getFontName());
     this.dialog.findChild("MainBold").checked = textStyle.isBold();
     this.dialog.findChild("MainItalic").checked = textStyle.isItalic();
     if (textStyle.hasFixedTextHeight()) {
         this.dialog.findChild("MainHeight").setValue(textStyle.getTextHeight());
+    }
+    this.mainStyleUpdateEnabled = enabled;
+};
+
+/**
+ * Called when the user changes the main font, its format or the height:
+ * switches the text style to "Custom" if the values are no longer those of
+ * the chosen text style.
+ */
+TextDialog.prototype.updateMainStyle = function() {
+    if (this.mainStyleUpdateEnabled!==true || isNull(this.dialog)) {
+        return;
+    }
+    var comboMainStyle = this.dialog.findChild("MainStyle");
+    var textStyleId = this.getStyleId(comboMainStyle);
+    if (textStyleId===RObject.INVALID_ID || isNull(this.document)) {
+        return;
+    }
+    var textStyle = this.document.queryTextStyle(textStyleId);
+    if (isNull(textStyle)) {
+        return;
+    }
+
+    var fontName = this.dialog.findChild("MainFont").currentFont.family();
+    var deviates = fontName.toLowerCase()!==textStyle.getFontName().toLowerCase() ||
+            this.dialog.findChild("MainBold").checked!==textStyle.isBold() ||
+            this.dialog.findChild("MainItalic").checked!==textStyle.isItalic();
+    if (!deviates && textStyle.hasFixedTextHeight()) {
+        var height = this.dialog.findChild("MainHeight").getValue();
+        deviates = !isNumber(height) || Math.abs(height-textStyle.getTextHeight())>1.0e-9;
+    }
+    if (deviates) {
+        comboMainStyle.currentIndex = 0;
     }
 };
 
@@ -541,7 +577,11 @@ TextDialog.prototype.show =  function(textDataIn) {
     //this.colorChanged();
 
     // exec text dialog:
+    // from here on, changing the main font, format or height switches the
+    // text style to "Custom" if the values deviate from the text style:
+    this.mainStyleUpdateEnabled = true;
     var res = this.dialog.exec();
+    this.mainStyleUpdateEnabled = false;
     if (this.tabWidget.currentIndex===0) {
         this.updateSource(true);
     }
@@ -568,8 +608,8 @@ TextDialog.prototype.show =  function(textDataIn) {
         textDataOut = textDataIn;
     }
 
-    // text style: a newly assigned text style is applied first, the values
-    // in the dialog can deviate from it:
+    // text style: a newly assigned text style is applied first (values that
+    // are not shown in the dialog, e.g. the width factor):
     var textStyleId = this.getStyleId(comboMainStyle);
     if (textStyleId!==RObject.INVALID_ID && textStyleId!==textDataOut.getTextStyleId() && !isNull(this.document)) {
         var textStyle = this.document.queryTextStyle(textStyleId);
@@ -1240,6 +1280,8 @@ TextDialog.prototype.getMainFont = function() {
  * Called when user changes the main font (initial font for text).
  */
 TextDialog.prototype.mainFontChanged = function() {
+    this.updateMainStyle();
+
     var font = this.getMainFont();
     if (font.pointSizeF()>RS.PointTolerance) {
         this.fontHeightFactor = RSettings.getDoubleValue("Text/PreviewFontSize", 14.0) / font.pointSizeF();

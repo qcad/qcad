@@ -1305,6 +1305,23 @@ PropertyEditorImpl.prototype.initControls = function(propertyTypeId, onlyChanges
                     objectName, propertyTypeId, onlyChanges, control);
     }
 
+    // Text style: combo box with "Custom" (no text style, text with its own
+    // formatting) and the names of all text styles of the drawing:
+    else if (propertyTypeId.getId()===RTextBasedEntity.PropertyTextStyle.getId()) {
+        var textStyleNames = [ RTextBasedEntity.getCustomTextStyleLabel() ];
+        var tsDoc = EAction.getDocument();
+        if (!isNull(tsDoc)) {
+            var tsNames = tsDoc.getTextStyleNames();
+            tsNames.sort(Array.alphaNumericalSorter);
+            textStyleNames = textStyleNames.concat(tsNames);
+        }
+        // names as item data: the property is set by name, which also
+        // applies the values of the text style to the text:
+        controls = this.initChoiceControls(
+                    objectName, propertyTypeId, onlyChanges, control,
+                    textStyleNames, textStyleNames);
+    }
+
     // List:
     else if (getTypeOf(value)==="array") {
         var indexControlObjectName = PropertyEditorImpl.getIndexControlObjectName(propertyTypeId.getPropertyGroupTitle());
