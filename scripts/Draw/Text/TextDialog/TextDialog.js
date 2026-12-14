@@ -184,11 +184,13 @@ TextDialog.prototype.mainStyleActivated = function(index) {
     if (textStyle.hasFixedTextHeight()) {
         this.dialog.findChild("MainHeight").setValue(textStyle.getTextHeight());
     }
+    this.dialog.findChild("MainXScale").setValue(textStyle.getWidthFactor());
     this.mainStyleUpdateEnabled = enabled;
 };
 
 /**
- * Called when the user changes the main font, its format or the height:
+ * Called when the user changes the main font, its format, the height or
+ * the x-scale:
  * switches the text style to "Custom" if the values are no longer those of
  * the chosen text style.
  */
@@ -213,6 +215,10 @@ TextDialog.prototype.updateMainStyle = function() {
     if (!deviates && textStyle.hasFixedTextHeight()) {
         var height = this.dialog.findChild("MainHeight").getValue();
         deviates = !isNumber(height) || Math.abs(height-textStyle.getTextHeight())>1.0e-9;
+    }
+    if (!deviates) {
+        var xScale = this.dialog.findChild("MainXScale").getValue();
+        deviates = !isNumber(xScale) || Math.abs(xScale-textStyle.getWidthFactor())>1.0e-9;
     }
     if (deviates) {
         comboMainStyle.currentIndex = 0;
@@ -285,6 +291,10 @@ TextDialog.prototype.show =  function(textDataIn) {
     // main font height:
     var editMainHeight = this.dialog.findChild("MainHeight");
     editMainHeight.valueChanged.connect(this, this.mainFontChanged);
+
+    // main font x-scale (width factor):
+    var editMainXScale = this.dialog.findChild("MainXScale");
+    editMainXScale.valueChanged.connect(this, this.updateMainStyle);
 
     // main font bold:
     var checkMainBold = this.dialog.findChild("MainBold");
@@ -399,6 +409,7 @@ TextDialog.prototype.show =  function(textDataIn) {
         checkMainBold.checked = textDataIn.isBold();
         checkMainItalic.checked = textDataIn.isItalic();
         editMainHeight.setValue(textDataIn.getTextHeight());
+        editMainXScale.setValue(textDataIn.getXScale());
 
         this.sourceEdit.setPlainText(textDataIn.getEscapedText());
         this.updateRichText(true);
@@ -623,6 +634,10 @@ TextDialog.prototype.show =  function(textDataIn) {
     textDataOut.setBold(checkMainBold.checked);
     textDataOut.setItalic(checkMainItalic.checked);
     textDataOut.setTextHeight(editMainHeight.getValue());
+    var xScale = editMainXScale.getValue();
+    if (isNumber(xScale) && xScale>0.0) {
+        textDataOut.setXScale(xScale);
+    }
 
     if (buttonTopLeft.checked || buttonTopCenter.checked || buttonTopRight.checked) {
         textDataOut.setVAlign(RS.VAlignTop);

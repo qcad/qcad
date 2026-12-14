@@ -99,6 +99,36 @@
          </layout>
         </item>
         <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutMainXScale">
+          <item>
+           <widget class="QLabel" name="MainXScaleLabel">
+            <property name="text">
+             <string>X Scale:</string>
+            </property>
+            <property name="buddy">
+             <cstring>MainXScale</cstring>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="RMathLineEdit" name="MainXScale">
+            <property name="toolTip">
+             <string>Width factor of the text (1: normal width)</string>
+            </property>
+            <property name="text">
+             <string notr="true">1.0</string>
+            </property>
+            <property name="angle" stdset="0">
+             <bool>false</bool>
+            </property>
+            <property name="defaultUnit" stdset="0">
+             <number>0</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
          <widget class="QCheckBox" name="MainBold">
           <property name="text">
            <string>Bold</string>
