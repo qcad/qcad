@@ -1207,6 +1207,8 @@ function entityTypeToClass(type) {
         return "RView";
     case RS.ObjectDimStyle:
         return "RDimStyle";
+    case RS.ObjectTextStyle:
+        return "RTextStyle";
 
     case RS.EntityAll:
         return "REntity";
@@ -1316,6 +1318,8 @@ function entityTypeToString(type, plural) {
         return plural ? qsTr("Views") : qsTr("View");
     case RS.ObjectDimStyle:
         return plural ? qsTr("Dimension Styles") : qsTr("Dimension Style");
+    case RS.ObjectTextStyle:
+        return plural ? qsTr("Text Styles") : qsTr("Text Style");
 
     case RS.EntityAll:
         return plural ? qsTr("Entities") : qsTr("Entity");

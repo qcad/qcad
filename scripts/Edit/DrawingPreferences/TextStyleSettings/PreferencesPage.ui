@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TextStyleSettings</class>
+ <widget class="QWidget" name="TextStyleSettings">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>480</width>
+    <height>420</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QGridLayout" name="gridLayoutTop">
+     <item row="0" column="0">
+      <widget class="QLabel" name="StyleNameLabel">
+       <property name="text">
+        <string>Style:</string>
+       </property>
+       <property name="buddy">
+        <cstring>StyleName</cstring>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QComboBox" name="StyleName">
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+         <horstretch>1</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>160</width>
+         <height>0</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QPushButton" name="New">
+       <property name="text">
+        <string>New...</string>
+       </property>
+       <property name="autoDefault">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QPushButton" name="Activate">
+       <property name="toolTip">
+        <string>Make this style the current text style</string>
+       </property>
+       <property name="text">
+        <string>Activate</string>
+       </property>
+       <property name="autoDefault">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="2">
+      <widget class="QPushButton" name="Rename">
+       <property name="text">
+        <string>Rename...</string>
+       </property>
+       <property name="autoDefault">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="3">
+      <widget class="QPushButton" name="Delete">
+       <property name="text">
+        <string>Delete</string>
+       </property>
+       <property name="autoDefault">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="TextGroup">
+     <property name="title">
+      <string>Text</string>
+     </property>
+     <layout class="QFormLayout" name="formLayoutText">
+      <item row="0" column="0">
+       <widget class="QLabel" name="FontLabel">
+        <property name="text">
+         <string>Font:</string>
+        </property>
+        <property name="buddy">
+         <cstring>Font</cstring>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QFontComboBox" name="Font"/>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="FormatLabel">
+        <property name="text">
+         <string>Format:</string>
+        </property>
+        <property name="buddy">
+         <cstring>Format</cstring>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="Format"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="HeightGroup">
+     <property name="title">
+      <string>Height</string>
+     </property>
+     <layout class="QFormLayout" name="formLayoutHeight">
+      <item row="0" column="0">
+       <widget class="QLabel" name="HeightLabel">
+        <property name="text">
+         <string>Height:</string>
+        </property>
+        <property name="buddy">
+         <cstring>Height</cstring>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="RMathLineEdit" name="Height">
+        <property name="toolTip">
+         <string>Fixed text height of this style or 0 if the style does not fix the text height</string>
+        </property>
+        <property name="text">
+         <string notr="true">0</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLabel" name="HeightHint">
+        <property name="text">
+         <string>0: the style does not fix the text height</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="OrientationGroup">
+     <property name="title">
+      <string>Orientation</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayoutOrientation">
+      <item row="0" column="0">
+       <widget class="QCheckBox" name="Backwards">
+        <property name="text">
+         <string>Backwards</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLabel" name="WidthFactorLabel">
+        <property name="text">
+         <string>Width factor:</string>
+        </property>
+        <property name="buddy">
+         <cstring>WidthFactor</cstring>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="RMathLineEdit" name="WidthFactor">
+        <property name="text">
+         <string notr="true">1</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QCheckBox" name="UpsideDown">
+        <property name="text">
+         <string>Upside down</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>RMathLineEdit</class>
+   <extends>QLineEdit</extends>
+   <header>RMathLineEdit.h</header>
+  </customwidget>
+ </customwidgets>
+ <tabstops>
+  <tabstop>StyleName</tabstop>
+  <tabstop>New</tabstop>
+  <tabstop>Activate</tabstop>
+  <tabstop>Rename</tabstop>
+  <tabstop>Delete</tabstop>
+  <tabstop>Font</tabstop>
+  <tabstop>Format</tabstop>
+  <tabstop>Height</tabstop>
+  <tabstop>WidthFactor</tabstop>
+  <tabstop>Backwards</tabstop>
+  <tabstop>UpsideDown</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

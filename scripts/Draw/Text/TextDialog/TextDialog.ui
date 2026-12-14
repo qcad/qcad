@@ -29,6 +29,33 @@
        </property>
        <layout class="QVBoxLayout" name="verticalLayout_2">
         <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutMainStyle">
+          <item>
+           <widget class="QLabel" name="MainStyleLabel">
+            <property name="text">
+             <string>Style:</string>
+            </property>
+            <property name="buddy">
+             <cstring>MainStyle</cstring>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="MainStyle">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>1</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>Text style or "Custom" for a text without text style</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
          <widget class="QFontComboBox" name="MainFont">
           <property name="minimumSize">
            <size>

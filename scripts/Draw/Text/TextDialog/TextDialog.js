@@ -102,6 +102,87 @@ TextDialog.prototype.setMode = function(mode) {
     this.mode = mode;
 };
 
+/**
+ * Fills the given combo box with the entry "Custom" (no text style) and the
+ * text styles of the current document.
+ */
+TextDialog.prototype.initStyleComboBox = function(comboBox) {
+    this.document = EAction.getDocument();
+
+    comboBox.clear();
+    comboBox.addItem(RTextBasedEntity.getCustomTextStyleLabel(), RObject.INVALID_ID);
+    if (isNull(this.document)) {
+        return;
+    }
+
+    var names = this.document.getTextStyleNames();
+    names.sort(function(a, b) {
+        var sa = RTextStyle.isStandardName(a);
+        var sb = RTextStyle.isStandardName(b);
+        if (sa!==sb) {
+            return sa ? -1 : 1;
+        }
+        return a.toLowerCase().localeCompare(b.toLowerCase());
+    });
+    for (var i=0; i<names.length; i++) {
+        comboBox.addItem(names[i], this.document.getTextStyleId(names[i]));
+    }
+};
+
+/**
+ * Shows the text style with the given ID in the given combo box or "Custom"
+ * if there is no such text style.
+ */
+TextDialog.prototype.activateStyle = function(comboBox, textStyleId) {
+    var index = 0;
+    if (textStyleId!==RObject.INVALID_ID) {
+        index = comboBox.findData(textStyleId);
+        if (index<0) {
+            index = 0;
+        }
+    }
+    comboBox.currentIndex = index;
+};
+
+/**
+ * \return ID of the text style chosen in the given combo box or
+ * RObject.INVALID_ID for "Custom".
+ */
+TextDialog.prototype.getStyleId = function(comboBox) {
+    if (comboBox.currentIndex<=0) {
+        return RObject.INVALID_ID;
+    }
+    var id = comboBox.itemData(comboBox.currentIndex);
+    if (!isNumber(id)) {
+        return RObject.INVALID_ID;
+    }
+    return id;
+};
+
+/**
+ * Called when the user chooses a text style: shows the font, the format
+ * and the height (if fixed) of the text style. "Custom" leaves the values
+ * as they are.
+ */
+TextDialog.prototype.mainStyleActivated = function(index) {
+    var comboMainStyle = this.dialog.findChild("MainStyle");
+    var textStyleId = this.getStyleId(comboMainStyle);
+    if (textStyleId===RObject.INVALID_ID || isNull(this.document)) {
+        return;
+    }
+    var textStyle = this.document.queryTextStyle(textStyleId);
+    if (isNull(textStyle)) {
+        return;
+    }
+
+    activateFont(this.dialog.findChild("MainFont"), textStyle.getFontName());
+    this.dialog.findChild("MainBold").checked = textStyle.isBold();
+    this.dialog.findChild("MainItalic").checked = textStyle.isItalic();
+    if (textStyle.hasFixedTextHeight()) {
+        this.dialog.findChild("MainHeight").setValue(textStyle.getTextHeight());
+    }
+};
+
 TextDialog.prototype.getTextDocument = function() {
     return this.textEdit.document;
 };
@@ -156,6 +237,14 @@ TextDialog.prototype.show =  function(textDataIn) {
     initFontComboBox(comboFont);
 
     comboMainFont.currentFontChanged.connect(this, this.mainFontChanged);
+
+    // text style: "Custom" (no text style) or one of the text styles of the document:
+    var comboMainStyle = this.dialog.findChild("MainStyle");
+    // state is not handled by WidgetFactory:
+    comboMainStyle.setProperty("Loaded", true);
+    comboMainStyle.setProperty("Saved", true);
+    this.initStyleComboBox(comboMainStyle);
+    comboMainStyle["activated(int)"].connect(this, this.mainStyleActivated);
 
     // main font height:
     var editMainHeight = this.dialog.findChild("MainHeight");
@@ -269,6 +358,7 @@ TextDialog.prototype.show =  function(textDataIn) {
     if (!isNull(textDataIn)) {
         cbSimpleText.checked = textDataIn.isSimple();
         this.initialColor = textDataIn.getColor();
+        this.activateStyle(comboMainStyle, textDataIn.getTextStyleId());
         activateFont(comboMainFont, textDataIn.getFontName());
         checkMainBold.checked = textDataIn.isBold();
         checkMainItalic.checked = textDataIn.isItalic();
@@ -357,6 +447,13 @@ TextDialog.prototype.show =  function(textDataIn) {
         else {
             // font not found: use unknown font anyway:
             comboMainFont.currentText = mainFontName;
+        }
+
+        // last text was created with a text style: use the current text
+        // style of the document, otherwise the remembered settings ("Custom"):
+        if (RSettings.getBoolValue("TextDialog/UseTextStyle", false)===true && !isNull(this.document)) {
+            this.activateStyle(comboMainStyle, this.document.getCurrentTextStyleId());
+            this.mainStyleActivated(comboMainStyle.currentIndex);
         }
 
         this.sourceEdit.setPlainText(RSettings.getStringValue("TextDialog/Source", ""));
@@ -469,6 +566,17 @@ TextDialog.prototype.show =  function(textDataIn) {
         textDataOut = textDataIn;
     }
 
+    // text style: a newly assigned text style is applied first, the values
+    // in the dialog can deviate from it:
+    var textStyleId = this.getStyleId(comboMainStyle);
+    if (textStyleId!==RObject.INVALID_ID && textStyleId!==textDataOut.getTextStyleId() && !isNull(this.document)) {
+        var textStyle = this.document.queryTextStyle(textStyleId);
+        if (!isNull(textStyle)) {
+            textDataOut.applyTextStyle(textStyle);
+        }
+    }
+    textDataOut.setTextStyleId(textStyleId);
+
     textDataOut.setFontName(comboMainFont.currentFont.family());
     textDataOut.setBold(checkMainBold.checked);
     textDataOut.setItalic(checkMainItalic.checked);
@@ -525,6 +633,9 @@ TextDialog.prototype.show =  function(textDataIn) {
     RSettings.setValue("TextDialog/VAlignment", textDataOut.getVAlign());
     RSettings.setValue("TextDialog/HAlignment", textDataOut.getHAlign());
     RSettings.setValue("TextDialog/MainFont", textDataOut.getFontName());
+    if (res && isNull(textDataIn)) {
+        RSettings.setValue("TextDialog/UseTextStyle", textStyleId!==RObject.INVALID_ID);
+    }
 
     destrDialog(this.dialog);
     EAction.activateMainWindow();
