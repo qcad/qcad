@@ -351,6 +351,12 @@ TextDialog.prototype.show =  function(textDataIn) {
     // main font x-scale (width factor):
     var editMainXScale = this.dialog.findChild("MainXScale");
     editMainXScale.valueChanged.connect(this, this.updateMainStyle);
+    if (!textStyleSupport) {
+        // x-scale is not offered without text styles: new texts are not
+        // scaled, existing texts keep their x-scale:
+        editMainXScale.hide();
+        this.dialog.findChild("MainXScaleLabel").hide();
+    }
 
     // main font bold:
     var checkMainBold = this.dialog.findChild("MainBold");
@@ -691,7 +697,7 @@ TextDialog.prototype.show =  function(textDataIn) {
     textDataOut.setItalic(checkMainItalic.checked);
     textDataOut.setTextHeight(editMainHeight.getValue());
     var xScale = editMainXScale.getValue();
-    if (isNumber(xScale) && xScale>0.0) {
+    if (textStyleSupport && isNumber(xScale) && xScale>0.0) {
         textDataOut.setXScale(xScale);
     }
 
