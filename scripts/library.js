@@ -2823,6 +2823,15 @@ function hasPlugin(name) {
 }
 
 /**
+ * \return True if text styles are available in the user interface (style
+ * controls in the text dialog and the property editor, text style
+ * preferences). Text styles are a feature of QCAD Professional.
+ */
+function hasTextStyleSupport() {
+    return hasPlugin("PROTOOLS");
+}
+
+/**
  * Enable / disable easy drag and drop for the given entity.
  * Entities tagged for easy drag and drop can be moved by dragging
  * them while a block reference is selected.

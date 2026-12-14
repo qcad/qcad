@@ -1182,9 +1182,6 @@
     <file alias="scripts/Edit/DrawingPreferences/PointDisplaySettings/PointDisplaySettings.js">../../scripts/Edit/DrawingPreferences/PointDisplaySettings/PointDisplaySettings.js</file>
     <file alias="scripts/Edit/DrawingPreferences/PointDisplaySettings/PointDisplaySettingsInit.js">../../scripts/Edit/DrawingPreferences/PointDisplaySettings/PointDisplaySettingsInit.js</file>
     <file alias="scripts/Edit/DrawingPreferences/PointDisplaySettings/PreferencesPage.ui">../../scripts/Edit/DrawingPreferences/PointDisplaySettings/PreferencesPage.ui</file>
-    <file alias="scripts/Edit/DrawingPreferences/TextStyleSettings/PreferencesPage.ui">../../scripts/Edit/DrawingPreferences/TextStyleSettings/PreferencesPage.ui</file>
-    <file alias="scripts/Edit/DrawingPreferences/TextStyleSettings/TextStyleSettings.js">../../scripts/Edit/DrawingPreferences/TextStyleSettings/TextStyleSettings.js</file>
-    <file alias="scripts/Edit/DrawingPreferences/TextStyleSettings/TextStyleSettingsInit.js">../../scripts/Edit/DrawingPreferences/TextStyleSettings/TextStyleSettingsInit.js</file>
     <file alias="scripts/Edit/DrawingPreferences/UnitSettings/PreferencesPage.ui">../../scripts/Edit/DrawingPreferences/UnitSettings/PreferencesPage.ui</file>
     <file alias="scripts/Edit/DrawingPreferences/UnitSettings/UnitSettings.js">../../scripts/Edit/DrawingPreferences/UnitSettings/UnitSettings.js</file>
     <file alias="scripts/Edit/DrawingPreferences/UnitSettings/UnitSettingsInit.js">../../scripts/Edit/DrawingPreferences/UnitSettings/UnitSettingsInit.js</file>

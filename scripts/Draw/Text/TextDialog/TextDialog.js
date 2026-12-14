@@ -286,6 +286,14 @@ TextDialog.prototype.show =  function(textDataIn) {
     comboMainStyle.setProperty("Loaded", true);
     comboMainStyle.setProperty("Saved", true);
     this.initStyleComboBox(comboMainStyle);
+    // text styles not available: style controls are not shown, new texts
+    // are custom texts, existing texts keep their style unless their font,
+    // format, height or x-scale is changed:
+    var textStyleSupport = hasTextStyleSupport();
+    if (!textStyleSupport) {
+        comboMainStyle.hide();
+        this.dialog.findChild("MainStyleLabel").hide();
+    }
     comboMainStyle["activated(int)"].connect(this, this.mainStyleActivated);
 
     // main font height:
@@ -500,7 +508,7 @@ TextDialog.prototype.show =  function(textDataIn) {
         // has a text style of that name. Otherwise the remembered settings
         // are used ("Custom"):
         var lastStyleName = RSettings.getStringValue("TextDialog/MainStyle", "");
-        if (lastStyleName.length!==0 && !isNull(this.document) && this.document.hasTextStyle(lastStyleName)) {
+        if (textStyleSupport && lastStyleName.length!==0 && !isNull(this.document) && this.document.hasTextStyle(lastStyleName)) {
             this.activateStyle(comboMainStyle, this.document.getTextStyleId(lastStyleName));
             this.mainStyleActivated(comboMainStyle.currentIndex);
         }
@@ -690,7 +698,7 @@ TextDialog.prototype.show =  function(textDataIn) {
     RSettings.setValue("TextDialog/VAlignment", textDataOut.getVAlign());
     RSettings.setValue("TextDialog/HAlignment", textDataOut.getHAlign());
     RSettings.setValue("TextDialog/MainFont", textDataOut.getFontName());
-    if (res && isNull(textDataIn)) {
+    if (res && isNull(textDataIn) && textStyleSupport) {
         // name of the text style used or empty for "Custom":
         var usedStyleName = "";
         if (textStyleId!==RObject.INVALID_ID && !isNull(this.document)) {
