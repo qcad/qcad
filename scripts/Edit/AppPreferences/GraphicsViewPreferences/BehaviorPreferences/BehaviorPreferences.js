@@ -28,6 +28,7 @@ BehaviorPreferences.initPreferences = function(pageWidget, calledByPrefDialog, d
     var widgets = getWidgets(pageWidget);
 
     if (!hasPlugin("PROTOOLS")) {
+        widgets["DoubleClickEditTextInline"].visible = false;
         widgets["DoubleClickEditBlockInPlace"].visible = false;
         widgets["EscapeClearsSelection"].visible = false;
     }

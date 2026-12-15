@@ -59,6 +59,33 @@
         </widget>
        </item>
        <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_5">
+         <item>
+          <widget class="QWidget" name="widget_3" native="true">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>10</width>
+             <height>0</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="DoubleClickEditTextInline">
+           <property name="text">
+            <string>Use inline editor</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
         <widget class="QCheckBox" name="DoubleClickEditHatch">
          <property name="text">
           <string>Double-click to edit hatch</string>
@@ -376,6 +403,7 @@
  <tabstops>
   <tabstop>RightClickToDeselect</tabstop>
   <tabstop>DoubleClickEditText</tabstop>
+  <tabstop>DoubleClickEditTextInline</tabstop>
   <tabstop>DoubleClickEditHatch</tabstop>
   <tabstop>DoubleClickEditBlock</tabstop>
   <tabstop>DoubleClickEditBlockInPlace</tabstop>
@@ -390,6 +418,22 @@
  </tabstops>
  <resources/>
  <connections>
+  <connection>
+   <sender>DoubleClickEditText</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>DoubleClickEditTextInline</receiver>
+   <slot>setEnabled(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>100</x>
+     <y>100</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>120</x>
+     <y>130</y>
+    </hint>
+   </hints>
+  </connection>
   <connection>
    <sender>DoubleClickSelectContour</sender>
    <signal>toggled(bool)</signal>
