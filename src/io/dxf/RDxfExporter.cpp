@@ -381,6 +381,10 @@ bool RDxfExporter::exportFile(const QString& fileName, const QString& nameFilter
             // export all QCAD specific document variables:
             document->setVariable("QCADVersion", RSettings::getVersionString());
             QStringList variables = document->getVariables();
+            // this exporter does not support text styles and writes generated,
+            // unmarked text style records: file must not be seen as written
+            // with text style support (see RDxfServices::hasLegacyAutoTextStyles):
+            variables.removeAll("QCADTextStyles");
             variables.sort();
             for (int i=0; i<variables.size(); i++) {
                 QString key = variables[i];
