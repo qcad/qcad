@@ -26,6 +26,7 @@
 
 #include "ROperation.h"
 
+class RTextBasedEntity;
 class RDocument;
 class RBlock;
 class RBlockReferenceEntity;
@@ -243,6 +244,30 @@ public:
             RTransaction& transaction
             );
 
+    /**
+     * \nonscriptable
+     */
+    void copyEntityTextStyle(
+            RTextBasedEntity& destText,
+            RDocument& src, RDocument& dest,
+            RTransaction& transaction
+            );
+
+    /**
+     * If on, text styles of the destination document are overwritten
+     * with the text styles of the same name of the source document and
+     * the existing texts of the destination that use these styles are
+     * updated. If off (default), copied texts take on the values of the
+     * existing text styles of the destination document.
+     */
+    void setOverwriteTextStyles(bool on) {
+        overwriteTextStyles = on;
+    }
+
+    bool getOverwriteTextStyles() const {
+        return overwriteTextStyles;
+    }
+
     void setCopyEmptyBlocks(bool on) {
         copyEmptyBlocks = on;
     }
@@ -287,6 +312,8 @@ private:
     QMap<QString, RObject::Id> copiedTextStyles;
     QMap<QString, QSharedPointer<RBlock> > copiedBlocks;
     QSet<RObject::Id> copiedBlockContents;
+    bool overwriteTextStyles;
+    bool previewRunning;
     bool copyEmptyBlocks;
     bool copyAllLayers;
     bool keepSelection;

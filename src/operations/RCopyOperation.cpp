@@ -38,6 +38,8 @@ RCopyOperation::RCopyOperation(const RVector& offset, RDocument& src)
       clear(true),
       toModelSpaceBlock(true) {
 
+    // copied text styles replace those of the destination (clipboard):
+    setOverwriteTextStyles(true);
 }
 
 

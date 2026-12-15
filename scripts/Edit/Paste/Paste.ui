@@ -297,6 +297,16 @@
     </widget>
    </item>
    <item>
+    <widget class="QCheckBox" name="OverwriteTextStyles">
+     <property name="toolTip">
+      <string>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</string>
+     </property>
+     <property name="text">
+      <string>Overwrite Text Styles</string>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="Line" name="line_4">
      <property name="orientation">
       <enum>Qt::Vertical</enum>

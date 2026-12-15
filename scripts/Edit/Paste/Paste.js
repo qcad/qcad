@@ -38,6 +38,7 @@ function Paste(guiAction) {
     this.toCurrentLayer = false;
     this.overwriteLayers = false;
     this.overwriteBlocks = false;
+    this.overwriteTextStyles = false;
     this.sourceDocument = RDocument.getClipboard();
 }
 
@@ -61,6 +62,7 @@ Paste.prototype.beginEvent = function() {
         RSettings.setValue("Paste/FlipVertical", false, true);
         RSettings.setValue("Paste/OverwriteBlocks", false, true);
         RSettings.setValue("Paste/OverwriteLayers", false, true);
+        RSettings.setValue("Paste/OverwriteTextStyles", false, true);
         RSettings.setValue("Paste/ToCurrentLayer", false, true);
     }
 
@@ -80,6 +82,15 @@ Paste.prototype.initUiOptions = function(resume, optionsToolBar, forDialog) {
     combo = optionsToolBar.findChild("Rotation");
     if (!isNull(combo)) {
         combo.setCompleter(null);
+    }
+
+    // text styles are only available with QCAD Pro:
+    if (!hasTextStyleSupport()) {
+        var a = optionsToolBar.findChild("OverwriteTextStylesAction");
+        if (!isNull(a)) {
+            a.visible = false;
+        }
+        this.overwriteTextStyles = false;
     }
 };
 
@@ -144,6 +155,7 @@ Paste.prototype.getOperation = function(preview) {
     op.setToCurrentLayer(this.toCurrentLayer);
     op.setOverwriteLayers(this.overwriteLayers);
     op.setOverwriteBlocks(this.overwriteBlocks);
+    op.setOverwriteTextStyles(hasTextStyleSupport() && this.overwriteTextStyles);
     this.initOperation(op);
     var unitFactor = RUnit.convert(1.0, this.sourceDocument.getUnit(), this.getDocument().getUnit());
     this.boundary = op.getBoundary(unitFactor);
@@ -193,3 +205,7 @@ Paste.prototype.slotOverwriteBlocksChanged = function(value) {
     this.updatePreview(true);
 };
 
+Paste.prototype.slotOverwriteTextStylesChanged = function(value) {
+    this.overwriteTextStyles = value;
+    this.updatePreview(true);
+};

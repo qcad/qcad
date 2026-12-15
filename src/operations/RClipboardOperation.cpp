@@ -17,6 +17,7 @@
  * along with QCAD.
  */
 #include "RTextStyle.h"
+#include "RMath.h"
 #include "RTextBasedEntity.h"
 #include <QSet>
 
@@ -34,6 +35,8 @@
 
 
 RClipboardOperation::RClipboardOperation() :
+    overwriteTextStyles(false),
+    previewRunning(false),
     copyEmptyBlocks(false),
     copyAllLayers(false),
     keepSelection(false),
@@ -65,6 +68,8 @@ void RClipboardOperation::copy(RDocument& src, RDocument& dest,
         const RQMapQStringQString& blockProperties) {
 
     bool overwriteLinetypes = false;
+
+    previewRunning = preview;
 
     double unitScale;
     if (src.getUnit()==RS::None) {
@@ -194,7 +199,7 @@ void RClipboardOperation::copy(RDocument& src, RDocument& dest,
                 QSharedPointer<RLinetype> destLinetype = copyEntityLinetype(*attDef, src, dest, overwriteLinetypes, transaction);
                 att->setLinetypeId(destLinetype->getId());
 
-                att->setTextStyleId(copyTextStyle(attDef->getTextStyleId(), src, dest, transaction));
+                copyEntityTextStyle(*att, src, dest, transaction);
 
                 transaction.addObject(att, false);
                 attributeIds.insert(att->getId());
@@ -576,7 +581,7 @@ void RClipboardOperation::copyEntity(
     // text styles travel with text entities by name, custom texts stay custom:
     QSharedPointer<RTextBasedEntity> destText = destEntity.dynamicCast<RTextBasedEntity>();
     if (!destText.isNull()) {
-        destText->setTextStyleId(copyTextStyle(destText->getTextStyleId(), src, dest, transaction));
+        copyEntityTextStyle(*destText, src, dest, transaction);
     }
 
     if (toModelSpaceBlock) {
@@ -609,10 +614,68 @@ void RClipboardOperation::copyEntity(
 }
 
 /**
+ * \return True if the two text styles define the same values (the name is
+ * not compared).
+ */
+static bool sameTextStyleValues(const RTextStyle& a, const RTextStyle& b) {
+    return a.getFontName().compare(b.getFontName(), Qt::CaseInsensitive)==0 &&
+        a.getFontFile()==b.getFontFile() &&
+        a.getBigFontFile()==b.getBigFontFile() &&
+        a.isBold()==b.isBold() &&
+        a.isItalic()==b.isItalic() &&
+        RMath::fuzzyCompare(a.getWidthFactor(), b.getWidthFactor()) &&
+        a.hasFixedTextHeight()==b.hasFixedTextHeight() &&
+        RMath::fuzzyCompare(a.getTextHeight(), b.getTextHeight()) &&
+        RMath::fuzzyCompare(a.getObliqueAngle(), b.getObliqueAngle()) &&
+        a.isBackward()==b.isBackward() &&
+        a.isUpsideDown()==b.isUpsideDown() &&
+        a.isVertical()==b.isVertical();
+}
+
+/**
+ * Sets the text style of the given copied text entity to the corresponding
+ * text style of dest (see copyTextStyle). If dest has a text style of the
+ * same name with other values which is not overwritten, the text takes on
+ * the values of the text style of dest, so that a text never refers to a
+ * style it does not match.
+ */
+void RClipboardOperation::copyEntityTextStyle(
+        RTextBasedEntity& destText,
+        RDocument& src, RDocument& dest,
+        RTransaction& transaction) {
+
+    RObject::Id srcId = destText.getTextStyleId();
+    RObject::Id destId = copyTextStyle(srcId, src, dest, transaction);
+    destText.setTextStyleId(destId);
+
+    if (destId==RObject::INVALID_ID || &src==&dest) {
+        return;
+    }
+    if (overwriteTextStyles) {
+        // style of dest has the values of the style of src
+        // (or will have, for previews):
+        return;
+    }
+
+    QSharedPointer<RTextStyle> srcStyle = src.queryTextStyleDirect(srcId);
+    QSharedPointer<RTextStyle> destStyle = dest.queryTextStyleDirect(destId);
+    if (srcStyle.isNull() || destStyle.isNull()) {
+        return;
+    }
+    if (!sameTextStyleValues(*srcStyle, *destStyle)) {
+        destText.applyTextStyle(*destStyle);
+    }
+}
+
+/**
  * Copies the text style with the given ID from src to dest if dest has no
- * text style with the same name. An existing style of dest is never
- * overwritten: the copied entity then references the existing style of
- * dest and keeps its own property values.
+ * text style with the same name.
+ *
+ * If dest has a text style of the same name and text styles are
+ * overwritten (see setOverwriteTextStyles), the text style of dest gets
+ * the values of the text style of src and the existing texts of dest that
+ * use it are updated. Otherwise the existing text style of dest is used
+ * unchanged.
  *
  * \return ID of the text style in dest or RObject::INVALID_ID for custom
  * texts (no text style).
@@ -644,6 +707,34 @@ RObject::Id RClipboardOperation::copyTextStyle(
         dest.getStorage().setObjectHandle(*destStyle.data(), RObject::INVALID_HANDLE);
         transaction.addObject(destStyle);
         ret = destStyle->getId();
+    }
+    else if (overwriteTextStyles && !previewRunning && &src!=&dest) {
+        QSharedPointer<RTextStyle> oldStyle = dest.queryTextStyle(ret);
+        if (!oldStyle.isNull() && !sameTextStyleValues(*srcStyle, *oldStyle)) {
+            // existing style of dest gets the values of the style of src:
+            QSharedPointer<RTextStyle> destStyle = srcStyle->cloneToTextStyle();
+            destStyle->setDocument(&dest);
+            dest.getStorage().setObjectId(*destStyle.data(), oldStyle->getId());
+            dest.getStorage().setObjectHandle(*destStyle.data(), oldStyle->getHandle());
+            if (destStyle->getName()!=oldStyle->getName() && !destStyle->isStandard()) {
+                destStyle->setName(oldStyle->getName());
+            }
+
+            // existing texts of dest follow their style:
+            QSet<RObject::Id> ids = dest.queryTextStyleEntities(ret);
+            QSet<RObject::Id>::iterator it;
+            for (it=ids.begin(); it!=ids.end(); ++it) {
+                QSharedPointer<REntity> entity = dest.queryEntity(*it);
+                QSharedPointer<RTextBasedEntity> text = entity.dynamicCast<RTextBasedEntity>();
+                if (text.isNull()) {
+                    continue;
+                }
+                text->applyTextStyle(*destStyle);
+                transaction.addObject(text, false);
+            }
+
+            transaction.addObject(destStyle);
+        }
     }
 
     copiedTextStyles.insert(key, ret);
