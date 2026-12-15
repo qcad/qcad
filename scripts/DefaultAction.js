@@ -694,18 +694,6 @@ DefaultAction.prototype.entityDoubleClicked = function(entityId, event) {
         isAttributeDefinitionEntity(entity)) {
 
         if (RSettings.getBoolValue("GraphicsView/DoubleClickEditText", true)===true) {
-            // edit text in place, in the drawing (QCAD Professional):
-            if (isTextEntity(entity) && hasPlugin("PROTOOLS") &&
-                RSettings.getBoolValue("GraphicsView/DoubleClickEditTextInline", false)===true) {
-
-                var inlineScript = "scripts/Pro/Modify/EditTextInline/EditTextInline.js";
-                if (!isNull(RGuiAction.getByScriptFile(inlineScript))) {
-                    include(inlineScript);
-                    EditTextInline.editTextInline(this.di, entity, isNull(event) ? undefined : event.getModelPosition());
-                    return;
-                }
-            }
-
             include("scripts/Modify/EditText/EditText.js");
             EditText.editText(entity);
         }
