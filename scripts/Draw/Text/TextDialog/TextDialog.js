@@ -578,7 +578,17 @@ TextDialog.prototype.initContextMenu = function(edit) {
         // rich text edit only: paste clipboard contents without formatting:
         // (action of the dialog with keyboard shortcut Ctrl+Shift+V)
         if (edit===self.textEdit && pasteIndex!==-1 && !isNull(self.actionPastePlain)) {
-            var actionPastePlain = self.actionPastePlain;
+            // menu entry with the shortcut as part of the text (after a
+            // tab, like the Qt standard entries): shortcuts of actions are
+            // not shown in context menus on all platforms (e.g. macOS):
+            var actionPastePlain = new QAction(
+                self.actionPastePlain.icon,
+                self.actionPastePlain.text + "\t" + self.actionPastePlain.shortcut.toString(QKeySequence.NativeText),
+                menu
+            );
+            actionPastePlain.objectName = "edit-paste-plain-text-menu";
+            actionPastePlain.enabled = self.actionPastePlain.enabled;
+            actionPastePlain.triggered.connect(self, self.pasteAsPlainText);
             if (pasteIndex+1<actions.length) {
                 menu.insertAction(actions[pasteIndex+1], actionPastePlain);
             }
