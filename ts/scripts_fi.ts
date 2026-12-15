@@ -2827,17 +2827,22 @@ Haluatko palauttaa sen?</translation>
 <context>
     <name>DimAngular</name>
     <message>
-        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
+        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+88"/>
         <source>Arc or first of two lines</source>
         <translation>Kaari tai ensimmäinen kahdesta viivasta</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Second line</source>
         <translation>Toinen viiva</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+11"/>
+        <source>Center of dimension arc</source>
+        <translation>Mittakaaren keskipiste</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Dimension arc location</source>
         <translation>Mittakaaren sijainti</translation>
     </message>

@@ -2829,17 +2829,22 @@ Vai vēlaties to atjaunot?</translation>
 <context>
     <name>DimAngular</name>
     <message>
-        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
+        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+88"/>
         <source>Arc or first of two lines</source>
         <translation>Loks vai pirmā no divām līnijām</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Second line</source>
         <translation>Otrā līnija</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+11"/>
+        <source>Center of dimension arc</source>
+        <translation>Dimensiju loka centrs</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Dimension arc location</source>
         <translation>Dimensiju loka atrašanās vieta</translation>
     </message>

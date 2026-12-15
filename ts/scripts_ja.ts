@@ -2825,17 +2825,22 @@ Do you wish to recover it?</source>
 <context>
     <name>DimAngular</name>
     <message>
-        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
+        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+88"/>
         <source>Arc or first of two lines</source>
         <translation>弧または２線分の１本目</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Second line</source>
         <translation>第２の線分</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+11"/>
+        <source>Center of dimension arc</source>
+        <translation>寸法弧の中心</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Dimension arc location</source>
         <translation>寸法弧の位置</translation>
     </message>

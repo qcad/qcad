@@ -2825,17 +2825,22 @@ Kurtarmak ister misiniz?</translation>
 <context>
     <name>DimAngular</name>
     <message>
-        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
+        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+88"/>
         <source>Arc or first of two lines</source>
         <translation>Yay veya iki çizginin ilki</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Second line</source>
         <translation>İkinci çizgi</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+11"/>
+        <source>Center of dimension arc</source>
+        <translation>Ölçü yayı merkezi</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Dimension arc location</source>
         <translation>Ölçü yayı konumu</translation>
     </message>

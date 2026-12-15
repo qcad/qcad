@@ -2827,17 +2827,22 @@ Do you wish to recover it?</source>
 <context>
     <name>DimAngular</name>
     <message>
-        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+80"/>
+        <location filename="../scripts/Draw/Dimension/DimAngular/DimAngular.js" line="+88"/>
         <source>Arc or first of two lines</source>
         <translation>Τόξο ή πρώτη από δύο γραμμές</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Second line</source>
         <translation>Δεύτερη γραμμή</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+11"/>
+        <source>Center of dimension arc</source>
+        <translation>Κέντρο τόξου διάστασης</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Dimension arc location</source>
         <translation>Θέση τόξου διάστασης</translation>
     </message>
