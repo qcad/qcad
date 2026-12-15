@@ -251,7 +251,17 @@ bool RTextBasedEntity::setProperty(RPropertyTypeId propertyTypeId,
         ret = true;
     }
     else if (PropertySimple == propertyTypeId) {
+        bool wasSimple = isSimple();
         setSimple(value.toBool());
+        if (!wasSimple && isSimple() && getTextStyleId()!=RObject::INVALID_ID && getDocument()!=NULL) {
+            // backward and upside down only apply to simple texts:
+            // a text that becomes a simple text takes them from its text style:
+            QSharedPointer<RTextStyle> style = getDocument()->queryTextStyleDirect(getTextStyleId());
+            if (!style.isNull()) {
+                setBackward(style->isBackward());
+                setUpsideDown(style->isUpsideDown());
+            }
+        }
         ret = true;
     }
     else if (PropertyBackward == propertyTypeId) {

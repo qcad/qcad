@@ -681,13 +681,31 @@ TextDialog.prototype.show =  function(textDataIn) {
         textDataOut = textDataIn;
     }
 
+    // simple text or rich text: set first, backward and upside down of a
+    // text style only apply to simple texts:
+    var wasSimple = textDataOut.isSimple();
+    if (this.mode === TextDialog.Mode.Attribute ||
+        this.mode === TextDialog.Mode.AttributeDefinition) {
+        textDataOut.setSimple(true);
+    }
+    else {
+        textDataOut.setSimple(cbSimpleText.checked);
+    }
+
     // text style: a newly assigned text style is applied first (values that
-    // are not shown in the dialog, e.g. the width factor):
+    // are not shown in the dialog, e.g. backward or upside down):
     var textStyleId = this.getStyleId(comboMainStyle);
-    if (textStyleId!==RObject.INVALID_ID && textStyleId!==textDataOut.getTextStyleId() && !isNull(this.document)) {
+    if (textStyleId!==RObject.INVALID_ID && !isNull(this.document)) {
         var textStyle = this.document.queryTextStyle(textStyleId);
         if (!isNull(textStyle)) {
-            textDataOut.applyTextStyle(textStyle);
+            if (textStyleId!==textDataOut.getTextStyleId()) {
+                textDataOut.applyTextStyle(textStyle);
+            }
+            else if (!wasSimple && textDataOut.isSimple()) {
+                // text with a style was turned into a simple text:
+                textDataOut.setBackward(textStyle.isBackward());
+                textDataOut.setUpsideDown(textStyle.isUpsideDown());
+            }
         }
     }
     textDataOut.setTextStyleId(textStyleId);
