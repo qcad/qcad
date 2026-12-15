@@ -132,6 +132,13 @@ TextDialog.prototype.show =  function(textDataIn) {
 
     // initialize dialog controls:
     this.textEdit = this.dialog.findChild("Text");
+    if (RSettings.hasDarkGuiBackground()) {
+        // text area has a bright background in dark mode (see fixHtml):
+        // text cursor is drawn in palette text color, use black for contrast:
+        var p = this.textEdit.palette;
+        p.setColor(QPalette.Text, new QColor(Qt.black));
+        this.textEdit.palette = p;
+    }
     this.sourceEdit = this.dialog.findChild("Source");
     this.tabWidget = this.dialog.findChild("TabWidget");
 
