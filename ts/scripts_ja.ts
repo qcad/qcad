@@ -332,7 +332,7 @@ QCADを再起動してください。</translation>
     <message>
         <location filename="../scripts/Block/AddBlock/AddBlockInit.js" line="+2"/>
         <source>&amp;Add Empty Block</source>
-        <translation>&amp;A ブロック追加</translation>
+        <translation>&amp;A 空のブロックを追加</translation>
     </message>
     <message>
         <location line="+5"/>

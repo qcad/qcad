@@ -31,6 +31,25 @@ TextPreferences.getPreferencesCategory = function() {
 };
 
 TextPreferences.initPreferences = function(pageWidget, calledByPrefDialog, document) {
+    // underline of misspelled words in the text dialog (spell checker module):
+    var cbUnderline = pageWidget.findChild("SpellCheckUnderline");
+    if (!isNull(cbUnderline)) {
+        if (cbUnderline.count===0) {
+            cbUnderline.addItem(qsTr("More Visible"), "Visible");
+            cbUnderline.addItem(qsTr("System"), "System");
+        }
+        var idx = cbUnderline.findData(RSettings.getStringValue("Text/SpellCheckUnderline", "Visible"));
+        cbUnderline.currentIndex = idx===-1 ? 0 : idx;
+        if (typeof(RSpellHighlighter)==="undefined") {
+            // no spell checker module:
+            cbUnderline.visible = false;
+            var lUnderline = pageWidget.findChild("SpellCheckUnderline_Label");
+            if (!isNull(lUnderline)) {
+                lUnderline.visible = false;
+            }
+        }
+    }
+
     var cbUseReducedList = pageWidget.findChild("UseReducedFontList");
     var lReducedList = pageWidget.findChild("ReducedFontList");
     var bCheckAll = pageWidget.findChild("CheckAll");
@@ -108,6 +127,11 @@ TextPreferences.initPreferences = function(pageWidget, calledByPrefDialog, docum
 };
 
 TextPreferences.savePreferences = function(pageWidget, calledByPrefDialog, document) {
+    var cbUnderline = pageWidget.findChild("SpellCheckUnderline");
+    if (!isNull(cbUnderline) && cbUnderline.currentIndex!==-1) {
+        RSettings.setValue("Text/SpellCheckUnderline", cbUnderline.itemData(cbUnderline.currentIndex));
+    }
+
     var cbUseReducedList = pageWidget.findChild("UseReducedFontList");
     var lReducedList = pageWidget.findChild("ReducedFontList");
 

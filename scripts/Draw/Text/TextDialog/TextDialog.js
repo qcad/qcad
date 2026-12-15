@@ -75,6 +75,7 @@ function TextDialog(mode) {
     this.actionCut = undefined;
     this.actionCopy = undefined;
     this.actionPaste = undefined;
+    this.actionPastePlain = undefined;
 
     this.actionOk = undefined;
 
@@ -214,7 +215,7 @@ TextDialog.prototype.show =  function(textDataIn) {
 
     this.initContextMenu(this.textEdit);
     this.initContextMenu(this.sourceEdit);
-    this.initSpellCheck();
+    this.updateSpellCheck();
 
     var cbSimpleText = this.dialog.findChild("SimpleText");
     cbSimpleText.toggled.connect(this, this.simpleTextToggled);
@@ -425,6 +426,9 @@ TextDialog.prototype.show =  function(textDataIn) {
     this.colorChanged(this.textEdit.textColor());
     this.colorChanged(this.initialColor);
 
+    // dialog is initialized (kind of text is known):
+    this.updateSpellCheck();
+
     if (cbSimpleText.checked) {
         this.sourceEdit.setFocus(Qt.OtherFocusReason);
         this.sourceEdit.selectAll();
@@ -572,16 +576,9 @@ TextDialog.prototype.initContextMenu = function(edit) {
         }
 
         // rich text edit only: paste clipboard contents without formatting:
-        if (edit===self.textEdit && pasteIndex!==-1) {
-            var actionPastePlain = new QAction(self.actionPaste.icon, qsTr("Paste as Plain Text"), menu);
-            actionPastePlain.objectName = "edit-paste-plain-text";
-            actionPastePlain.setEnabled(!edit.readOnly && !getClipboard().text().isEmpty());
-            actionPastePlain.triggered.connect(function() {
-                var text = getClipboard().text();
-                if (!text.isEmpty()) {
-                    edit.insertPlainText(text);
-                }
-            });
+        // (action of the dialog with keyboard shortcut Ctrl+Shift+V)
+        if (edit===self.textEdit && pasteIndex!==-1 && !isNull(self.actionPastePlain)) {
+            var actionPastePlain = self.actionPastePlain;
             if (pasteIndex+1<actions.length) {
                 menu.insertAction(actions[pasteIndex+1], actionPastePlain);
             }
@@ -590,9 +587,9 @@ TextDialog.prototype.initContextMenu = function(edit) {
             }
         }
 
-        // rich text edit only: spelling suggestions for the word under the
-        // mouse cursor (if the spell checker module is loaded):
-        if (edit===self.textEdit) {
+        // spelling suggestions for the word under the mouse cursor (if the
+        // spell checker module is loaded):
+        if (edit===self.textEdit || self.isTextSource(edit)) {
             self.addSpellCheckActions(menu, edit, pos);
         }
 
@@ -612,20 +609,66 @@ TextDialog.hasSpellChecker = function() {
 };
 
 /**
- * Check spelling as you type: misspelled words in the rich text edit are
- * underlined with a red wavy line. The underline is not part of the text.
- * Uses the dictionaries chosen in the spell checker tool (Edit > Spell
- * Checker) that are installed.
+ * \return True if the given text edit is the source edit and shows the
+ * text of a text entity as it is stored.
  */
-TextDialog.prototype.initSpellCheck = function() {
+TextDialog.prototype.isTextSource = function(edit) {
+    return !isNull(edit) && edit===this.sourceEdit && this.mode===TextDialog.Mode.Text;
+};
+
+/**
+ * \return True if the given text edit is the source edit and shows the
+ * text of a simple text (plain text with at most a few special codes).
+ */
+TextDialog.prototype.isSimpleTextSource = function(edit) {
+    if (!this.isTextSource(edit)) {
+        return false;
+    }
+    var cbSimpleText = this.dialog.findChild("SimpleText");
+    return !isNull(cbSimpleText) && cbSimpleText.checked;
+};
+
+/**
+ * Check spelling as you type: misspelled words are underlined with a red
+ * wavy line in the rich text edit and in the source edit. In the source
+ * edit, only the text that is shown in the drawing is checked, not the
+ * formatting codes. The underline is not part of the text.
+ *
+ * Switches spell checking on or off for both text edits, according to
+ * the user's preference and to the kind of text. Uses the dictionaries
+ * chosen in the spell checker tool (Edit > Spell Checker) or in the context
+ * menu of the text edits.
+ *
+ * Does nothing if the spell checker module is not loaded.
+ */
+TextDialog.prototype.updateSpellCheck = function() {
     if (!TextDialog.hasSpellChecker() || isNull(this.textEdit)) {
         return;
     }
-    if (!RSettings.getBoolValue("TextDialog/SpellCheck", true)) {
-        return;
+
+    var on = RSettings.getBoolValue("TextDialog/SpellCheck", true);
+    if (on) {
+        RSpellChecker.activatePreferredDictionaries();
     }
-    RSpellChecker.activatePreferredDictionaries();
-    RSpellHighlighter.install(this.textEdit);
+
+    if (on) {
+        RSpellHighlighter.install(this.textEdit);
+    }
+    else {
+        RSpellHighlighter.uninstall(this.textEdit);
+    }
+
+    if (!isNull(this.sourceEdit)) {
+        if (on && this.isSimpleTextSource(this.sourceEdit)) {
+            RSpellHighlighter.installForSimpleText(this.sourceEdit);
+        }
+        else if (on && this.isTextSource(this.sourceEdit)) {
+            RSpellHighlighter.installForFormattedText(this.sourceEdit);
+        }
+        else {
+            RSpellHighlighter.uninstall(this.sourceEdit);
+        }
+    }
 };
 
 /**
@@ -651,10 +694,8 @@ TextDialog.prototype.addSpellCheckActions = function(menu, edit, pos) {
         }
 
         if (start!==-1) {
-            var cursor = edit.textCursor();
-            cursor.setPosition(start);
-            cursor.setPosition(start+len, QTextCursor.KeepAnchor);
-            var word = cursor.selectedText();
+            // the word as it is shown in the drawing (source: without codes):
+            var word = RSpellHighlighter.getPlainText(edit, start, len);
 
             // suggestions, actions for the word, separator, standard actions:
             var actions = menu.actions();
@@ -719,15 +760,8 @@ TextDialog.prototype.addSpellCheckActions = function(menu, edit, pos) {
     actionToggle.checkable = true;
     actionToggle.checked = enabled;
     actionToggle.triggered.connect(function() {
-        var on = !RSpellHighlighter.isInstalled(edit);
-        RSettings.setValue("TextDialog/SpellCheck", on);
-        if (on) {
-            RSpellChecker.activatePreferredDictionaries();
-            RSpellHighlighter.install(edit);
-        }
-        else {
-            RSpellHighlighter.uninstall(edit);
-        }
+        RSettings.setValue("TextDialog/SpellCheck", !RSpellHighlighter.isInstalled(edit));
+        self.updateSpellCheck();
     });
     menu.addAction(actionToggle);
 };
@@ -844,7 +878,7 @@ TextDialog.prototype.toggleSpellLanguage = function(edit, code) {
 
     if (switchOn && !RSpellHighlighter.isInstalled(edit)) {
         RSettings.setValue("TextDialog/SpellCheck", true);
-        RSpellHighlighter.install(edit);
+        this.updateSpellCheck();
     }
     RSpellHighlighter.rehighlightAll();
 };
@@ -863,6 +897,24 @@ TextDialog.showSpellLanguageError = function(parent, text) {
  */
 TextDialog.prototype.replaceMisspelledWord = function(edit, start, len, replacement) {
     var cursor = edit.textCursor();
+
+    if (edit===this.sourceEdit) {
+        // source: codes inside of the replaced word are kept after it,
+        // characters with a meaning in formatted text are escaped
+        var text = replacement;
+        if (!this.isSimpleTextSource(edit)) {
+            text = text.replace(/\\/g, "\\\\").replace(/\{/g, "\\{").replace(/\}/g, "\\}");
+        }
+        text += RSpellHighlighter.getInnerCodes(edit, start, len);
+        cursor.beginEditBlock();
+        cursor.setPosition(start);
+        cursor.setPosition(start+len, QTextCursor.KeepAnchor);
+        cursor.insertText(text);
+        cursor.endEditBlock();
+        edit.setTextCursor(cursor);
+        return;
+    }
+
     // format of the first character of the word (the format of a cursor
     // without selection is that of the character before it):
     cursor.setPosition(start+1);
@@ -904,6 +956,31 @@ TextDialog.prototype.setupEditActions = function() {
     this.dialog.findChild("Paste").setDefaultAction(a);
 
     this.actionPaste.setEnabled(!getClipboard().text().isEmpty());
+
+    // paste clipboard contents without formatting:
+    a = this.actionPastePlain = new QAction(this.actionPaste.icon, qsTr("Paste as Plain Text"), this.dialog);
+    a.objectName = "edit-paste-plain-text";
+    a.shortcut = new QKeySequence("Ctrl+Shift+V");
+    a.triggered.connect(this, this.pasteAsPlainText);
+    this.dialog.addAction(a);
+};
+
+/**
+ * Pastes the text of the clipboard without its formatting into the text
+ * edit that is shown.
+ */
+TextDialog.prototype.pasteAsPlainText = function() {
+    var edit = this.textEdit;
+    if (!isNull(this.tabWidget) && this.tabWidget.currentIndex===1) {
+        edit = this.sourceEdit;
+    }
+    if (isNull(edit) || edit.readOnly || !edit.enabled) {
+        return;
+    }
+    var text = getClipboard().text();
+    if (!text.isEmpty()) {
+        edit.insertPlainText(text);
+    }
 };
 
 TextDialog.prototype.setupTextActions = function() {
@@ -1153,6 +1230,9 @@ TextDialog.prototype.fixHtml = function(html) {
 };
 
 TextDialog.prototype.simpleTextToggled = function(enable) {
+    // source of simple text is spell checked:
+    this.updateSpellCheck();
+
     if (this.mode!==TextDialog.Mode.Text) {
         return;
     }

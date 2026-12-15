@@ -25,6 +25,7 @@
 #include "REllipse.h"
 #include "RLine.h"
 #include "RPainterPath.h"
+#include "RExporter.h"
 #include "RPolyline.h"
 #include "RSettings.h"
 #include "RSpline.h"
@@ -1205,6 +1206,42 @@ QList<RPolyline> RPolyline::getOutline() const {
     }
 }
 
+/**
+ * Exports this polyline with segment widths to the given exporter,
+ * without line type pattern. Without polyline proxy, the polyline is
+ * exported without widths.
+ */
+void RPolyline::exportThickPolyline(RExporter& exporter) const {
+    if (RPolyline::hasProxy()) {
+        RPolyline::getPolylineProxy()->exportThickPolyline(exporter, *this);
+    }
+    else {
+        RPolyline pl = *this;
+        pl.stripWidths();
+        exporter.exportPolyline(pl);
+    }
+}
+
+/**
+ * Exports this polyline with segment widths to the given exporter, with
+ * the current line type pattern of the exporter: dashes are exported
+ * as thick polylines, with the same spacing as for a polyline without
+ * widths. Shapes and texts of complex line types are exported as for
+ * polylines without widths.
+ *
+ * \param polylineGen True: pattern along whole polyline, false: pattern per segment.
+ *
+ * \return False if the polyline has to be exported without pattern
+ * (no polyline proxy, continuous line type, draft mode, ...).
+ * Nothing was exported in that case.
+ */
+bool RPolyline::exportThickPolylineWithPattern(RExporter& exporter, bool polylineGen, double offset) const {
+    if (RPolyline::hasProxy()) {
+        return RPolyline::getPolylineProxy()->exportThickPolylineWithPattern(exporter, *this, polylineGen, offset);
+    }
+    return false;
+}
+
 QList<QSharedPointer<RShape>> RPolyline::getSegments() const {
     QList<QSharedPointer<RShape>> ret;
     for (int i=0; i<countSegments(); i++) {
@@ -1888,7 +1925,11 @@ double RPolyline::getDistanceTo(const RVector& point, bool limited, double stric
 
     Q_UNUSED(limited)
 
-    if (!getBoundingBox().grow(strictRange).contains(point)) {
+    // distance in 2D (XY): the polyline might have an elevation
+    // (vertices with Z!=0):
+    RVector point2D = point.get2D();
+
+    if (!getBoundingBox().get2D().growXY(strictRange).contains(point2D)) {
         return RNANDOUBLE;
     }
 
@@ -1897,13 +1938,14 @@ double RPolyline::getDistanceTo(const RVector& point, bool limited, double stric
     QList<RPolyline> outline = getOutline();
     for (int i=0; i<outline.length(); i++) {
         Q_ASSERT(!outline[i].hasWidths());
-        double d = outline[i].getDistanceTo(point);
+        outline[i].to2D();
+        double d = outline[i].getDistanceTo(point2D);
         if (RMath::isNaN(ret) || d<ret) {
             ret = d;
         }
 
         if (outline[i].isGeometricallyClosed()) {
-            if (outline[i].contains(point)) {
+            if (outline[i].contains(point2D)) {
                 if (RMath::isNaN(ret) || strictRange<ret) {
                     ret = strictRange;
                 }

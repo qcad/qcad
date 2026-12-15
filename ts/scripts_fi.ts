@@ -1292,7 +1292,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location line="+109"/>
         <source>Cannot edit block while editing a block in-place</source>
-        <translation>Lohkoa ei voi muokata, kun lohkoa muokataan paikan päällä</translation>
+        <translation>Lohkoa ei voi muokata, kun toista lohkoa muokataan paikallaan</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1321,7 +1321,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location line="+51"/>
         <source>Leading or trailing spaces.</source>
-        <translation>Välit alussa tai lopussa.</translation>
+        <translation>Välilyöntejä alussa tai lopussa.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1412,17 +1412,17 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location line="+6"/>
         <source>Block reference ID:</source>
-        <translation>Lohkon viitenro:</translation>
+        <translation>Lohkoviitteen tunnus:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Block attribute:</source>
-        <translation>Lohkon ominaisuudet:</translation>
+        <translation>Lohkon määrite:</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&amp;List Block Attributes</source>
-        <translation>&amp;Luetteloi lohkon ominaisuudet</translation>
+        <translation>&amp;Luetteloi lohkon määritteet</translation>
     </message>
 </context>
 <context>
@@ -1466,7 +1466,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Modify/BreakOut/BreakOut.js" line="+59"/>
         <source>Choose line, arc, circle, ellipse, spline or polyline segment</source>
-        <translation>Valitse viiva, kaari, ympyrä, ellipsi, käyrä tai moniviiva segmentti</translation>
+        <translation>Valitse viiva, kaari, ympyrä, ellipsi, käyrä tai murtoviivan segmentti</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1512,7 +1512,7 @@ Haluatko palauttaa sen?</translation>
     <message>
         <location filename="../scripts/Modify/BreakOutManual/BreakOutManual.js" line="+79"/>
         <source>Choose line, arc, circle, ellipse, spline or polyline to break up</source>
-        <translation>Valitse viiva, kaari, ympyrä, ellipsi, käyrä tai moniviiva</translation>
+        <translation>Valitse katkaistava viiva, kaari, ympyrä, ellipsi, käyrä tai murtoviiva</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3641,7 +3641,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+6"/>
         <source>Rounding polylines requires QCAD Professional, ignored. Text line: %1</source>
-        <translation>Moniviivojen pyöristäminen vaatii QCAD Professionalin, jota ei ole huomioitu. Tekstirivi: %1</translation>
+        <translation>Murtoviivojen pyöristäminen vaatii QCAD Professionalin, ohitetaan. Tekstirivi: %1</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -4337,7 +4337,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+175"/>
         <source>Entity is not in working set.</source>
-        <translation>Entiteetti ei ole työkokonaisuudessa.</translation>
+        <translation>Kohde ei ole työkokonaisuudessa.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4387,7 +4387,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+4"/>
         <source>Entity is not a line, arc, spline, ellipse arc or polyline.</source>
-        <translation>Entiteetti ei ole viiva, kaari, spline, ellipsikaari tai polyline.</translation>
+        <translation>Kohde ei ole viiva, kaari, käyrä, ellipsikaari tai murtoviiva.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4422,7 +4422,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+4"/>
         <source>Entity is not a circle, ellipse, spline or polyline.</source>
-        <translation>Entiteetti ei ole ympyrä, ellipsi, spline tai polyline.</translation>
+        <translation>Kohde ei ole ympyrä, ellipsi, käyrä tai murtoviiva.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4432,12 +4432,12 @@ on jo luettelossa.</translation>
     <message>
         <location line="+4"/>
         <source>Entity is not a closed polyline.</source>
-        <translation>Entiteetti ei ole suljettu polylinja.</translation>
+        <translation>Kohde ei ole suljettu murtoviiva.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Entity is not a spline with fit points.</source>
-        <translation>Entiteetti ei ole spline, jossa on sovituspisteitä.</translation>
+        <translation>Kohde ei ole käyrä, jossa on sovituspisteitä.</translation>
     </message>
 </context>
 <context>
@@ -4891,17 +4891,17 @@ on jo luettelossa.</translation>
     <message>
         <location filename="../scripts/Misc/Examples/IOExamples/ExDumpPolyline/ExDumpPolyline.js" line="+48"/>
         <source>Clockwise polyline:</source>
-        <translation>Moniviiva myötäpäivään:</translation>
+        <translation>Myötäpäiväinen murtoviiva:</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Counterclockwise polyline:</source>
-        <translation>Moniviiva astapäivään:</translation>
+        <translation>Vastapäiväinen murtoviiva:</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&amp;Output Polyline Vertices</source>
-        <translation>&amp;Tulosta moniviivan kärkipisteet</translation>
+        <translation>&amp;Tulosta murtoviivan kärkipisteet</translation>
     </message>
 </context>
 <context>
@@ -5215,7 +5215,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="-118"/>
         <source>Explode splines to polylines with line segments</source>
-        <translation>Pura käyrät moniviivoiksi segmentteihin</translation>
+        <translation>Pura käyrät viivasegmenteistä koostuviksi murtoviivoiksi</translation>
     </message>
     <message>
         <location line="+125"/>
@@ -5225,7 +5225,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+10"/>
         <source>Explode circles into polylines with two half circles</source>
-        <translation>Räjäytä ympyrät polyviivoiksi kahdella puolikkaalla ympyrällä</translation>
+        <translation>Pura ympyrät kahdesta puoliympyrästä koostuviksi murtoviivoiksi</translation>
     </message>
     <message>
         <location line="+90"/>
@@ -5828,7 +5828,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+38"/>
         <source>Edit block reference in-place</source>
-        <translation>Muokkaa lohkoviittausta paikan päällä</translation>
+        <translation>Muokkaa lohkoviitettä paikallaan</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -5853,7 +5853,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+6"/>
         <source>Select block references together with attributes</source>
-        <translation>Valitse lohkoviitteet yhdessä määritysten kanssa</translation>
+        <translation>Valitse lohkoviitteet yhdessä määritteiden kanssa</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -6129,7 +6129,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+80"/>
         <source>Always render polylines with custom widths at least 1 pixel wide</source>
-        <translation>Renderöi aina vähintään 1 pikselin levyiset polyviivat mukautetuilla leveyksillä</translation>
+        <translation>Piirrä mukautetun levyiset murtoviivat aina vähintään 1 pikselin levyisinä</translation>
     </message>
     <message>
         <location line="+121"/>
@@ -6784,7 +6784,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+110"/>
         <source>Scale:</source>
-        <translation>Asteikko:</translation>
+        <translation>Mittakaava:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7842,17 +7842,17 @@ on jo luettelossa.</translation>
     <message>
         <location line="+22"/>
         <source>Rotate block&lt;br&gt;by this angle</source>
-        <translation>Kierrä lohkoa&lt;br&gt;kulmaan</translation>
+        <translation>Kierrä lohkoa&lt;br&gt;tällä kulmalla</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Scale X:</source>
-        <translation>Asteikko X:</translation>
+        <translation>Mittakaava X:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Scale block in X&lt;br&gt;by this factor</source>
-        <translation>Skaalaa lohko suunnassa X&lt;br&gt;arvoon</translation>
+        <translation>Skaalaa lohko X-suunnassa&lt;br&gt;tällä kertoimella</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -7862,7 +7862,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+25"/>
         <source>Scale block in Y&lt;br&gt;by this factor</source>
-        <translation>Skaalaa lohko suunnassa Y&lt;br&gt;arvoon</translation>
+        <translation>Skaalaa lohko Y-suunnassa&lt;br&gt;tällä kertoimella</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -7946,7 +7946,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+110"/>
         <source>Scale:</source>
-        <translation>Asteikko:</translation>
+        <translation>Mittakaava:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8354,7 +8354,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+158"/>
         <source>Leading or trailing spaces.</source>
-        <translation>Edeltävät tai lopussa olevat välilyönnit.</translation>
+        <translation>Välilyöntejä alussa tai lopussa.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -8963,7 +8963,7 @@ on jo luettelossa.</translation>
     <message>
         <location filename="../scripts/Draw/Line/LineRelativeAngle/LineRelativeAngle.js" line="+77"/>
         <source>Choose base line, arc, circle, ellipse or polyline</source>
-        <translation>Valitse perusviiva, kaari, ympyrä, ellipsi tai moniviiva</translation>
+        <translation>Valitse perusviiva, kaari, ympyrä, ellipsi tai murtoviiva</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -9250,7 +9250,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+14"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Käytä nykyistä tasoa ja attribuutteja</translation>
+        <translation>Käytä nykyistä tasoa ja ominaisuuksia</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Mirror/PreferencesPage.ui" line="+17"/>
@@ -10326,12 +10326,12 @@ on jo luettelossa.</translation>
     <message>
         <location line="+17"/>
         <source>Inherit entity properties</source>
-        <translation>Periytyvät entiteetin ominaisuudet</translation>
+        <translation>Peri kohteen ominaisuudet</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Inherit all properties from the chosen entity</source>
-        <translation>Perii kaikki ominaisuudet valitulta entiteetiltä</translation>
+        <translation>Perii kaikki ominaisuudet valitulta kohteelta</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10905,7 +10905,7 @@ on jo luettelossa.</translation>
     <message>
         <location filename="../scripts/Block/RemoveBlock/RemoveBlockInit.js" line="+2"/>
         <source>&amp;Remove Block</source>
-        <translation>&amp;Poista Lohko</translation>
+        <translation>&amp;Poista lohko</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11084,7 +11084,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Käytä nykyistä tasoa ja attribuutteja</translation>
+        <translation>Käytä nykyistä tasoa ja ominaisuuksia</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11552,7 +11552,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Käytä nykyistä tasoa ja attribuutteja</translation>
+        <translation>Käytä nykyistä tasoa ja ominaisuuksia</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -13855,7 +13855,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Käytä nykyistä tasoa ja attribuutteja</translation>
+        <translation>Käytä nykyistä tasoa ja ominaisuuksia</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/Translate/PreferencesPage.ui" line="+17"/>
@@ -13938,7 +13938,7 @@ on jo luettelossa.</translation>
     <message>
         <location line="+33"/>
         <source>Use Current Layer and Attributes</source>
-        <translation>Käytä nykyistä tasoa ja attribuutteja</translation>
+        <translation>Käytä nykyistä tasoa ja ominaisuuksia</translation>
     </message>
     <message>
         <location filename="../scripts/Modify/TranslateRotate/PreferencesPage.ui" line="+17"/>
@@ -14965,12 +14965,12 @@ on jo luettelossa.</translation>
     <message>
         <location line="+2"/>
         <source>Block References and Attributes</source>
-        <translation>Lohkoviitteet ja ominaisuudet</translation>
+        <translation>Lohkoviitteet ja määritteet</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Block Reference and Attributes</source>
-        <translation>Lohkoviitteet ja ominaisuudet</translation>
+        <translation>Lohkoviite ja määritteet</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -14985,22 +14985,22 @@ on jo luettelossa.</translation>
     <message>
         <location line="+2"/>
         <source>Attributes</source>
-        <translation>Ominaisuudet</translation>
+        <translation>Määritteet</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Attribute</source>
-        <translation>Ominaisuus</translation>
+        <translation>Määrite</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Attribute Definitions</source>
-        <translation>Ominaisuuksien määrittely</translation>
+        <translation>Määritteiden määrittelyt</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Attribute Definition</source>
-        <translation>Ominaisuuden määrittely</translation>
+        <translation>Määritteen määrittely</translation>
     </message>
     <message>
         <location line="+2"/>

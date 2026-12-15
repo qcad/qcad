@@ -801,6 +801,12 @@ void RLinetypePattern::updateShapes() {
             }
             else {
                 // text:
+                // text style might refer to a font file (e.g. "arial.ttf"):
+                if (textStyle.endsWith(".ttf", Qt::CaseInsensitive) ||
+                    textStyle.endsWith(".ttc", Qt::CaseInsensitive) ||
+                    textStyle.endsWith(".otf", Qt::CaseInsensitive)) {
+                    textStyle = textStyle.left(textStyle.length()-4);
+                }
                 RTextBasedData td(
                     offset, offset,
                     scale, 0.0,

@@ -135,6 +135,17 @@ public:
     virtual void setLinetypePattern(const RLinetypePattern& ltPattern);
     virtual RLinetypePattern getLinetypePattern();
 
+    /**
+     * \return Line type pattern of the entity that is currently being
+     * exported, also if patterns are disabled for this exporter
+     * (see setEnablePatterns).
+     *
+     * \nonscriptable
+     */
+    RLinetypePattern getCurrentLinetypePattern() const {
+        return currentLinetypePattern;
+    }
+
     virtual QSharedPointer<REntity> getBlockRefOrEntity();
     virtual RObject::Id getBlockRefOrEntityId();
     virtual QSharedPointer<REntity> getEntity();
