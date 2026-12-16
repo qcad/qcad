@@ -5811,7 +5811,12 @@ is al in de lijst.</translation>
         <translation>Dubbelklik om tekst te bewerken</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Inline-editor gebruiken</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dubbelklik om arcering te bewerken</translation>
     </message>
@@ -5871,7 +5876,7 @@ is al in de lijst.</translation>
         <translation>Escape wist selectie</translation>
     </message>
     <message>
-        <location line="-314"/>
+        <location line="-341"/>
         <source>Right-Click</source>
         <translation>Rechtsklik</translation>
     </message>
@@ -5881,7 +5886,7 @@ is al in de lijst.</translation>
         <translation>Rechtsklik om objecten te deselecteren</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+100"/>
         <source>Double-click to select contour</source>
         <translation>Dubbelklik selecteert contour</translation>
     </message>
@@ -9960,7 +9965,7 @@ is al in de lijst.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Bewerken</translation>
@@ -9971,7 +9976,7 @@ is al in de lijst.</translation>
         <translation>Plakken</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Positie</translation>
     </message>
@@ -10016,7 +10021,17 @@ is al in de lijst.</translation>
         <translation>Blokken overschrijven</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Bestaande tekststijlen&lt;br&gt;in de tekening overschrijven&lt;br&gt;met tekststijlen van het klembord</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Tekststijlen overschrijven</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Bestaande lagen&lt;br&gt;van de tekening met lagen&lt;br&gt;van het klembord overschrijven</translation>
     </message>
@@ -10643,12 +10658,12 @@ is al in de lijst.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2157"/>
         <source>*VARIES*</source>
         <translation>*VARIEERT*</translation>
     </message>
     <message>
-        <location line="-1879"/>
+        <location line="-1898"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10703,7 +10718,7 @@ is al in de lijst.</translation>
         <translation>Toon alle eigenschappen</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>auto</translation>
     </message>
@@ -12963,12 +12978,22 @@ is al in de lijst.</translation>
         <translation>Tekst tekenen</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Tekstdialoogvenster</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Lettergrootte in het voorbeeld van het tekstdialoogvenster:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Onderstreping van verkeerd gespelde woorden:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Toon lettertype voorvertoning in lettertype bedieningselementen</translation>
     </message>
@@ -13089,63 +13114,63 @@ is al in de lijst.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Standaardwaarde:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Plakken als platte tekst</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen spellingsuggesties</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Toevoegen aan persoonlijke woordenlijst</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Alles negeren</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelling controleren tijdens het typen</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Taal voor spellingcontrole</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Downloaden (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze taal wordt gedownload wanneer u deze kiest</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen talen beschikbaar</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>De taal &apos;%1&apos; kon niet worden gedownload.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>O&amp;ngedaan maken</translation>
     </message>
@@ -13170,7 +13195,7 @@ is al in de lijst.</translation>
         <translation>&amp;Plak</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Vetgedrukt</translation>
     </message>
@@ -13215,7 +13240,7 @@ is al in de lijst.</translation>
         <translation>&amp;Speciale tekens...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Andere...</translation>
     </message>
@@ -13305,7 +13330,22 @@ is al in de lijst.</translation>
         <translation>Hoofd font</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stijl:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Tekststijl of &quot;Aangepast&quot; voor een tekst zonder tekststijl</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Nieuwe tekststijl op basis van de huidige instellingen</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Hoogte:</translation>
     </message>
@@ -13313,6 +13353,16 @@ is al in de lijst.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Teksthoogte</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X-schaal:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Breedtefactor van de tekst (1: normale breedte)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13504,6 +13554,16 @@ is al in de lijst.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Beter zichtbaar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Systeem</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ is al in de lijst.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objecten</translation>
     </message>
@@ -14936,6 +14996,16 @@ is al in de lijst.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Bematingsstijl</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Tekststijlen</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Tekststijl</translation>
     </message>
     <message>
         <location line="+3"/>

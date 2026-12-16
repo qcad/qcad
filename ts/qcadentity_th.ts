@@ -300,8 +300,8 @@
         <translation>พื้นที่รวม</translation>
     </message>
     <message>
-        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+95"/>
-        <location filename="../src/entity/RAttributeEntity.cpp" line="+101"/>
+        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+97"/>
+        <location filename="../src/entity/RAttributeEntity.cpp" line="+103"/>
         <source>Tag</source>
         <translation>แท็ก</translation>
     </message>

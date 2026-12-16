@@ -5816,7 +5816,12 @@ is already in the list.</source>
         <translation>Nhấp đúp để sửa văn bản</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Dùng trình soạn thảo tại chỗ</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Nhấp đúp để sửa mặt cắt</translation>
     </message>
@@ -9953,7 +9958,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Chỉnh sửa</translation>
@@ -9964,7 +9969,7 @@ is already in the list.</source>
         <translation>Dán</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Vị trí</translation>
     </message>
@@ -10017,6 +10022,16 @@ is already in the list.</source>
         <location line="+3"/>
         <source>Overwrite Blocks</source>
         <translation>Ghi đè khối</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Ghi đè các kiểu văn bản hiện có&lt;br&gt;trong bản vẽ bằng&lt;br&gt;kiểu văn bản từ bảng tạm</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Ghi đè kiểu văn bản</translation>
     </message>
     <message>
         <location filename="../scripts/Edit/Paste/PasteInit.js" line="+2"/>
@@ -10741,7 +10756,7 @@ is already in the list.</source>
         <translation>Hiện tất cả thuộc tính</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Tự động</translation>
     </message>
@@ -12953,12 +12968,22 @@ is already in the list.</source>
         <translation>Vẽ văn bản</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Hộp thoại văn bản</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Cỡ phông trong xem trước hộp thoại văn bản:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Đường gạch chân từ sai chính tả:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Hiện xem trước phông trong điều khiển phông</translation>
     </message>
@@ -13079,63 +13104,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Giá trị mặc định:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Dán dưới dạng văn bản thuần</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Không có gợi ý chính tả</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Thêm vào từ điển cá nhân</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Bỏ qua tất cả</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kiểm tra chính tả khi gõ</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Ngôn ngữ chính tả</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tải xuống (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Ngôn ngữ này sẽ được tải xuống khi được chọn</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Không có ngôn ngữ nào</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể tải xuống ngôn ngữ &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Hoàn tác</translation>
     </message>
@@ -13160,7 +13185,7 @@ is already in the list.</source>
         <translation>&amp;Dán</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Đậm</translation>
     </message>
@@ -13205,7 +13230,7 @@ is already in the list.</source>
         <translation>&amp;Ký tự đặc biệt...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Khác...</translation>
     </message>
@@ -13295,7 +13320,22 @@ is already in the list.</source>
         <translation>Phông chính</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Kiểu:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Kiểu văn bản hoặc &quot;Tùy chỉnh&quot; đối với văn bản không có kiểu văn bản</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Kiểu văn bản mới từ các thiết lập hiện tại</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Chiều cao:</translation>
     </message>
@@ -13303,6 +13343,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Chiều cao văn bản theo đơn vị bản vẽ</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Tỷ lệ X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Hệ số chiều rộng của văn bản (1: chiều rộng bình thường)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>Văn bản</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Dễ thấy hơn</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Hệ thống</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Đối tượng</translation>
     </message>
@@ -14926,6 +14986,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Kiểu kích thước</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Kiểu văn bản</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Kiểu văn bản</translation>
     </message>
     <message>
         <location line="+3"/>

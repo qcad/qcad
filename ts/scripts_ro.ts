@@ -5826,7 +5826,12 @@ este deja în listă.</translation>
         <translation>Faceți dublu clic pentru a edita textul</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Utilizați editorul integrat în desen</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Faceți dublu clic pentru a edita hașura</translation>
     </message>
@@ -9967,7 +9972,7 @@ este deja în listă.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Editare</translation>
@@ -9978,7 +9983,7 @@ este deja în listă.</translation>
         <translation>Lipire</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Poziție</translation>
     </message>
@@ -10023,7 +10028,17 @@ este deja în listă.</translation>
         <translation>Suprascrierea blocurilor</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Suprascrieți stilurile de text existente&lt;br&gt;din desen cu&lt;br&gt;stilurile de text din clipboard</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Suprascrierea stilurilor de text</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Suprascrieți straturile existente&lt;br&gt;în desen cu straturile din clipboard</translation>
     </message>
@@ -10755,7 +10770,7 @@ este deja în listă.</translation>
         <translation>Arată toate proprietățile</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12973,12 +12988,22 @@ este deja în listă.</translation>
         <translation>Desenați text</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Dialog de text</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Dimensiunea fontului în previzualizarea dialogului de text:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Sublinierea cuvintelor scrise greșit:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Afișați previzualizarea fontului în controalele fontului</translation>
     </message>
@@ -13099,63 +13124,63 @@ este deja în listă.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Valoarea implicită:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Lipire ca text simplu</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicio sugestie de ortografie</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Adăugați în dicționarul personal</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorare totală</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificați ortografia în timpul tastării</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Limba pentru verificarea ortografică</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcare (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Această limbă este descărcată atunci când este aleasă</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicio limbă disponibilă</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Limba &apos;%1&apos; nu a putut fi descărcată.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>Desfaceți</translation>
     </message>
@@ -13180,7 +13205,7 @@ este deja în listă.</translation>
         <translation>&amp;Lipire</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>Bold</translation>
     </message>
@@ -13225,7 +13250,7 @@ este deja în listă.</translation>
         <translation>Caractere speciale...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Altele...</translation>
     </message>
@@ -13315,7 +13340,22 @@ este deja în listă.</translation>
         <translation>Font principal</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stil:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Stilul de text sau &quot;Personalizat&quot; pentru un text fără stil de text</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Stil de text nou pe baza setărilor curente</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Înălțime:</translation>
     </message>
@@ -13323,6 +13363,16 @@ este deja în listă.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Înălțimea textului în unități de desen</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Scala X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Factorul de lățime al textului (1: lățime normală)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13514,6 +13564,16 @@ este deja în listă.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Text</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Mai vizibilă</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistem</translation>
     </message>
 </context>
 <context>
@@ -14868,7 +14928,7 @@ este deja în listă.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Obiecte</translation>
     </message>
@@ -14946,6 +15006,16 @@ este deja în listă.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Stil de dimensiune</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Stiluri de text</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Stil de text</translation>
     </message>
     <message>
         <location line="+3"/>

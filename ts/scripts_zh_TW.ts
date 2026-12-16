@@ -5816,7 +5816,12 @@ is already in the list.</source>
         <translation>雙擊來編輯文字</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>使用就地編輯器</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>雙擊來編輯圖案填充</translation>
     </message>
@@ -9953,7 +9958,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>編輯</translation>
@@ -9964,7 +9969,7 @@ is already in the list.</source>
         <translation>貼上</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
@@ -10014,7 +10019,17 @@ is already in the list.</source>
         <translation>覆寫區塊</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>以剪貼簿中的文字型式&lt;br&gt;覆寫繪圖中&lt;br&gt;現有的文字型式</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>覆寫文字型式</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>用剪貼簿上的圖層覆蓋繪圖中的現有圖層&lt;br&gt;。</translation>
     </message>
@@ -10691,7 +10706,7 @@ is already in the list.</source>
         <translation>顯示所有屬性</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>自動</translation>
     </message>
@@ -12953,12 +12968,22 @@ is already in the list.</source>
         <translation>角度：</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>文字對話方塊</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>文字對話方塊預覽中的字型大小：</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>拼字錯誤單字的底線：</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>在字型控制項中顯示字型預覽</translation>
     </message>
@@ -13079,63 +13104,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>預設值：</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>貼上為純文字</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>沒有拼字建議</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>新增到自訂字典</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>全部忽略</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>輸入時檢查拼字</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>拼字語言</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>下載 (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>選擇此語言時會進行下載</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>沒有可用的語言</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>無法下載語言「%1」。</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>撤銷</translation>
     </message>
@@ -13160,7 +13185,7 @@ is already in the list.</source>
         <translation>貼上</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>粗體(&amp;B)</translation>
     </message>
@@ -13205,7 +13230,7 @@ is already in the list.</source>
         <translation>特殊字元...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>其他...</translation>
     </message>
@@ -13295,7 +13320,22 @@ is already in the list.</source>
         <translation>主字型</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>型式：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>文字型式，沒有文字型式的文字則為「自訂」</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>依目前設定新增文字型式</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>高度：</translation>
     </message>
@@ -13303,6 +13343,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>以繪圖單位計算的文字高度</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X 比例：</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>文字的寬度係數（1：正常寬度）</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>文字</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>更明顯</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>系統</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>物件</translation>
     </message>
@@ -14926,6 +14986,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>尺寸風格</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>文字型式</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>文字型式</translation>
     </message>
     <message>
         <location line="+3"/>

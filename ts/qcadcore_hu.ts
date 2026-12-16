@@ -267,7 +267,7 @@
         <location line="+3"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../src/core/RTextBasedEntity.cpp" line="+75"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="+81"/>
         <location filename="../src/core/RViewportEntity.cpp" line="-2"/>
         <location line="+8"/>
         <location line="+2"/>
@@ -535,12 +535,14 @@
         <translation>Egyszerű szöveg</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+67"/>
         <source>Font Name</source>
         <translation>Betűtípus neve</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Text Height</source>
         <translation>Szöveg magassága</translation>
     </message>
@@ -561,11 +563,13 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-3"/>
         <source>Bold</source>
         <translation>Félkövér</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Italic</source>
         <translation>Dőlt</translation>
     </message>
@@ -587,16 +591,19 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Vertical</source>
         <translation>Függőleges</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-2"/>
         <source>Backward</source>
         <translation>Visszafelé</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Upside Down</source>
         <translation>Fejjel lefelé</translation>
     </message>
@@ -645,6 +652,7 @@
         <location filename="../src/core/RLayer.cpp" line="-8"/>
         <location filename="../src/core/RLayerState.cpp" line="+46"/>
         <location filename="../src/core/RLayout.cpp" line="-24"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-10"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -741,6 +749,7 @@
     </message>
     <message>
         <location filename="../src/core/RDimStyle.cpp" line="+72"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="-12"/>
         <source>Style</source>
         <translation>Stílus</translation>
     </message>
@@ -864,6 +873,26 @@
         <source>Arrow block 2</source>
         <translation>Nyíl blokk 2</translation>
     </message>
+    <message>
+        <location filename="../src/core/RTextStyle.cpp" line="+2"/>
+        <source>Font File</source>
+        <translation>Betűkészletfájl</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Big Font File</source>
+        <translation>Big Font-fájl</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Width Factor</source>
+        <translation>Szélesség szorzó</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Oblique Angle</source>
+        <translation>Dőlésszög</translation>
+    </message>
 </context>
 <context>
     <name>RGuiAction</name>
@@ -899,7 +928,7 @@
 <context>
     <name>RLinetypePattern</name>
     <message>
-        <location filename="../src/core/RLinetypePattern.cpp" line="+913"/>
+        <location filename="../src/core/RLinetypePattern.cpp" line="+919"/>
         <source>By Layer</source>
         <translation>Réteg szerint</translation>
     </message>
@@ -1283,6 +1312,14 @@
         <location line="+1"/>
         <source>2.11mm</source>
         <translation>2.11 mm</translation>
+    </message>
+</context>
+<context>
+    <name>RTextBasedEntity</name>
+    <message>
+        <location filename="../src/core/RTextBasedEntity.h" line="+137"/>
+        <source>Custom</source>
+        <translation>Egyéni</translation>
     </message>
 </context>
 </TS>

@@ -242,6 +242,7 @@
         <location filename="../src/core/RLayer.cpp" line="+95"/>
         <location filename="../src/core/RLayerState.cpp" line="+46"/>
         <location filename="../src/core/RLayout.cpp" line="+81"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+66"/>
         <source>Name</source>
         <translation>Navn</translation>
     </message>
@@ -271,7 +272,7 @@
         <location line="+3"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../src/core/RTextBasedEntity.cpp" line="+75"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="+81"/>
         <location filename="../src/core/RViewportEntity.cpp" line="+80"/>
         <location line="+8"/>
         <location line="+2"/>
@@ -627,12 +628,14 @@
         <translation>Almindelig tekst</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Font Name</source>
         <translation>Skrifttype navn</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Text Height</source>
         <translation>Teksthøjde</translation>
     </message>
@@ -653,11 +656,13 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-3"/>
         <source>Bold</source>
         <translation>Fed</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Italic</source>
         <translation>Kursiv</translation>
     </message>
@@ -679,16 +684,19 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Vertical</source>
         <translation>Lodret</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-2"/>
         <source>Backward</source>
         <translation>Bagudrettet</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Upside Down</source>
         <translation>På hovedet</translation>
     </message>
@@ -732,6 +740,7 @@
     </message>
     <message>
         <location filename="../src/core/RDimStyle.cpp" line="+72"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="-12"/>
         <source>Style</source>
         <translation>Stil</translation>
     </message>
@@ -850,6 +859,26 @@
         <source>Arrow block 2</source>
         <translation>Pileblok 2</translation>
     </message>
+    <message>
+        <location filename="../src/core/RTextStyle.cpp" line="-8"/>
+        <source>Font File</source>
+        <translation>Skrifttypefil</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Big Font File</source>
+        <translation>Big Font-fil</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Width Factor</source>
+        <translation>Breddefaktor</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Oblique Angle</source>
+        <translation>Hældningsvinkel</translation>
+    </message>
 </context>
 <context>
     <name>RGuiAction</name>
@@ -885,7 +914,7 @@
 <context>
     <name>RLinetypePattern</name>
     <message>
-        <location filename="../src/core/RLinetypePattern.cpp" line="+913"/>
+        <location filename="../src/core/RLinetypePattern.cpp" line="+919"/>
         <source>By Layer</source>
         <translation>Efter lag</translation>
     </message>
@@ -1267,6 +1296,14 @@
         <location line="+1"/>
         <source>2.11mm</source>
         <translation>2.11mm</translation>
+    </message>
+</context>
+<context>
+    <name>RTextBasedEntity</name>
+    <message>
+        <location filename="../src/core/RTextBasedEntity.h" line="+137"/>
+        <source>Custom</source>
+        <translation>Tilpasset</translation>
     </message>
 </context>
 </TS>

@@ -5816,7 +5816,12 @@ sudah ada dalam daftar.</translation>
         <translation>Klik dua kali untuk mengedit teks</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Gunakan editor di tempat</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Klik dua kali untuk mengedit arsiran</translation>
     </message>
@@ -9953,7 +9958,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Sunting</translation>
@@ -9964,7 +9969,7 @@ sudah ada dalam daftar.</translation>
         <translation>Tempel</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Posisi</translation>
     </message>
@@ -10009,7 +10014,17 @@ sudah ada dalam daftar.</translation>
         <translation>Menimpa Blok</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Timpa gaya teks yang ada&lt;br&gt;di gambar dengan&lt;br&gt;gaya teks dari papan klip</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Timpa Gaya Teks</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Menimpa lapisan yang ada dalam gambar dengan lapisan dari papan klip</translation>
     </message>
@@ -10741,7 +10756,7 @@ sudah ada dalam daftar.</translation>
         <translation>Tampilkan semua properti</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Otomatis</translation>
     </message>
@@ -12953,12 +12968,22 @@ sudah ada dalam daftar.</translation>
         <translation>Menggambar teks</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Dialog Teks</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Ukuran font dalam pratinjau dialog teks:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Garis bawah kata yang salah eja:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Menampilkan pratinjau font dalam kontrol font</translation>
     </message>
@@ -13079,63 +13104,63 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Nilai default:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempel sebagai Teks Biasa</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak Ada Saran Ejaan</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Tambahkan ke Daftar Kata Pribadi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Abaikan Semua</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Periksa Ejaan Saat Mengetik</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Bahasa Ejaan</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Unduh (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Bahasa ini diunduh saat dipilih</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak Ada Bahasa yang Tersedia</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bahasa &apos;%1&apos; tidak dapat diunduh.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Urungkan</translation>
     </message>
@@ -13160,7 +13185,7 @@ sudah ada dalam daftar.</translation>
         <translation>Tempel</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Tebal</translation>
     </message>
@@ -13205,7 +13230,7 @@ sudah ada dalam daftar.</translation>
         <translation>Karakter Khusus...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Lainnya...</translation>
     </message>
@@ -13295,7 +13320,22 @@ sudah ada dalam daftar.</translation>
         <translation>Font Utama</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Gaya:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Gaya teks atau &quot;Kustom&quot; untuk teks tanpa gaya teks</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Gaya teks baru dari pengaturan saat ini</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Tinggi:</translation>
     </message>
@@ -13303,6 +13343,16 @@ sudah ada dalam daftar.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Ketinggian Teks dalam Satuan Gambar</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Skala X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Faktor lebar teks (1: lebar normal)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ sudah ada dalam daftar.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Teks</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Lebih Terlihat</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistem</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ sudah ada dalam daftar.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objek</translation>
     </message>
@@ -14926,6 +14986,16 @@ sudah ada dalam daftar.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Gaya Dimensi</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Gaya Teks</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Gaya Teks</translation>
     </message>
     <message>
         <location line="+3"/>

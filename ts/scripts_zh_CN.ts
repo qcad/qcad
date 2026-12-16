@@ -1334,11 +1334,7 @@ Do you wish to recover it?</source>
     <message>
         <location line="+11"/>
         <source>Block &quot;%1&quot; already exists&lt;br&gt;and will be overwritten.</source>
-<<<<<<< HEAD
         <translation>块“%1”已经存在&lt;br&gt;并将被覆盖。</translation>
-=======
-        <translation>块&quot;%1&quot;已经存在&lt;br&gt;并将被覆盖。</translation>
->>>>>>> fb4e752a0caf09af9efd1853f69ca25744ffcf84
     </message>
     <message>
         <location line="+5"/>
@@ -5820,7 +5816,12 @@ is already in the list.</source>
         <translation>双击来编辑文本</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>使用就地编辑器</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>双击来编辑图案填充</translation>
     </message>
@@ -7341,11 +7342,7 @@ is already in the list.</source>
     <message>
         <location line="+1"/>
         <source>(De-)Activate a transaction listener for binding changes applied to 2D Centroid markers</source>
-<<<<<<< HEAD
         <translation>启用或停用事务监听器，用于绑定应用于二维质心标记的更改</translation>
-=======
-        <translation>（取消）激活应用于二维中心点标记的绑定更改的事务监听器</translation>
->>>>>>> fb4e752a0caf09af9efd1853f69ca25744ffcf84
     </message>
 </context>
 <context>
@@ -9961,7 +9958,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>编辑</translation>
@@ -9972,7 +9969,7 @@ is already in the list.</source>
         <translation>粘贴</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
@@ -10022,7 +10019,17 @@ is already in the list.</source>
         <translation>覆盖块</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>用剪贴板中的文字样式&lt;br&gt;覆盖图形中&lt;br&gt;现有的文字样式</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>覆盖文字样式</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>用剪贴板中的图层覆盖图中现有图层</translation>
     </message>
@@ -10699,7 +10706,7 @@ is already in the list.</source>
         <translation>显示所有属性</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>自动</translation>
     </message>
@@ -12961,12 +12968,22 @@ is already in the list.</source>
         <translation>角度：</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>文本对话框</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>文本对话框预览中的字体大小：</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>拼写错误单词的下划线：</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>在字体控件中显示字体预览</translation>
     </message>
@@ -13087,63 +13104,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>默认值：</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>粘贴为纯文本</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>无拼写建议</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>添加到用户词典</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>全部忽略</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>键入时检查拼写</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>拼写检查语言</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>下载（%1 MB）</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>选择此语言时将自动下载</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>没有可用的语言</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法下载语言“%1”。</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>撤销(&amp;U)</translation>
     </message>
@@ -13168,7 +13185,7 @@ is already in the list.</source>
         <translation>粘贴(&amp;P)</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>粗体(&amp;B)</translation>
     </message>
@@ -13213,7 +13230,7 @@ is already in the list.</source>
         <translation>特殊字符(&amp;S)...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>其他...</translation>
     </message>
@@ -13303,7 +13320,22 @@ is already in the list.</source>
         <translation>主字体</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>样式：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>文字样式，无文字样式的文本显示为&quot;自定义&quot;</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>根据当前设置新建文字样式</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>高度：</translation>
     </message>
@@ -13311,6 +13343,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>以绘图单位计算的文本高度</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X 比例：</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>文本的宽度因子（1：正常宽度）</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13502,6 +13544,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>文本</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>更醒目</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>系统</translation>
     </message>
 </context>
 <context>
@@ -14856,7 +14908,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>对象</translation>
     </message>
@@ -14934,6 +14986,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>尺寸样式</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>文字样式</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>文字样式</translation>
     </message>
     <message>
         <location line="+3"/>

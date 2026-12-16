@@ -5826,7 +5826,12 @@ jau yra sąraše.</translation>
         <translation>Dukart spustelėkite norėdami redaguoti tekstą</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Naudoti redagavimą vietoje</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dukart spustelėkite, kad redaguotumėte brūkšniavimą</translation>
     </message>
@@ -9967,7 +9972,7 @@ jau yra sąraše.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Redaguoti</translation>
@@ -9978,7 +9983,7 @@ jau yra sąraše.</translation>
         <translation>Įklijuoti</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Pozicija</translation>
     </message>
@@ -10028,7 +10033,17 @@ jau yra sąraše.</translation>
         <translation>Blokų perrašymas</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Perrašyti brėžinyje esančius&lt;br&gt;teksto stilius&lt;br&gt;iškarpinės teksto stiliais</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Perrašyti teksto stilius</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Perrašyti esamus sluoksnius&lt;br&gt;brėžinyje su&lt;br&gt;sluoksniais iš iškarpinės</translation>
     </message>
@@ -10705,7 +10720,7 @@ jau yra sąraše.</translation>
         <translation>Rodyti visas savybes</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Automatinis</translation>
     </message>
@@ -12973,12 +12988,22 @@ jau yra sąraše.</translation>
         <translation>Kampas:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Teksto dialogo langas</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Šrifto dydis teksto dialogo rodinyje:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Klaidingai parašytų žodžių pabraukimas:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Rodyti šrifto peržiūrą šrifto valdikliuose</translation>
     </message>
@@ -13099,63 +13124,63 @@ jau yra sąraše.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Numatytoji reikšmė:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Įklijuoti kaip paprastą tekstą</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Rašybos pasiūlymų nėra</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Įtraukti į asmeninį žodyną</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepaisyti visų</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Tikrinti rašybą rašant</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Rašybos kalba</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atsisiųsti (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Ši kalba atsisiunčiama ją pasirinkus</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nėra prieinamų kalbų</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kalbos „%1“ atsisiųsti nepavyko.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Atšaukti</translation>
     </message>
@@ -13180,7 +13205,7 @@ jau yra sąraše.</translation>
         <translation>Įklijuoti</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>Pa&amp;ryškinta</translation>
     </message>
@@ -13225,7 +13250,7 @@ jau yra sąraše.</translation>
         <translation>Specialieji simboliai...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Kiti...</translation>
     </message>
@@ -13315,7 +13340,22 @@ jau yra sąraše.</translation>
         <translation>Pagrindinis šriftas</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stilius:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Teksto stilius arba „Pasirinktinis“, jei tekstas neturi teksto stiliaus</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Naujas teksto stilius pagal dabartinius nustatymus</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Aukštis:</translation>
     </message>
@@ -13323,6 +13363,16 @@ jau yra sąraše.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Teksto aukštis brėžinio vienetais</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X mastelis:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Teksto pločio koeficientas (1: normalus plotis)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13514,6 +13564,16 @@ jau yra sąraše.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Tekstas</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Geriau matomas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sisteminis</translation>
     </message>
 </context>
 <context>
@@ -14868,7 +14928,7 @@ jau yra sąraše.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objektai</translation>
     </message>
@@ -14946,6 +15006,16 @@ jau yra sąraše.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Matmenų stilius</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Teksto stiliai</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Teksto stilius</translation>
     </message>
     <message>
         <location line="+3"/>

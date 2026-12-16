@@ -5817,7 +5817,12 @@ már szerepel a listában.</translation>
         <translation>Szövegek szerkesztése dupla kattintással</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Helybeni szerkesztő használata</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Kitöltések szerkesztése dupla kattintással</translation>
     </message>
@@ -9954,7 +9959,7 @@ már szerepel a listában.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Szerkesztés</translation>
@@ -9965,7 +9970,7 @@ már szerepel a listában.</translation>
         <translation>Beillesztés</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Pozíció</translation>
     </message>
@@ -10015,7 +10020,17 @@ már szerepel a listában.</translation>
         <translation>Blokkok felülírása</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Meglévő szövegstílusok felülírása&lt;br&gt;a rajzban a vágólapon lévő&lt;br&gt;szövegstílusokkal</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Szövegstílusok felülírása</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>A rajzban meglévő rétegek &lt;br&gt;felülírása a&lt;br&gt;vágólapon lévőkkel</translation>
     </message>
@@ -10692,7 +10707,7 @@ már szerepel a listában.</translation>
         <translation>Minden tulajdonság megjelenítése</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Automatikus</translation>
     </message>
@@ -12954,12 +12969,22 @@ már szerepel a listában.</translation>
         <translation>Szög:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Szöveg párbeszédablak</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Betűméret az előnézet ablakban:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Hibásan írt szavak aláhúzása:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Betűkészlet előnézetek megjelenítése a választókon</translation>
     </message>
@@ -13080,63 +13105,63 @@ már szerepel a listában.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Alapértelmezett érték:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Beillesztés egyszerű szövegként</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Nincs helyesírási javaslat</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Hozzáadás az egyéni szótárhoz</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Az összes mellőzése</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyesírás-ellenőrzés gépelés közben</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyesírás nyelve</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Letöltés (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Ez a nyelv a kiválasztásakor töltődik le</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nincs elérhető nyelv</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>A(z) „%1” nyelvet nem sikerült letölteni.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Visszavonás</translation>
     </message>
@@ -13161,7 +13186,7 @@ már szerepel a listában.</translation>
         <translation>&amp;Beillesztés</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Félkövér</translation>
     </message>
@@ -13206,7 +13231,7 @@ már szerepel a listában.</translation>
         <translation>Speciális &amp;karakterek...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Továbbiak...</translation>
     </message>
@@ -13296,7 +13321,22 @@ már szerepel a listában.</translation>
         <translation>Fő betűkészlet</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stílus:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Szövegstílus vagy „Egyéni” a szövegstílus nélküli szöveghez</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Új szövegstílus a jelenlegi beállításokból</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Magasság:</translation>
     </message>
@@ -13304,6 +13344,16 @@ már szerepel a listában.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Szöveg magassága a rajzi egységben</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X lépték:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>A szöveg szélesség szorzója (1: normál szélesség)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13495,6 +13545,16 @@ már szerepel a listában.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Szöveg</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Jobban látható</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Rendszer</translation>
     </message>
 </context>
 <context>
@@ -14850,7 +14910,7 @@ már szerepel a listában.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objektumok</translation>
     </message>
@@ -14928,6 +14988,16 @@ már szerepel a listában.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Méretvonal stílus</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Szövegstílusok</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Szövegstílus</translation>
     </message>
     <message>
         <location line="+3"/>

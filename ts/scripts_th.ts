@@ -5816,7 +5816,12 @@ is already in the list.</source>
         <translation>ดับเบิลคลิกเพื่อแก้ไขข้อความ</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>ใช้ตัวแก้ไขข้อความในแบบวาด</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>ดับเบิลคลิกเพื่อแก้ไขแรเงา</translation>
     </message>
@@ -9953,7 +9958,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>แก้ไข</translation>
@@ -9964,7 +9969,7 @@ is already in the list.</source>
         <translation>วาง</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>ตำแหน่ง</translation>
     </message>
@@ -10009,7 +10014,17 @@ is already in the list.</source>
         <translation>เขียนทับบล็อก</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>เขียนทับรูปแบบข้อความที่มีอยู่&lt;br&gt;ในแบบวาดด้วย&lt;br&gt;รูปแบบข้อความจากคลิปบอร์ด</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>เขียนทับรูปแบบข้อความ</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>เขียนทับเลเยอร์ที่มีอยู่&lt;br&gt;ในแบบวาดด้วย&lt;br&gt;เลเยอร์จากคลิปบอร์ด</translation>
     </message>
@@ -10741,7 +10756,7 @@ is already in the list.</source>
         <translation>แสดงคุณสมบัติทั้งหมด</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>อัตโนมัติ</translation>
     </message>
@@ -12953,12 +12968,22 @@ is already in the list.</source>
         <translation>วาดข้อความ</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>กล่องโต้ตอบข้อความ</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>ขนาดฟอนต์ในตัวอย่างของกล่องโต้ตอบข้อความ:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>เส้นใต้ของคำที่สะกดผิด:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>แสดงตัวอย่างฟอนต์ในตัวควบคุมฟอนต์</translation>
     </message>
@@ -13079,63 +13104,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>ค่าเริ่มต้น:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>วางเป็นข้อความธรรมดา</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่มีคำแนะนำการสะกด</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มลงในพจนานุกรมส่วนตัว</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>ละเว้นทั้งหมด</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>ตรวจการสะกดขณะพิมพ์</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>ภาษาสำหรับตรวจการสะกด</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>ดาวน์โหลด (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>ภาษานี้จะถูกดาวน์โหลดเมื่อเลือก</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่มีภาษาที่ใช้ได้</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่สามารถดาวน์โหลดภาษา &apos;%1&apos; ได้</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;เลิกทำ</translation>
     </message>
@@ -13160,7 +13185,7 @@ is already in the list.</source>
         <translation>&amp;วาง</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>ตัวห&amp;นา</translation>
     </message>
@@ -13205,7 +13230,7 @@ is already in the list.</source>
         <translation>&amp;อักขระพิเศษ...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>อื่นๆ...</translation>
     </message>
@@ -13295,7 +13320,22 @@ is already in the list.</source>
         <translation>ฟอนต์หลัก</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>รูปแบบ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>รูปแบบข้อความ หรือ &quot;กำหนดเอง&quot; สำหรับข้อความที่ไม่มีรูปแบบข้อความ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>รูปแบบข้อความใหม่จากการตั้งค่าปัจจุบัน</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>ความสูง:</translation>
     </message>
@@ -13303,6 +13343,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>ความสูงข้อความในหน่วยการเขียนแบบ</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>มาตราส่วน X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>ตัวคูณความกว้างของข้อความ (1: ความกว้างปกติ)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>ข้อความ</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>มองเห็นชัดขึ้น</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>ระบบ</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>วัตถุ</translation>
     </message>
@@ -14926,6 +14986,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>รูปแบบมิติ</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>รูปแบบข้อความ</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>รูปแบบข้อความ</translation>
     </message>
     <message>
         <location line="+3"/>

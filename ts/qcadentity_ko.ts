@@ -300,8 +300,8 @@
         <translation>총 면적</translation>
     </message>
     <message>
-        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+93"/>
-        <location filename="../src/entity/RAttributeEntity.cpp" line="+102"/>
+        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+95"/>
+        <location filename="../src/entity/RAttributeEntity.cpp" line="+104"/>
         <source>Invisible</source>
         <translation>보이지 않음</translation>
     </message>

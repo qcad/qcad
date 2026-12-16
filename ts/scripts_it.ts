@@ -5811,7 +5811,12 @@ is already in the list.</source>
         <translation>Doppio clic per modificare il testo</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Usa l&apos;editor sul posto</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Doppio clic per modificare il tratteggio</translation>
     </message>
@@ -5871,7 +5876,7 @@ is already in the list.</source>
         <translation>Escape cancella la selezione</translation>
     </message>
     <message>
-        <location line="-314"/>
+        <location line="-341"/>
         <source>Right-Click</source>
         <translation>Pulsante destro del mouse</translation>
     </message>
@@ -5881,7 +5886,7 @@ is already in the list.</source>
         <translation>Tasto destro del mouse per deselezionare</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+100"/>
         <source>Double-click to select contour</source>
         <translation>Doppio clic per selezionare il contorno</translation>
     </message>
@@ -10000,7 +10005,17 @@ is already in the list.</source>
         <translation>Sovrascrittura di blocchi</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Sovrascrivi gli stili di testo&lt;br&gt;esistenti nel disegno con&lt;br&gt;gli stili di testo degli appunti</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Sovrascrittura degli stili di testo</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Sovrascrivere eventuali livelli&lt;br&gt;esistenti nel disegno&lt;br&gt;con i livelli di appunti</translation>
     </message>
@@ -10010,7 +10025,7 @@ is already in the list.</source>
         <translation>Sovrascrivi i blocchi esistenti&lt;br&gt;nel disegno con&lt;br&gt;i blocchi degli appunti</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Modifica</translation>
@@ -10021,7 +10036,7 @@ is already in the list.</source>
         <translation>Incolla</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Posizione</translation>
     </message>
@@ -10648,12 +10663,12 @@ is already in the list.</source>
         <translation>Aggiungere una proprietà personalizzata per gli oggetti selezionati</translation>
     </message>
     <message>
-        <location line="+1004"/>
+        <location line="+1023"/>
         <source>*VARIES*</source>
         <translation>*VARIE*</translation>
     </message>
     <message>
-        <location line="-1879"/>
+        <location line="-1898"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10703,7 +10718,7 @@ is already in the list.</source>
         <translation>Mostra tutte le proprietà</translation>
     </message>
     <message>
-        <location line="+458"/>
+        <location line="+477"/>
         <source>All Files</source>
         <translation>Tutti i file</translation>
     </message>
@@ -12963,12 +12978,22 @@ is already in the list.</source>
         <translation>Angolo:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Finestra di dialogo del testo</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Dimensione del carattere nell&apos;anteprima della finestra di dialogo del testo:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Sottolineatura delle parole errate:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Mostra anteprima dei caratteri nei controlli di carattere</translation>
     </message>
@@ -13089,63 +13114,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Predefinito:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Incolla come testo normale</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Nessun suggerimento ortografico</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Aggiungi al dizionario personale</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignora tutto</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Controlla l&apos;ortografia durante la digitazione</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Lingua del controllo ortografico</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Download (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Questa lingua viene scaricata quando viene scelta</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nessuna lingua disponibile</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossibile scaricare la lingua &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Annulla</translation>
     </message>
@@ -13170,7 +13195,7 @@ is already in the list.</source>
         <translation>&amp;Incolla</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Grassetto</translation>
     </message>
@@ -13215,7 +13240,7 @@ is already in the list.</source>
         <translation>&amp;Carattere speciale...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Altri...</translation>
     </message>
@@ -13305,7 +13330,7 @@ is already in the list.</source>
         <translation>Carattere principale</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+64"/>
         <source>Height:</source>
         <translation>Altezza:</translation>
     </message>
@@ -13315,7 +13340,7 @@ is already in the list.</source>
         <translation>Altezza del testo in unità di disegno</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+48"/>
         <location line="+274"/>
         <source>Bold</source>
         <translation>Grassetto</translation>
@@ -13337,7 +13362,32 @@ is already in the list.</source>
         <translation>Testo si inserisce su una linea e non ha alcuna formattazione</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-132"/>
+        <source>Style:</source>
+        <translation>Stile:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Stile di testo o &quot;Personalizzato&quot; per un testo senza stile di testo</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Nuovo stile di testo dalle impostazioni correnti</translation>
+    </message>
+    <message>
+        <location line="+60"/>
+        <source>X Scale:</source>
+        <translation>Scala X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Fattore di larghezza del testo (1: larghezza normale)</translation>
+    </message>
+    <message>
+        <location line="+42"/>
         <source>Simple text</source>
         <translation>Testo semplice</translation>
     </message>
@@ -13504,6 +13554,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>Testo</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Più visibile</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistema</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Oggetti</translation>
     </message>
@@ -14936,6 +14996,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Stile di quota</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Stili di testo</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Stile di testo</translation>
     </message>
     <message>
         <location line="+3"/>

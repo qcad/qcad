@@ -5816,7 +5816,12 @@ zaten listede.</translation>
         <translation>Metni düzenlemek için çift tıklayın</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Yerinde düzenleyiciyi kullan</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Taramayı düzenlemek için çift tıklayın</translation>
     </message>
@@ -9953,7 +9958,7 @@ zaten listede.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Düzenle</translation>
@@ -9964,7 +9969,7 @@ zaten listede.</translation>
         <translation>Yapıştır</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Konum</translation>
     </message>
@@ -10009,7 +10014,17 @@ zaten listede.</translation>
         <translation>Blokların Üzerine Yazma</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Çizimdeki mevcut metin stillerinin&lt;br&gt;üzerine panodaki&lt;br&gt;metin stillerini yaz</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Metin Stillerinin Üzerine Yazma</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Panodaki katmanlarla&lt;br&gt;çizimdeki mevcut&lt;br&gt;katmanların üzerine yaz</translation>
     </message>
@@ -10741,7 +10756,7 @@ zaten listede.</translation>
         <translation>Tüm özellikleri göster</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Oto</translation>
     </message>
@@ -12943,12 +12958,22 @@ zaten listede.</translation>
         <translation>Açı:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Metin İletişim Kutusu</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Metin iletişim kutusu önizlemesinde yazı tipi boyutu:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Yanlış yazılan sözcüklerin alt çizgisi:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Yazı tipi kontrollerinde font önizlemesini göster</translation>
     </message>
@@ -13079,63 +13104,63 @@ zaten listede.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Varsayılan değer:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Düz Metin Olarak Yapıştır</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazım Önerisi Yok</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Kişisel Sözlüğe Ekle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Tümünü Yoksay</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazarken Yazımı Denetle</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazım Denetimi Dili</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>İndir (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu dil seçildiğinde indirilir</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Kullanılabilir Dil Yok</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>&apos;%1&apos; dili indirilemedi.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Geri al</translation>
     </message>
@@ -13160,7 +13185,7 @@ zaten listede.</translation>
         <translation>&amp;Yapıştır</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>K&amp;alın</translation>
     </message>
@@ -13205,7 +13230,7 @@ zaten listede.</translation>
         <translation>&amp;Özel Karakterler...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Diğerleri...</translation>
     </message>
@@ -13295,7 +13320,22 @@ zaten listede.</translation>
         <translation>Ana Yazı Tipi</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stil:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Metin stili veya metin stili olmayan bir metin için &quot;Özel&quot;</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Geçerli ayarlardan yeni metin stili</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Yükseklik:</translation>
     </message>
@@ -13303,6 +13343,16 @@ zaten listede.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Çizim Birimlerinde Metin Yüksekliği</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X Ölçeği:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Metnin genişlik faktörü (1: normal genişlik)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ zaten listede.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Metin</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Daha Görünür</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistem</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ zaten listede.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Nesneler</translation>
     </message>
@@ -14926,6 +14986,16 @@ zaten listede.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Boyut Stili</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Metin Stilleri</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Metin Stili</translation>
     </message>
     <message>
         <location line="+3"/>

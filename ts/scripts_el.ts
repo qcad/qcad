@@ -5821,7 +5821,12 @@ is already in the list.</source>
         <translation>Διπλό κλικ για επεξεργασία κειμένου</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Χρήση επεξεργαστή επί τόπου</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Κάντε διπλό κλικ για να επεξεργαστείτε τη διαγράμμιση</translation>
     </message>
@@ -9960,7 +9965,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Επεξεργασία</translation>
@@ -9971,7 +9976,7 @@ is already in the list.</source>
         <translation>Επικόλληση</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Θέση</translation>
     </message>
@@ -10016,7 +10021,17 @@ is already in the list.</source>
         <translation>Αντικατάσταση μπλοκ</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Αντικατάσταση υπαρχόντων στυλ κειμένου&lt;br&gt;στο σχέδιο με&lt;br&gt;στυλ κειμένου από το πρόχειρο</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Αντικατάσταση στυλ κειμένου</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Αντικατάσταση υπαρχόντων στρωμάτων&lt;br&gt;στο σχέδιο με&lt;br&gt;στρώματα από το πρόχειρο</translation>
     </message>
@@ -10748,7 +10763,7 @@ is already in the list.</source>
         <translation>Εμφάνιση όλων των ιδιοτήτων</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Αυτόματο</translation>
     </message>
@@ -12963,12 +12978,22 @@ is already in the list.</source>
         <translation>Σχεδίαση κειμένου</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Διάλογος κειμένου</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Μέγεθος γραμματοσειράς στην προεπισκόπηση διαλόγου κειμένου:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Υπογράμμιση ανορθόγραφων λέξεων:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Εμφάνιση προεπισκόπησης γραμματοσειράς στα στοιχεία ελέγχου γραμματοσειρών</translation>
     </message>
@@ -13089,63 +13114,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Προεπιλεγμένη τιμή:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Επικόλληση ως απλό κείμενο</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Δεν υπάρχουν ορθογραφικές προτάσεις</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Προσθήκη στο προσωπικό λεξικό</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Παράβλεψη όλων</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Ορθογραφικός έλεγχος κατά την πληκτρολόγηση</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Γλώσσα ορθογραφικού ελέγχου</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Λήψη (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Η λήψη αυτής της γλώσσας γίνεται όταν επιλεγεί</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Δεν υπάρχουν διαθέσιμες γλώσσες</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Δεν ήταν δυνατή η λήψη της γλώσσας &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Αναίρεση</translation>
     </message>
@@ -13170,7 +13195,7 @@ is already in the list.</source>
         <translation>&amp;Επικόλληση</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>Έ&amp;ντονο</translation>
     </message>
@@ -13215,7 +13240,7 @@ is already in the list.</source>
         <translation>Ειδικοί χαρακτήρες...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Άλλα...</translation>
     </message>
@@ -13305,7 +13330,22 @@ is already in the list.</source>
         <translation>Κύρια γραμματοσειρά</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Στυλ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Στυλ κειμένου ή &quot;Προσαρμοσμένο&quot; για κείμενο χωρίς στυλ κειμένου</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Νέο στυλ κειμένου από τις τρέχουσες ρυθμίσεις</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Ύψος:</translation>
     </message>
@@ -13313,6 +13353,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Ύψος κειμένου σε μονάδες σχεδίασης</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Κλίμακα X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Συντελεστής πλάτους του κειμένου (1: κανονικό πλάτος)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13504,6 +13554,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>Κείμενο</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Πιο ευδιάκριτη</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Σύστημα</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Αντικείμενα</translation>
     </message>
@@ -14936,6 +14996,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Στυλ διάστασης</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Στυλ κειμένου</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Στυλ κειμένου</translation>
     </message>
     <message>
         <location line="+3"/>

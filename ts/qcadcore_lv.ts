@@ -242,6 +242,7 @@
         <location filename="../src/core/RLayer.cpp" line="+95"/>
         <location filename="../src/core/RLayerState.cpp" line="+46"/>
         <location filename="../src/core/RLayout.cpp" line="+81"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+66"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -271,7 +272,7 @@
         <location line="+3"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../src/core/RTextBasedEntity.cpp" line="+75"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="+81"/>
         <location filename="../src/core/RViewportEntity.cpp" line="+80"/>
         <location line="+8"/>
         <location line="+2"/>
@@ -394,6 +395,7 @@
     </message>
     <message>
         <location filename="../src/core/RDimStyle.cpp" line="+72"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="+3"/>
         <source>Style</source>
         <translation>Stils</translation>
     </message>
@@ -725,7 +727,7 @@
         <translation>Darba komplekts</translation>
     </message>
     <message>
-        <location filename="../src/core/RTextBasedEntity.cpp" line="-3"/>
+        <location filename="../src/core/RTextBasedEntity.cpp" line="-6"/>
         <source>Simple</source>
         <translation>Vienkāršs</translation>
     </message>
@@ -747,12 +749,14 @@
         <translation>Vienkāršais teksts</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Font Name</source>
         <translation>Fonta nosaukums</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Text Height</source>
         <translation>Teksta augstums</translation>
     </message>
@@ -773,11 +777,13 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-3"/>
         <source>Bold</source>
         <translation>Treknraksts</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Italic</source>
         <translation>Kursīvais</translation>
     </message>
@@ -799,16 +805,19 @@
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+6"/>
         <source>Vertical</source>
         <translation>Vertikālais</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="-2"/>
         <source>Backward</source>
         <translation>Atpakaļ</translation>
     </message>
     <message>
         <location line="+1"/>
+        <location filename="../src/core/RTextStyle.cpp" line="+1"/>
         <source>Upside Down</source>
         <translation>Apgriezts otrādi</translation>
     </message>
@@ -850,6 +859,26 @@
         <source>Layer ID</source>
         <translation>Slāņa ID</translation>
     </message>
+    <message>
+        <location filename="../src/core/RTextStyle.cpp" line="-8"/>
+        <source>Font File</source>
+        <translation>Fonta fails</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Big Font File</source>
+        <translation>Big Font fails</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Width Factor</source>
+        <translation>Platuma faktors</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Oblique Angle</source>
+        <translation>Slīpuma leņķis</translation>
+    </message>
 </context>
 <context>
     <name>RGuiAction</name>
@@ -885,7 +914,7 @@
 <context>
     <name>RLinetypePattern</name>
     <message>
-        <location filename="../src/core/RLinetypePattern.cpp" line="+913"/>
+        <location filename="../src/core/RLinetypePattern.cpp" line="+919"/>
         <source>By Layer</source>
         <translation>Pēc slāņa</translation>
     </message>
@@ -1267,6 +1296,14 @@
         <location line="+1"/>
         <source>2.11mm</source>
         <translation>2.11 mm</translation>
+    </message>
+</context>
+<context>
+    <name>RTextBasedEntity</name>
+    <message>
+        <location filename="../src/core/RTextBasedEntity.h" line="+137"/>
+        <source>Custom</source>
+        <translation>Pielāgots</translation>
     </message>
 </context>
 </TS>

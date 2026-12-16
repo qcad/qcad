@@ -5821,7 +5821,12 @@ er allerede i listen.</translation>
         <translation>Dobbeltklikk for å redigere tekst</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Bruk direkteredigering</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dobbeltklikk for å redigere skravering</translation>
     </message>
@@ -9960,7 +9965,7 @@ er allerede i listen.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Rediger</translation>
@@ -9971,7 +9976,7 @@ er allerede i listen.</translation>
         <translation>Lim inn</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Posisjon</translation>
     </message>
@@ -10016,7 +10021,17 @@ er allerede i listen.</translation>
         <translation>Overskrive blokker</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Overskriv eksisterende tekststiler&lt;br&gt;i tegningen med&lt;br&gt;tekststiler fra utklippstavlen</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Overskriv tekststiler</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Overskrive eksisterende lag&lt;br&gt;i tegning med&lt;br&gt;lag fra utklippstavlen</translation>
     </message>
@@ -10748,7 +10763,7 @@ er allerede i listen.</translation>
         <translation>Vis alle egenskaper</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12963,12 +12978,22 @@ er allerede i listen.</translation>
         <translation>Tegn tekst</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Tekstdialog</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Skriftstørrelse i forhåndsvisning av tekstdialog:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Understreking av feilstavede ord:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Vis forhåndsvisning av skrift i skriftkontroller</translation>
     </message>
@@ -13089,63 +13114,63 @@ er allerede i listen.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Standardverdi:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Lim inn som ren tekst</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen staveforslag</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Legg til i personlig ordliste</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorer alle</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontroller stavemåten mens du skriver</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Språk for stavekontroll</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Last ned (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Dette språket lastes ned når det velges</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen tilgjengelige språk</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Språket &apos;%1&apos; kunne ikke lastes ned.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>Angre</translation>
     </message>
@@ -13170,7 +13195,7 @@ er allerede i listen.</translation>
         <translation>Lim inn</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Fet</translation>
     </message>
@@ -13215,7 +13240,7 @@ er allerede i listen.</translation>
         <translation>Spesielle tegn...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Andre...</translation>
     </message>
@@ -13305,7 +13330,22 @@ er allerede i listen.</translation>
         <translation>Hovedskrifttype</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stil:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Tekststil eller &quot;Tilpasset&quot; for en tekst uten tekststil</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Ny tekststil fra gjeldende innstillinger</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Høyde:</translation>
     </message>
@@ -13313,6 +13353,16 @@ er allerede i listen.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Teksthøyde i tegningsenheter</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X-skala:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Tekstens breddefaktor (1: normal bredde)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13504,6 +13554,16 @@ er allerede i listen.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Mer synlig</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>System</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ er allerede i listen.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objekter</translation>
     </message>
@@ -14936,6 +14996,16 @@ er allerede i listen.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Dimensjonsstil</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Tekststiler</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Tekststil</translation>
     </message>
     <message>
         <location line="+3"/>

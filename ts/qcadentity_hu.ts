@@ -301,8 +301,8 @@
         <translation>Teljes terület</translation>
     </message>
     <message>
-        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+95"/>
-        <location filename="../src/entity/RAttributeEntity.cpp" line="+101"/>
+        <location filename="../src/entity/RAttributeDefinitionEntity.cpp" line="+97"/>
+        <location filename="../src/entity/RAttributeEntity.cpp" line="+103"/>
         <source>Tag</source>
         <translatorcomment>The ID of a block attribute, for example &quot;author_name&quot;.</translatorcomment>
         <translation>Címke</translation>

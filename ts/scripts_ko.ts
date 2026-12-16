@@ -5816,7 +5816,12 @@ is already in the list.</source>
         <translation>두 번 클릭하여 텍스트 편집</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>제자리 편집기 사용</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>두 번 클릭하여 해치 편집</translation>
     </message>
@@ -9953,7 +9958,7 @@ is already in the list.</source>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>편집</translation>
@@ -9964,7 +9969,7 @@ is already in the list.</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>위치</translation>
     </message>
@@ -10009,7 +10014,17 @@ is already in the list.</source>
         <translation>블록 덮어쓰기</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>도면의 기존 텍스트 스타일을&lt;br&gt;클립보드의 텍스트 스타일로&lt;br&gt;덮어쓰기</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>텍스트 스타일 덮어쓰기</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>도면의 기존 레이어를&lt;br&gt;클립보드의 레이어로&lt;br&gt;덮어쓰기</translation>
     </message>
@@ -10741,7 +10756,7 @@ is already in the list.</source>
         <translation>모든 특성 표시</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>자동</translation>
     </message>
@@ -12953,12 +12968,22 @@ is already in the list.</source>
         <translation>텍스트 그리기</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>텍스트 대화 상자</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>텍스트 대화 상자 미리 보기의 글꼴 크기:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>맞춤법이 틀린 단어의 밑줄:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>글꼴 컨트롤에 글꼴 미리보기 표시</translation>
     </message>
@@ -13079,63 +13104,63 @@ is already in the list.</source>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>기본값:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>일반 텍스트로 붙여넣기</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>추천 단어 없음</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>사용자 사전에 추가</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>모두 무시</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>입력하는 동안 맞춤법 검사</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>맞춤법 검사 언어</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>다운로드(%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>이 언어는 선택하면 다운로드됩니다</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>사용 가능한 언어 없음</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>&apos;%1&apos; 언어를 다운로드할 수 없습니다.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>실행 취소</translation>
     </message>
@@ -13160,7 +13185,7 @@ is already in the list.</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>굵게(&amp;B)</translation>
     </message>
@@ -13205,7 +13230,7 @@ is already in the list.</source>
         <translation>특수 문자...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>기타...</translation>
     </message>
@@ -13295,7 +13320,22 @@ is already in the list.</source>
         <translation>기본 글꼴</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>스타일:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>텍스트 스타일 또는 텍스트 스타일이 없는 텍스트의 경우 &quot;사용자 지정&quot;</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>현재 설정으로 새 텍스트 스타일 만들기</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>높이:</translation>
     </message>
@@ -13303,6 +13343,16 @@ is already in the list.</source>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>도면 단위의 텍스트 높이</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X 축척:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>텍스트의 너비 계수(1: 보통 너비)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13494,6 +13544,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Text</source>
         <translation>텍스트</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>더 잘 보이게</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>시스템</translation>
     </message>
 </context>
 <context>
@@ -14848,7 +14908,7 @@ is already in the list.</source>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>객체</translation>
     </message>
@@ -14926,6 +14986,16 @@ is already in the list.</source>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>치수 스타일</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>텍스트 스타일</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>텍스트 스타일</translation>
     </message>
     <message>
         <location line="+3"/>

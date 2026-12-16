@@ -5819,7 +5819,12 @@ finns redan i listan.</translation>
         <translation>Dubbelklicka för att redigera text</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Använd redigering på plats</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dubbelklicka för att redigera skraffering</translation>
     </message>
@@ -9958,7 +9963,7 @@ finns redan i listan.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Redigera</translation>
@@ -9969,7 +9974,7 @@ finns redan i listan.</translation>
         <translation>Klistra in</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Position</translation>
     </message>
@@ -10019,7 +10024,17 @@ finns redan i listan.</translation>
         <translation>Skriva över block</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Skriv över befintliga textstilar&lt;br&gt;i ritningen med&lt;br&gt;textstilar från urklipp</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Skriv över textstilar</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Skriva över befintliga lager i ritningen med lager från urklipp</translation>
     </message>
@@ -10696,7 +10711,7 @@ finns redan i listan.</translation>
         <translation>Visa alla egenskaper</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12961,12 +12976,22 @@ finns redan i listan.</translation>
         <translation>Rita text</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Textdialogruta</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Teckensnittsstorlek i förhandsgranskningen av textdialogrutan:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Understrykning av felstavade ord:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Visa förhandsgranskning av teckensnitt i typsnittskontroller</translation>
     </message>
@@ -13087,63 +13112,63 @@ finns redan i listan.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Standardvärde:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Klistra in som oformaterad text</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Inga stavningsförslag</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Lägg till i personlig ordlista</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorera alla</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrollera stavning medan du skriver</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Språk för stavningskontroll</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladda ned (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Det här språket laddas ned när det väljs</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Inga språk tillgängliga</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Språket &apos;%1&apos; kunde inte laddas ned.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>Ångra</translation>
     </message>
@@ -13168,7 +13193,7 @@ finns redan i listan.</translation>
         <translation>Klistra in</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>F&amp;et</translation>
     </message>
@@ -13213,7 +13238,7 @@ finns redan i listan.</translation>
         <translation>&amp;Specialtecken...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Andra...</translation>
     </message>
@@ -13303,7 +13328,22 @@ finns redan i listan.</translation>
         <translation>Huvudteckensnitt</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stil:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Textstil eller &quot;Anpassad&quot; för en text utan textstil</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Ny textstil från de aktuella inställningarna</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Höjd:</translation>
     </message>
@@ -13311,6 +13351,16 @@ finns redan i listan.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Texthöjd i ritningsenheter</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X-skala:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Textens breddfaktor (1: normal bredd)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13502,6 +13552,16 @@ finns redan i listan.</translation>
         <source>Draw</source>
         <comment>PrefSectionTitle</comment>
         <translation>Rita</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Tydligare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>System</translation>
     </message>
 </context>
 <context>
@@ -14856,7 +14916,7 @@ finns redan i listan.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objekt</translation>
     </message>
@@ -14934,6 +14994,16 @@ finns redan i listan.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Dimension Stil</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Textstilar</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Textstil</translation>
     </message>
     <message>
         <location line="+3"/>

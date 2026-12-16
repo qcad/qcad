@@ -5811,12 +5811,12 @@ on jo luettelossa.</translation>
         <translation>Muokkaa tekstiä kaksoisnapsauttamalla</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+47"/>
         <source>Double-click on block reference opens block</source>
         <translation>Kaksoisnapsautus lohkoviitteessä avaa lohkon</translation>
     </message>
     <message>
-        <location line="-42"/>
+        <location line="-69"/>
         <source>Right-Click</source>
         <translation>Oikea napsautus</translation>
     </message>
@@ -5826,7 +5826,12 @@ on jo luettelossa.</translation>
         <translation>Oikea napsautus poistaa valinnat</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+44"/>
+        <source>Use inline editor</source>
+        <translation>Muokkaa tekstiä paikallaan</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Kaksoisnapauta muokataksesi kuviointia</translation>
     </message>
@@ -9960,7 +9965,7 @@ on jo luettelossa.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Paste</source>
         <translation>Liitä</translation>
     </message>
@@ -9971,7 +9976,7 @@ on jo luettelossa.</translation>
         <translation>Muokkaa</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Sijainti</translation>
     </message>
@@ -10016,7 +10021,17 @@ on jo luettelossa.</translation>
         <translation>Lohkojen ylikirjoittaminen</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Ylikirjoita piirroksen nykyiset&lt;br&gt;tekstityylit leikepöydän&lt;br&gt;tekstityyleillä</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Ylikirjoita tekstityylit</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Korvaa olemassa olevat tasot&lt;br&gt;nykyisessä piirroksessa&lt;br&gt;leikepöydän tasoilla</translation>
     </message>
@@ -10693,12 +10708,12 @@ on jo luettelossa.</translation>
         <translation>Näytä mittatyylin lisäohitukset</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2157"/>
         <source>*VARIES*</source>
         <translation>*VAIHTELEVA*</translation>
     </message>
     <message>
-        <location line="-1879"/>
+        <location line="-1898"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10753,7 +10768,7 @@ on jo luettelossa.</translation>
         <translation>Näytä kaikki ominaisuudet</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Automaattinen</translation>
     </message>
@@ -12963,12 +12978,22 @@ on jo luettelossa.</translation>
         <translation>Piirrä teksti</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Tekstin valintaikkuna</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Fontin koko tekstin esikatselussa:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Väärin kirjoitettujen sanojen alleviivaus:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Näytä kirjasimien esikatselu niiden ohjauksessa</translation>
     </message>
@@ -13089,63 +13114,63 @@ on jo luettelossa.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Oletusarvo:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä tavallisena tekstinä</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei oikeinkirjoitusehdotuksia</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää omaan sanastoon</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ohita kaikki</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkista oikeinkirjoitus kirjoitettaessa</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Oikeinkirjoituksen kieli</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä kieli ladataan, kun se valitaan</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei kieliä saatavilla</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kieltä &apos;%1&apos; ei voitu ladata.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Kumoa</translation>
     </message>
@@ -13170,7 +13195,7 @@ on jo luettelossa.</translation>
         <translation>&amp;Liitä</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Lihavoitu</translation>
     </message>
@@ -13215,7 +13240,7 @@ on jo luettelossa.</translation>
         <translation>&amp;Erikoismerkit ...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Muut ...</translation>
     </message>
@@ -13305,7 +13330,22 @@ on jo luettelossa.</translation>
         <translation>Pääkirjasin</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Tyyli:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Tekstityyli tai &quot;Mukautettu&quot;, jos tekstillä ei ole tekstityyliä</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Uusi tekstityyli nykyisistä asetuksista</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Korkeus:</translation>
     </message>
@@ -13313,6 +13353,16 @@ on jo luettelossa.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Tekstin korkeus piirrosyksikköinä</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X-mittakaava:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Tekstin leveyskerroin (1: normaali leveys)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13504,6 +13554,16 @@ on jo luettelossa.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Teksti</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Näkyvämpi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Järjestelmä</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ on jo luettelossa.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objektit</translation>
     </message>
@@ -14936,6 +14996,16 @@ on jo luettelossa.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Mitta Tyyli</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Tekstityylit</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Tekstityyli</translation>
     </message>
     <message>
         <location line="+3"/>

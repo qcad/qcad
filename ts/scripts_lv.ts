@@ -5826,7 +5826,12 @@ jau ir sarakstā.</translation>
         <translation>Divreiz noklikšķiniet, lai rediģētu tekstu</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Izmantot rediģēšanu uz vietas</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Divreiz noklikšķiniet, lai rediģētu šrafējumu</translation>
     </message>
@@ -9967,7 +9972,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Rediģēt</translation>
@@ -9978,7 +9983,7 @@ jau ir sarakstā.</translation>
         <translation>Ielīmēt</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Pozīcija</translation>
     </message>
@@ -10023,7 +10028,17 @@ jau ir sarakstā.</translation>
         <translation>Bloku pārrakstīšana</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Pārrakstīt rasējumā esošos teksta stilus&lt;br&gt;ar teksta stiliem&lt;br&gt;no starpliktuves</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Pārrakstīt teksta stilus</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Esošo slāņu pārrakstīšana&lt;br&gt;rasējumā ar&lt;br&gt;slāņiem no starpliktuves</translation>
     </message>
@@ -10755,7 +10770,7 @@ jau ir sarakstā.</translation>
         <translation>Rādīt visas īpašības</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12973,12 +12988,22 @@ jau ir sarakstā.</translation>
         <translation>Zīmēt tekstu</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Teksta dialoglodziņš</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Šrifta lielums teksta dialoglodziņa priekšskatījumā:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Kļūdaini uzrakstīto vārdu pasvītrojums:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Rādīt fontu priekšskatījumu fontu vadības elementos</translation>
     </message>
@@ -13099,63 +13124,63 @@ jau ir sarakstā.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Noklusējuma vērtība:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Ielīmēt kā vienkāršu tekstu</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Nav pareizrakstības ieteikumu</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot lietotāja vārdnīcai</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorēt visus</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārbaudīt pareizrakstību rakstīšanas laikā</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Pareizrakstības valoda</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lejupielādēt (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Šī valoda tiek lejupielādēta, kad to izvēlas</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nav pieejamu valodu</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Valodu &apos;%1&apos; neizdevās lejupielādēt.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>Atcelt</translation>
     </message>
@@ -13180,7 +13205,7 @@ jau ir sarakstā.</translation>
         <translation>Ielīmēt</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Treknraksts</translation>
     </message>
@@ -13225,7 +13250,7 @@ jau ir sarakstā.</translation>
         <translation>Īpašie rakstzīmes...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Citi...</translation>
     </message>
@@ -13315,7 +13340,22 @@ jau ir sarakstā.</translation>
         <translation>Galvenais fonts</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stils:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Teksta stils vai &quot;Pielāgots&quot; tekstam bez teksta stila</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Jauns teksta stils no pašreizējiem iestatījumiem</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Augstums:</translation>
     </message>
@@ -13323,6 +13363,16 @@ jau ir sarakstā.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Teksta augstums rasējuma vienībās</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X mērogs:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Teksta platuma faktors (1: parasts platums)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13514,6 +13564,16 @@ jau ir sarakstā.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Teksts</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Labāk redzams</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistēmas</translation>
     </message>
 </context>
 <context>
@@ -14868,7 +14928,7 @@ jau ir sarakstā.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objekti</translation>
     </message>
@@ -14946,6 +15006,16 @@ jau ir sarakstā.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Izmēru stils</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Teksta stili</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Teksta stils</translation>
     </message>
     <message>
         <location line="+3"/>

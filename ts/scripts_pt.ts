@@ -5811,7 +5811,12 @@ já se encontra na lista.</translation>
         <translation>Clique duplo para editar o texto</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Usar editor no local</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Clique duplo para editar o hachura</translation>
     </message>
@@ -5871,7 +5876,7 @@ já se encontra na lista.</translation>
         <translation>Escape limpa a seleção</translation>
     </message>
     <message>
-        <location line="-314"/>
+        <location line="-341"/>
         <source>Right-Click</source>
         <translation>Clique do botão direito</translation>
     </message>
@@ -5881,7 +5886,7 @@ já se encontra na lista.</translation>
         <translation>Clique direito para desmarcar entidades </translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+100"/>
         <source>Double-click to select contour</source>
         <translation>Clique duplo para selecionar contorno</translation>
     </message>
@@ -9965,7 +9970,7 @@ já se encontra na lista.</translation>
         <translation>Rotação:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Editar</translation>
@@ -9976,7 +9981,7 @@ já se encontra na lista.</translation>
         <translation>Colar</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Posição</translation>
     </message>
@@ -10021,7 +10026,17 @@ já se encontra na lista.</translation>
         <translation>Substituir blocos</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Substituir os estilos de texto existentes&lt;br&gt;no desenho pelos&lt;br&gt;estilos de texto da área de transferência</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Substituir estilos de texto</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Sobregravar camadas existentes&lt;br&gt;no desenho com&lt;br&gt;camadas da prancheta</translation>
     </message>
@@ -10643,12 +10658,12 @@ já se encontra na lista.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2157"/>
         <source>*VARIES*</source>
         <translation>*VARIA*</translation>
     </message>
     <message>
-        <location line="-1879"/>
+        <location line="-1898"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10698,7 +10713,7 @@ já se encontra na lista.</translation>
         <translation>Mostrar todas as propriedades</translation>
     </message>
     <message>
-        <location line="+458"/>
+        <location line="+477"/>
         <source>All Files</source>
         <translation>Todos os arquivos</translation>
     </message>
@@ -10719,12 +10734,12 @@ já se encontra na lista.</translation>
         <translation>Widgets</translation>
     </message>
     <message>
-        <location line="-1007"/>
+        <location line="-1026"/>
         <source>Add custom property to selected objects</source>
         <translation>Adicione uma propriedade personalizada aos objetos selecionados</translation>
     </message>
     <message>
-        <location line="+229"/>
+        <location line="+248"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12963,12 +12978,22 @@ já se encontra na lista.</translation>
         <translation>Ângulo:</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Diálogo de texto</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Tamanho da fonte na visualização do diálogo de texto:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Sublinhado de palavras com erro ortográfico:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Exiba a previsão da fonte nos controles de fonte</translation>
     </message>
@@ -13089,63 +13114,63 @@ já se encontra na lista.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Valor padrão:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Colar como texto simples</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma sugestão de ortografia</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar ao dicionário pessoal</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorar tudo</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar ortografia ao digitar</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Idioma da ortografia</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Este idioma é baixado quando é escolhido</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum idioma disponível</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível baixar o idioma &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Desfazer</translation>
     </message>
@@ -13170,7 +13195,7 @@ já se encontra na lista.</translation>
         <translation>&amp;Colar</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Negrito</translation>
     </message>
@@ -13215,7 +13240,7 @@ já se encontra na lista.</translation>
         <translation>&amp;Caracteres especiais...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Outros...</translation>
     </message>
@@ -13305,7 +13330,7 @@ já se encontra na lista.</translation>
         <translation>Fonte principal</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+64"/>
         <source>Height:</source>
         <translation>Altura:</translation>
     </message>
@@ -13315,7 +13340,7 @@ já se encontra na lista.</translation>
         <translation>Altura do texto em unidades de desenho</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+48"/>
         <location line="+274"/>
         <source>Bold</source>
         <translation>Negrito</translation>
@@ -13337,7 +13362,32 @@ já se encontra na lista.</translation>
         <translation>O texto cabe em uma linha e não tem formatação</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-132"/>
+        <source>Style:</source>
+        <translation>Estilo:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Estilo de texto ou &quot;Personalizado&quot; para um texto sem estilo de texto</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Novo estilo de texto a partir das configurações atuais</translation>
+    </message>
+    <message>
+        <location line="+60"/>
+        <source>X Scale:</source>
+        <translation>Escala X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Fator de largura do texto (1: largura normal)</translation>
+    </message>
+    <message>
+        <location line="+42"/>
         <source>Simple text</source>
         <translation>Texto simples</translation>
     </message>
@@ -13504,6 +13554,16 @@ já se encontra na lista.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Texto</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Mais visível</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistema</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ já se encontra na lista.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objetos</translation>
     </message>
@@ -14936,6 +14996,16 @@ já se encontra na lista.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Estilo de cota</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Estilos de texto</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Estilo de texto</translation>
     </message>
     <message>
         <location line="+3"/>

@@ -5821,7 +5821,12 @@ on juba loendis.</translation>
         <translation>Teksti redigeerimiseks tehke topeltklõps</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Kasuta kohapealset redaktorit</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Topeltklõpsake viirutuse redigeerimiseks</translation>
     </message>
@@ -9960,7 +9965,7 @@ on juba loendis.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Muuda</translation>
@@ -9971,7 +9976,7 @@ on juba loendis.</translation>
         <translation>Kleebi</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Positsioon</translation>
     </message>
@@ -10016,7 +10021,17 @@ on juba loendis.</translation>
         <translation>Plokkide ülekirjutamine</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Kirjuta joonise olemasolevad&lt;br&gt;tekstistiilid üle&lt;br&gt;lõikelaua tekstistiilidega</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Tekstistiilide ülekirjutamine</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Olemasolevate kihtide&lt;br&gt;ülekirjutamine joonisel&lt;br&gt;lõikelaua kihtidega</translation>
     </message>
@@ -10748,7 +10763,7 @@ on juba loendis.</translation>
         <translation>Näita kõiki omadusi</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12963,12 +12978,22 @@ on juba loendis.</translation>
         <translation>Joonista tekst</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Tekstidialoog</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Kirjasuurus tekstidialoogi eelvaates:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Valesti kirjutatud sõnade allakriipsutus:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Kirjatüübi eelvaate kuvamine kirjatüübi kontrollis</translation>
     </message>
@@ -13089,63 +13114,63 @@ on juba loendis.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Vaikimisi väärtus:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Kleebi lihttekstina</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Õigekirjasoovitusi pole</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisa kasutajasõnastikku</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignoreeri kõiki</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrolli õigekirja tippimise ajal</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Õigekirjakontrolli keel</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Laadi alla (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>See keel laaditakse alla selle valimisel</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Keeli pole saadaval</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Keelt &apos;%1&apos; ei õnnestunud alla laadida.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Võta tagasi</translation>
     </message>
@@ -13170,7 +13195,7 @@ on juba loendis.</translation>
         <translation>&amp;Kleebi</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Paks</translation>
     </message>
@@ -13215,7 +13240,7 @@ on juba loendis.</translation>
         <translation>&amp;Erimärgid...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Teised...</translation>
     </message>
@@ -13305,7 +13330,22 @@ on juba loendis.</translation>
         <translation>Peamine font</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Stiil:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Tekstistiil või &quot;Kohandatud&quot; tekstistiilita teksti puhul</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Uus tekstistiil praeguste seadete põhjal</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Kõrgus:</translation>
     </message>
@@ -13313,6 +13353,16 @@ on juba loendis.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Teksti kõrgus joonistusühikutes</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>X skaala:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Teksti laiuse tegur (1: tavaline laius)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13504,6 +13554,16 @@ on juba loendis.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Nähtavam</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Süsteem</translation>
     </message>
 </context>
 <context>
@@ -14858,7 +14918,7 @@ on juba loendis.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objektid</translation>
     </message>
@@ -14936,6 +14996,16 @@ on juba loendis.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Dimensiooni stiil</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Tekstistiilid</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Tekstistiil</translation>
     </message>
     <message>
         <location line="+3"/>

@@ -5817,7 +5817,12 @@ je že na seznamu.</translation>
         <translation>Dvoklik za urejanje besedila</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Uporabi urejevalnik v risbi</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dvoklik za urejanje šrafure</translation>
     </message>
@@ -5877,7 +5882,7 @@ je že na seznamu.</translation>
         <translation>Escape počisti izbor</translation>
     </message>
     <message>
-        <location line="-314"/>
+        <location line="-341"/>
         <source>Right-Click</source>
         <translation>Desni klik</translation>
     </message>
@@ -5887,7 +5892,7 @@ je že na seznamu.</translation>
         <translation>Desni klik za odizbor entitet</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+100"/>
         <source>Double-click to select contour</source>
         <translation>Dvoklik za izbiro konture</translation>
     </message>
@@ -9970,7 +9975,7 @@ je že na seznamu.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Uredi</translation>
@@ -9981,7 +9986,7 @@ je že na seznamu.</translation>
         <translation>Prilepi</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Pozicija</translation>
     </message>
@@ -10026,7 +10031,17 @@ je že na seznamu.</translation>
         <translation>Prepisovanje blokov</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Prepiši obstoječe sloge besedila&lt;br&gt;v risbi s slogi besedila&lt;br&gt;iz odložišča</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Prepisovanje slogov besedila</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Prepiši obstoječe plasti&lt;br&gt;v sliki, z plastmi&lt;br&gt;iz odložišča</translation>
     </message>
@@ -10653,12 +10668,12 @@ je že na seznamu.</translation>
 <context>
     <name>PropertyEditor</name>
     <message>
-        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2138"/>
+        <location filename="../scripts/Widgets/PropertyEditor/PropertyEditor.js" line="+2157"/>
         <source>*VARIES*</source>
         <translation>*RAZLIČNO*</translation>
     </message>
     <message>
-        <location line="-1879"/>
+        <location line="-1898"/>
         <source>:</source>
         <translation>:</translation>
     </message>
@@ -10713,7 +10728,7 @@ je že na seznamu.</translation>
         <translation>Prikaži vse lastnosti</translation>
     </message>
     <message>
-        <location line="+458"/>
+        <location line="+477"/>
         <source>All Files</source>
         <translation>Vse datoteke</translation>
     </message>
@@ -12979,12 +12994,22 @@ je že na seznamu.</translation>
         <translation>Vstavi besedilo</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Pogovorno okno besedila</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Velikost pisave v predogledu pogovornega okna za besedilo:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Podčrtava napačno črkovanih besed:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Prikaži predogled pisave v nastavitvah pisave</translation>
     </message>
@@ -13105,63 +13130,63 @@ je že na seznamu.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Privzeta vrednost:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Prilepi kot golo besedilo</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ni predlogov za črkovanje</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj na osebni seznam besed</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Prezri vse</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Preverjaj črkovanje med tipkanjem</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Jezik črkovanja</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Prenos (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Ta jezik se prenese, ko ga izberete</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Na voljo ni nobenega jezika</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jezika &apos;%1&apos; ni bilo mogoče prenesti.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>Ra&amp;zveljavi</translation>
     </message>
@@ -13186,7 +13211,7 @@ je že na seznamu.</translation>
         <translation>&amp;Prilepi</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Krepko</translation>
     </message>
@@ -13231,7 +13256,7 @@ je že na seznamu.</translation>
         <translation>Posebni &amp;znaki...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Drugo...</translation>
     </message>
@@ -13321,7 +13346,22 @@ je že na seznamu.</translation>
         <translation>Primarna pisava</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Slog:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Slog besedila ali &quot;Po meri&quot; za besedilo brez sloga besedila</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Nov slog besedila iz trenutnih nastavitev</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Višina:</translation>
     </message>
@@ -13329,6 +13369,16 @@ je že na seznamu.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Višina besedila v merskih enotah risbe</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Merilo X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Količnik širine besedila (1: običajna širina)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13520,6 +13570,16 @@ je že na seznamu.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Tekst</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Bolj vidna</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Sistemska</translation>
     </message>
 </context>
 <context>
@@ -14874,7 +14934,7 @@ je že na seznamu.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objekti</translation>
     </message>
@@ -14952,6 +15012,16 @@ je že na seznamu.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Dimenzija slog</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Slogi besedila</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Slog besedila</translation>
     </message>
     <message>
         <location line="+3"/>

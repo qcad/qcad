@@ -5824,7 +5824,12 @@ již v seznamu je.</translation>
         <translation>Dvojklikem upravit text</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+28"/>
+        <source>Use inline editor</source>
+        <translation>Použít editor na místě</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Double-click to edit hatch</source>
         <translation>Dvojklikem upravit šrafování</translation>
     </message>
@@ -9965,7 +9970,7 @@ již v seznamu je.</translation>
 <context>
     <name>Paste</name>
     <message>
-        <location filename="../scripts/Edit/Paste/Paste.js" line="+52"/>
+        <location filename="../scripts/Edit/Paste/Paste.js" line="+53"/>
         <source>Edit</source>
         <comment>PrefSectionTitle</comment>
         <translation>Upravit</translation>
@@ -9976,7 +9981,7 @@ již v seznamu je.</translation>
         <translation>Vložit</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+50"/>
         <source>Position</source>
         <translation>Pozice</translation>
     </message>
@@ -10021,7 +10026,17 @@ již v seznamu je.</translation>
         <translation>Přepsání bloků</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+7"/>
+        <source>Overwrite existing text styles&lt;br&gt;in drawing with&lt;br&gt;text styles from clipboard</source>
+        <translation>Přepsat existující styly textu&lt;br&gt;ve výkresu&lt;br&gt;styly textu ze schránky</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Overwrite Text Styles</source>
+        <translation>Přepsání stylů textu</translation>
+    </message>
+    <message>
+        <location line="-23"/>
         <source>Overwrite existing layers&lt;br&gt;in drawing with&lt;br&gt;layers from clipboard</source>
         <translation>Přepsat existující vrstvy&lt;br&gt;ve výkresu s vrstvami&lt;br&gt;ze schránky</translation>
     </message>
@@ -10753,7 +10768,7 @@ již v seznamu je.</translation>
         <translation>Zobrazit všechny vlastnosti</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+181"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -12971,12 +12986,22 @@ již v seznamu je.</translation>
         <translation>Vykreslit text</translation>
     </message>
     <message>
-        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+19"/>
+        <location filename="../scripts/Edit/AppPreferences/TextPreferences/PreferencesPage.ui" line="+17"/>
+        <source>Text Dialog</source>
+        <translation>Dialog textu</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Font size in text dialog preview:</source>
         <translation>Velikost písma v dialogovém okně náhledu textu:</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+97"/>
+        <source>Underline of misspelled words:</source>
+        <translation>Podtržení chybně napsaných slov:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Show font preview in font controls</source>
         <translation>Zobrazit v ovládacích prvcích písma náhled písma</translation>
     </message>
@@ -13097,63 +13122,63 @@ již v seznamu je.</translation>
 <context>
     <name>TextDialog</name>
     <message>
-        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+257"/>
+        <location filename="../scripts/Draw/Text/TextDialog/TextDialog.js" line="+462"/>
         <source>Default value:</source>
         <translation>Výchozí hodnota:</translation>
     </message>
     <message>
-        <location line="+312"/>
+        <location line="+762"/>
         <source>Paste as Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Vložit jako prostý text</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="-246"/>
         <source>No Spelling Suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Žádné návrhy pravopisu</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Add to Personal Word List</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat do uživatelského slovníku</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorovat vše</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Check Spelling While Typing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrolovat pravopis při psaní</translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+37"/>
         <location line="+95"/>
         <source>Spelling Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Jazyk kontroly pravopisu</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Download (%1 MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Stáhnout (%1 MB)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This language is downloaded when it is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento jazyk se stáhne, jakmile jej vyberete</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>No Languages Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Žádné jazyky nejsou k dispozici</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>The language &apos;%1&apos; could not be downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jazyk „%1“ se nepodařilo stáhnout.</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+75"/>
         <source>&amp;Undo</source>
         <translation>&amp;Zpět</translation>
     </message>
@@ -13178,7 +13203,7 @@ již v seznamu je.</translation>
         <translation>&amp;Vložit</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
         <source>&amp;Bold</source>
         <translation>&amp;Tučné</translation>
     </message>
@@ -13223,7 +13248,7 @@ již v seznamu je.</translation>
         <translation>&amp;Speciální znaky...</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+372"/>
         <source>Others...</source>
         <translation>Další...</translation>
     </message>
@@ -13313,7 +13338,22 @@ již v seznamu je.</translation>
         <translation>Hlavní písmo</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+8"/>
+        <source>Style:</source>
+        <translation>Styl:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Text style or &quot;Custom&quot; for a text without text style</source>
+        <translation>Styl textu nebo „Vlastní“ pro text bez stylu textu</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>New text style from the current settings</source>
+        <translation>Nový styl textu z aktuálního nastavení</translation>
+    </message>
+    <message>
+        <location line="+33"/>
         <source>Height:</source>
         <translation>Výška:</translation>
     </message>
@@ -13321,6 +13361,16 @@ již v seznamu je.</translation>
         <location line="+7"/>
         <source>Text Height in Drawing Units</source>
         <translation>Výška textu v jednotkách výkresu</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>X Scale:</source>
+        <translation>Měřítko X:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Width factor of the text (1: normal width)</source>
+        <translation>Faktor šířky textu (1: normální šířka)</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13512,6 +13562,16 @@ již v seznamu je.</translation>
         <location line="+0"/>
         <source>Text</source>
         <translation>Text</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>More Visible</source>
+        <translation>Výraznější</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>System</source>
+        <translation>Systémové</translation>
     </message>
 </context>
 <context>
@@ -14866,7 +14926,7 @@ již v seznamu je.</translation>
 <context>
     <name>library</name>
     <message>
-        <location filename="../scripts/library.js" line="+1304"/>
+        <location filename="../scripts/library.js" line="+1306"/>
         <source>Objects</source>
         <translation>Objektů</translation>
     </message>
@@ -14944,6 +15004,16 @@ již v seznamu je.</translation>
         <location line="+0"/>
         <source>Dimension Style</source>
         <translation>Kótovací styl</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Text Styles</source>
+        <translation>Styly textu</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Text Style</source>
+        <translation>Styl textu</translation>
     </message>
     <message>
         <location line="+3"/>
