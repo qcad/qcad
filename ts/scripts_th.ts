@@ -1379,8 +1379,8 @@ Do you wish to recover it?</source>
     <message>
         <location line="-733"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>รายการบล็อก</translation>
     </message>
@@ -1395,7 +1395,7 @@ Do you wish to recover it?</source>
         <translation>เปิดใช้สีแถวสลับกัน</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
+        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-441"/>
         <source>Current block</source>
         <translation>บล็อกปัจจุบัน</translation>
     </message>

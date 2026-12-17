@@ -1379,8 +1379,8 @@ Vill du återställa den?</translation>
     <message>
         <location line="-733"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>Lista över block</translation>
     </message>
@@ -1395,7 +1395,7 @@ Vill du återställa den?</translation>
         <translation>Aktivera alternerande radfärger</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
+        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-441"/>
         <source>Current block</source>
         <translation>Aktuellt block</translation>
     </message>

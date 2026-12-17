@@ -1379,8 +1379,8 @@ Apakah Anda ingin memulihkannya?</translation>
     <message>
         <location line="-733"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>Daftar Blok</translation>
     </message>
@@ -1395,7 +1395,7 @@ Apakah Anda ingin memulihkannya?</translation>
         <translation>Mengaktifkan warna baris bergantian</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
+        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-441"/>
         <source>Current block</source>
         <translation>Blok saat ini</translation>
     </message>

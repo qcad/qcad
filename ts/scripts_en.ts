@@ -1381,8 +1381,8 @@ Do you wish to recover it?</translation>
     <message>
         <location line="-733"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>Block List</translation>
     </message>
@@ -1397,7 +1397,7 @@ Do you wish to recover it?</translation>
         <translation>Enable alternating row colors</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
+        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-441"/>
         <source>Current block</source>
         <translation>Current block</translation>
     </message>

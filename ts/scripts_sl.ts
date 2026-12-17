@@ -1375,13 +1375,13 @@ Ali jo želite obnoviti?</translation>
     <message>
         <location filename="../scripts/Widgets/BlockList/BlockList.js" line="+56"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>Seznam blokov</translation>
     </message>
     <message>
-        <location line="-149"/>
+        <location line="-151"/>
         <source>Widgets</source>
         <comment>PrefSectionTitle</comment>
         <translation>Gradniki</translation>

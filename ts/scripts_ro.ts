@@ -1383,8 +1383,8 @@ Doriți să îl recuperați?</translation>
     <message>
         <location line="-733"/>
         <location line="+733"/>
-        <location line="+105"/>
-        <location line="+44"/>
+        <location line="+103"/>
+        <location line="+48"/>
         <source>Block List</source>
         <translation>Lista de blocuri</translation>
     </message>
@@ -1399,7 +1399,7 @@ Doriți să îl recuperați?</translation>
         <translation>Activați culorile alternante ale rândurilor</translation>
     </message>
     <message>
-        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-439"/>
+        <location filename="../scripts/Widgets/BlockList/BlockList.js" line="-441"/>
         <source>Current block</source>
         <translation>Blocul curent</translation>
     </message>
