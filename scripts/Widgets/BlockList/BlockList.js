@@ -872,12 +872,10 @@ BlockList.uninit = function() {
         action.visible = false;
     }
     var appWin = RMainWindowQt.getMainWindow();
-    if (!isNull(BlockList.widget)) {
-        // stop updating the widget which is about to be destroyed:
-        if (!isNull(BlockList.widget.listener)) {
-            appWin.removeBlockListener(BlockList.widget.listener);
-        }
-        BlockList.widget = undefined;
+    // stop updating the widget which is about to be destroyed:
+    if (!isNull(global.basicBlockListListener)) {
+        appWin.removeBlockListener(global.basicBlockListListener);
+        global.basicBlockListListener = undefined;
     }
     var basicDock = appWin.findChild("BlockListDock");
     if (!isNull(basicDock)) {
@@ -904,7 +902,11 @@ BlockList.init = function(basePath) {
     var layout = formWidget.findChild("verticalLayout");
     var blockList = new RBlockListQt(formWidget);
     blockList.objectName = "BlockList";
-    BlockList.widget = blockList;
+    // listener of the basic block list, removed again in BlockList.uninit.
+    // global variable instead of a static member of BlockList:
+    // with -always-load-scripts, this file is evaluated again when included
+    // by BlockListPro.js, which redefines BlockList and drops its statics:
+    global.basicBlockListListener = blockList.listener;
     if (RSettings.getQtVersion()>0x060000) {
         layout.addWidget(blockList);
     }
