@@ -251,6 +251,118 @@ RTextRenderer::RTextRenderer(const RTextBasedData& textData, bool draft, Target 
 /**
  * Renders the text data into painter paths.
  */
+/**
+ * Parses the codes of a simple text (TEXT, attributes) and returns the text
+ * as displayed:
+ *
+ * - %%d, %%p, %%c: degree, plus / minus, diameter
+ * - %%u, %%k, %%o: underline, strikethrough, overline toggles (removed, the
+ *   positions in the returned text are appended to the given lists)
+ * - %%%: a single percent sign
+ * - %% followed by any other character or at the end of the text: nothing
+ *   (escape without code, the following character is rendered as usual)
+ * - \\U+XXXX: unicode character
+ * - \\M+5XXXX: MIF encoded character
+ *
+ * Everything else, including a single %, is rendered as is. The text is
+ * parsed from left to right in one pass, so the result of a code never
+ * becomes part of another code (e.g. %%%%u is rendered as %%u).
+ */
+QString RTextRenderer::parseSimpleText(const QString& text, QList<int>* underlineOnOff, QList<int>* strikethroughOnOff, QList<int>* overlineOnOff) {
+    QString ret;
+    int n = text.length();
+    int i = 0;
+
+    while (i<n) {
+        QChar c = text.at(i);
+
+        if (c==QChar('%') && i+1<n && text.at(i+1)==QChar('%')) {
+            if (i+2>=n) {
+                // %% at the end: nothing:
+                break;
+            }
+            ushort code = text.at(i+2).toLower().unicode();
+            switch (code) {
+            case 'd':
+                ret.append(chDegree);
+                break;
+            case 'p':
+                ret.append(chPlusMinus);
+                break;
+            case 'c':
+                ret.append(chDiameter);
+                break;
+            case 'u':
+                if (underlineOnOff!=NULL) {
+                    underlineOnOff->append(ret.length());
+                }
+                break;
+            case 'k':
+                if (strikethroughOnOff!=NULL) {
+                    strikethroughOnOff->append(ret.length());
+                }
+                break;
+            case 'o':
+                if (overlineOnOff!=NULL) {
+                    overlineOnOff->append(ret.length());
+                }
+                break;
+            case '%':
+                ret.append(QChar('%'));
+                break;
+            default:
+                // %% without code: nothing, the next character is
+                // rendered as usual:
+                i += 2;
+                continue;
+            }
+            i += 3;
+            continue;
+        }
+
+        if (c==QChar('\\') && i+7<=n) {
+            // unicode: \U+XXXX:
+            QChar u = text.at(i+1);
+            if ((u==QChar('U') || u==QChar('u')) && text.at(i+2)==QChar('+')) {
+                bool hex = true;
+                for (int k=i+3; k<i+7; k++) {
+                    QChar h = text.at(k).toUpper();
+                    if (!((h>=QChar('0') && h<=QChar('9')) || (h>=QChar('A') && h<=QChar('F')))) {
+                        hex = false;
+                        break;
+                    }
+                }
+                if (hex) {
+                    ret.append(QChar(text.mid(i+3, 4).toInt(NULL, 16)));
+                    i += 7;
+                    continue;
+                }
+            }
+            // maker interchange format (MIF): \M+5XXXX:
+            if (i+8<=n && u==QChar('M') && text.at(i+2)==QChar('+') && text.at(i+3)==QChar('5')) {
+                bool hex = true;
+                for (int k=i+4; k<i+8; k++) {
+                    QChar h = text.at(k);
+                    if (!((h>=QChar('0') && h<=QChar('9')) || (h>=QChar('A') && h<=QChar('F')))) {
+                        hex = false;
+                        break;
+                    }
+                }
+                if (hex) {
+                    ret.append(RDxfServices::decodeMifString(text.mid(i, 8)));
+                    i += 8;
+                    continue;
+                }
+            }
+        }
+
+        ret.append(c);
+        i++;
+    }
+
+    return ret;
+}
+
 void RTextRenderer::renderSimple() {
     boundingBox = RBox();
     painterPaths.clear();
@@ -278,22 +390,11 @@ void RTextRenderer::renderSimple() {
     bool overline = false;
     double angle = textData.getAngle();
 
-    // degree:
-    text.replace(RTextRenderer::rxDegree, RTextRenderer::chDegree);
-    // plus minus:
-    text.replace(RTextRenderer::rxPlusMinus, RTextRenderer::chPlusMinus);
-    // diameter:
-    text.replace(RTextRenderer::rxDiameter, RTextRenderer::chDiameter);
-    // underlined:
-    //text.replace(QRegExp(RTextRenderer::rxUnderline), "");
-    // no op (%%x -> x):
-    text.replace(RTextRenderer::rxNoOp, "\\1");
-    // no op at end of string (%% -> ""):
-    text.replace(RTextRenderer::rxNoOpEnd, "");
-    // unicode:
-    text = RDxfServices::parseUnicode(text);
-    // maker interchange format (MIF):
-    text = RDxfServices::decodeMifString(text);
+    // parse codes of simple texts (%%d, %%u, %%%, \U+XXXX, ...):
+    QList<int> underlineOnOff;
+    QList<int> strikethroughOnOff;
+    QList<int> overlineOnOff;
+    text = parseSimpleText(text, &underlineOnOff, &strikethroughOnOff, &overlineOnOff);
 
     bool leadingSpaces = false;
     bool trailingSpaces = false;
@@ -336,58 +437,8 @@ void RTextRenderer::renderSimple() {
     double usedHeight = 0.0;
 
     {
-        // handle underlining (%%u), strikethrough (%%k) and overline (%%o) formats:
-        // both are toggles that are switched off at the end of the text:
-        bool found = true;
-        QList<int> underlineOnOff;
-        QList<int> strikethroughOnOff;
-        QList<int> overlineOnOff;
-        QRegularExpression rx(RTextRenderer::rxUnderlineStr + "|" + RTextRenderer::rxStrikethroughStr + "|" + RTextRenderer::rxOverlineStr);
-#if QT_VERSION >= 0x050000
-        QRegularExpressionMatch match;
-        while (found) {
-            found = false;
-            int i = RS::indexIn(rx, match, text);
-            int len = RS::matchedLength(rx, match);
-
-            if (i!=-1) {
-                found = true;
-                QChar code = text.at(i+len-1).toLower();
-                if (code==QChar('k')) {
-                    strikethroughOnOff.append(i);
-                }
-                else if (code==QChar('o')) {
-                    overlineOnOff.append(i);
-                }
-                else {
-                    underlineOnOff.append(i);
-                }
-                text.replace(i, len, "");
-            }
-        }
-#else
-        while (found) {
-            found = false;
-            int i = rx.indexIn(text);
-            int len = rx.matchedLength();
-
-            if (i!=-1) {
-                found = true;
-                QChar code = text.at(i+len-1).toLower();
-                if (code==QChar('k')) {
-                    strikethroughOnOff.append(i);
-                }
-                else if (code==QChar('o')) {
-                    overlineOnOff.append(i);
-                }
-                else {
-                    underlineOnOff.append(i);
-                }
-                text.replace(i, len, "");
-            }
-        }
-#endif
-
+        // underlining (%%u), strikethrough (%%k) and overline (%%o) are
+        // toggles that are switched off at the end of the text:
         int maxI = text.length()-1;
         QTextCharFormat fUnderlined;
         fUnderlined.setUnderlineStyle(QTextCharFormat::SingleUnderline);
@@ -699,6 +750,8 @@ void RTextRenderer::render() {
     QList<QTextLayout::FormatRange> formats;
 
     bool blockChangedHeightOrFont = false;
+    // state of blockChangedHeightOrFont of the enclosing format blocks:
+    QStack<bool> blockChangedHeightOrFontStack;
 
     // implicit top level format block:
     QTextCharFormat f;
@@ -1737,6 +1790,10 @@ void RTextRenderer::render() {
             if (target==RichText) {
                 openTags.push(QStringList());
             }
+            // remember state of the enclosing block, e.g. the color change in
+            // "a{\\C1;b{\\C3;c}d}e" still requires "d" to be rendered before
+            // the outer block ends:
+            blockChangedHeightOrFontStack.push(blockChangedHeightOrFont);
             blockChangedHeightOrFont = false;
             continue;
         }
@@ -1788,7 +1845,8 @@ void RTextRenderer::render() {
             if (!useCadFont.isEmpty()) {
                 useCadFont.pop();
             }
-            blockChangedHeightOrFont = false;
+            // back to the state of the enclosing block:
+            blockChangedHeightOrFont = blockChangedHeightOrFontStack.isEmpty() ? false : blockChangedHeightOrFontStack.pop();
 
             if (target==RichText) {
                 // close all tags that were opened in this block:
@@ -1825,6 +1883,10 @@ void RTextRenderer::render() {
                     formats.append(fr);
                     //qDebug() << "appending format 2:" << fr.format.foreground();
                 }
+                // painter paths take the color that is current when the text
+                // is rendered: make sure the text is rendered before the
+                // format block ends (e.g. "ab{\C1;c}"):
+                blockChangedHeightOrFont = true;
 
                 if (target==RichText && !openTags.isEmpty()) {
                     QString style;
@@ -1849,6 +1911,8 @@ void RTextRenderer::render() {
                     //qDebug() << "formatting:" << formatting;
                     //qDebug() << "appending format 3:" << fr.format.foreground();
                 }
+                // make sure the text is rendered before the format block ends:
+                blockChangedHeightOrFont = true;
 
                 if (target==RichText && !openTags.isEmpty()) {
                     QString style;

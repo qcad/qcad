@@ -542,6 +542,12 @@ QFont RTextBasedData::getMainFont() const {
 }
 
 QString RTextBasedData::getPlainText() const {
+    if (isSimple()) {
+        // simple texts only support a few codes (%%d, %%u, %%%, ...),
+        // everything else (\P, braces, ...) is plain text:
+        return RTextRenderer::parseSimpleText(text);
+    }
+
     QTextDocument td;
     td.setHtml(toRichText(text, getMainFont()));
     return td.toPlainText().replace("&nbsp;", " ");

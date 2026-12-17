@@ -337,6 +337,8 @@ public:
     static QRegularExpression rxCurlyOpen;
     static QString rxCurlyCloseStr;
     static QRegularExpression rxCurlyClose;
+    static QString parseSimpleText(const QString& text, QList<int>* underlineOnOff = NULL, QList<int>* strikethroughOnOff = NULL, QList<int>* overlineOnOff = NULL);
+
     static QString rxDegreeStr;
     static QRegularExpression rxDegree;
     static QString escDegreeStr;

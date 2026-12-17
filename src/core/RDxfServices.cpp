@@ -2259,23 +2259,27 @@ QString RDxfServices::parseUnicode(const QString& str) {
     bool ok = true;
     int uc = 0;
 #if QT_VERSION >= 0x050000
+    // continue behind the decoded character: a decoded backslash
+    // (\U+005C) must not become the start of another code:
     qsizetype ucPos = 0;
     QRegularExpressionMatch match;
-    while ((ucPos = (int)ret.indexOf(reg, 0, &match)) != -1) {
+    while ((ucPos = (int)ret.indexOf(reg, ucPos, &match)) != -1) {
         uc = match.captured(1).toInt(&ok, 16);
         if (!ok) {
             break;
         }
         ret.replace(ucPos, match.capturedLength(), QChar(uc));
+        ucPos++;
     }
 #else
     int ucPos = 0;
-    while ((ucPos = reg.indexIn(ret, 0)) != -1) {
+    while ((ucPos = reg.indexIn(ret, ucPos)) != -1) {
         uc = reg.cap(1).toInt(&ok, 16);
         if (!ok) {
             break;
         }
         ret.replace(ucPos, reg.matchedLength(), QChar(uc));
+        ucPos++;
     }
 #endif
     return ret;
